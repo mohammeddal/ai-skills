@@ -245,6 +245,17 @@ PENDING = {
                  ("البرومبت ٢", "حطها بجدول بعمودين، السؤال والجواب، ونزّلها كملف CSV.")],
         links=[("ChatGPT", "https://chatgpt.com"), ("Anki بالحاسبة", "https://apps.ankiweb.net")],
         note_ar="تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile."),
+    "ergo-with-claude": reel(
+        "ergo-with-claude", "ويبسايت كامل بـ٣ سنتات: Amazon Ergo ويا Claude", piece="2026-12-07-ergo-five-model-test",
+        intro_ar="نفس الطلب، نفس الويبسايت: Ergo بـ٣ سنتات و٤٧ ثانية، Claude Opus بـ٣٥ سنت ودقيقتين، Claude Fable بدولار وتلت دقايق ونص. "
+                 "تبني كود كثير ويهمك السعر والسرعة؟ خلّي Claude هو المستشار، و Ergo يطبّق، بمفتاح API من OpenRouter.",
+        steps_ar=["سوّي أكاونت بـ OpenRouter، وخذ API key من openrouter.ai/keys",
+                  "انطي المفتاح لـ Claude، وخلّيه هو المستشار",
+                  "قلّه مثلاً: «استخدم الـ API key مال Ergo وطبّقلي الشغل»"],
+        prompts=[("قلّه مثلاً", "استخدم الـ API key مال Ergo وطبّقلي الشغل")],
+        links=[("OpenRouter: الـ API key", "https://openrouter.ai/keys"),
+               ("Amazon Ergo على OpenRouter (amazon/ergo-1.0)", "https://openrouter.ai/amazon/ergo-1.0")],
+        note_ar="للمبرمجين: Ergo موجود على Amazon Bedrock. لا تنشر المفتاح لأحد، وحط حد للصرف عليه بـ OpenRouter."),
 }
 
 GROUPS = [

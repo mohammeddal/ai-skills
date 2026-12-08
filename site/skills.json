@@ -525,6 +525,39 @@
    "note_ar": "تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile.",
    "kind": "reel",
    "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "ergo-with-claude",
+   "title_ar": "ويبسايت كامل بـ٣ سنتات: Amazon Ergo ويا Claude",
+   "intro_ar": "نفس الطلب، نفس الويبسايت: Ergo بـ٣ سنتات و٤٧ ثانية، Claude Opus بـ٣٥ سنت ودقيقتين، Claude Fable بدولار وتلت دقايق ونص. تبني كود كثير ويهمك السعر والسرعة؟ خلّي Claude هو المستشار، و Ergo يطبّق، بمفتاح API من OpenRouter.",
+   "steps_ar": [
+    "سوّي أكاونت بـ OpenRouter، وخذ API key من openrouter.ai/keys",
+    "انطي المفتاح لـ Claude، وخلّيه هو المستشار",
+    "قلّه مثلاً: «استخدم الـ API key مال Ergo وطبّقلي الشغل»"
+   ],
+   "prompts": [
+    {
+     "label_ar": "قلّه مثلاً",
+     "text": "استخدم الـ API key مال Ergo وطبّقلي الشغل"
+    }
+   ],
+   "links": [
+    {
+     "label": "OpenRouter: الـ API key",
+     "url": "https://openrouter.ai/keys"
+    },
+    {
+     "label": "Amazon Ergo على OpenRouter (amazon/ergo-1.0)",
+     "url": "https://openrouter.ai/amazon/ergo-1.0"
+    }
+   ],
+   "note_ar": "للمبرمجين: Ergo موجود على Amazon Bedrock. لا تنشر المفتاح لأحد، وحط حد للصرف عليه بـ OpenRouter.",
+   "kind": "reel",
+   "skills": []
   }
  ],
  "pages": [
