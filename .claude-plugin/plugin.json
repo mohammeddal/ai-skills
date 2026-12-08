@@ -1,0 +1,8 @@
+{
+  "name": "ai-skills",
+  "description": "Ready-made skills for Claude, explained in Arabic and English. Install once, then ask in your own words.",
+  "author": { "name": "Mohammed Dala Ali", "url": "https://github.com/mohammeddal" },
+  "homepage": "https://github.com/mohammeddal/ai-skills",
+  "repository": "https://github.com/mohammeddal/ai-skills",
+  "license": "MIT"
+}

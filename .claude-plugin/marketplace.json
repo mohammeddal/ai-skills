@@ -1,0 +1,12 @@
+{
+  "name": "ai-skills",
+  "description": "Ready-made skills for Claude, explained in Arabic and English.",
+  "owner": { "name": "Mohammed Dala Ali" },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "source": "./",
+      "description": "Every skill in this repo, installed together. New skills arrive when you update."
+    }
+  ]
+}
