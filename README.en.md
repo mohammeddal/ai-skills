@@ -36,6 +36,23 @@ Write to Claude the way you'd write to a friend. Each skill's page has ready sen
 
 Press **Watch** at the top of the page to hear about each new skill.
 
+## Skills from my videos
+
+Skills other people made that I mentioned in my videos. Each page has the link to the original, the install command and a sentence to try.
+
+<!-- videos:start -->
+| Video | Skills |
+|---|---|
+| [5 skills every beginner should start with](from-videos/five-beginner-skills.en.md) | Humanizer, Skill Creator, Excel, Caveman, PowerPoint |
+| [3 skills to make videos with Claude](from-videos/video-skills.en.md) | Bang Motion, Vox Explainer, Claude Drawing |
+| [Explain it like I'm five (ELI5)](from-videos/eli5.en.md) | ELI5 |
+| [Drawings that follow your mouse (Hairline)](from-videos/hairline.en.md) | Hairline |
+| [Claude watches any video (/watch)](from-videos/watch.en.md) | /watch |
+| [Ready skills for accountants, lawyers and dentists](from-videos/job-kits.en.md) | Anthropic's work plugins, Claude for Legal, Dental AI Skills |
+| [From earlier videos](from-videos/older-reels.en.md) | Roast Room, Claude Code Game Studios, rea-video |
+| [More skills worth trying](from-videos/more-skills.en.md) | /court, Taste Skill, Impeccable, Ponytail, Graphify and more |
+<!-- videos:end -->
+
 ## Install, in short
 
 - **In the Claude app** (web or desktop): download the skill's ZIP from the table, then upload it in Customize › Skills.

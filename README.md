@@ -38,6 +38,23 @@
 
 اضغط **Watch** أعلى الصفحة ليصلك كل سكل جديد.
 
+## سكلز من فيديوهاتي
+
+سكلز صنعها أشخاص آخرون وذكرتها في فيديوهاتي. كل صفحة فيها رابط السكل الأصلي، وأمر التنصيب، وجملة تجرّبها.
+
+<!-- videos:start -->
+| الفيديو | السكلز |
+|---|---|
+| [٥ سكلز يبدأ بها كل مبتدئ](from-videos/five-beginner-skills.md) | Humanizer، Skill Creator، Excel، Caveman، PowerPoint |
+| [٣ سكلز للمونتاج بكلود](from-videos/video-skills.md) | Bang Motion، Vox Explainer، Claude Drawing |
+| [اشرح لي كأني طفل (ELI5)](from-videos/eli5.md) | ELI5 |
+| [رسومات تتبع الماوس (Hairline)](from-videos/hairline.md) | Hairline |
+| [كلود يشاهد أي فيديو (/watch)](from-videos/watch.md) | /watch |
+| [سكلز جاهزة للمحاسبين والمحامين وأطباء الأسنان](from-videos/job-kits.md) | إضافات أنثروبيك للشغل، Claude for Legal، Dental AI Skills |
+| [من فيديوهات سابقة](from-videos/older-reels.md) | Roast Room، Claude Code Game Studios، rea-video |
+| [سكلز أخرى تستحق التجربة](from-videos/more-skills.md) | /court، Taste Skill، Impeccable، Ponytail، Graphify وغيرها |
+<!-- videos:end -->
+
 ## التنصيب باختصار
 
 - **في تطبيق كلود** (الموقع أو تطبيق الكمبيوتر): نزّل ملف ZIP للسكل من الجدول، ثم ارفعه من <span dir="ltr">Customize › Skills</span>.
