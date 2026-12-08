@@ -19,27 +19,28 @@ A skill is a small folder of written instructions that teaches Claude one job, d
 
 ## Start in three steps
 
-| | Step | What you do |
-|:---:|---|---|
-| **1** | **Pick a skill** | From the skills table below. Each skill has a page that says what it does and what it needs. |
-| **2** | **Install it** | In the Claude app or in Claude Code. Both are explained step by step in the [install guide](docs/install.en.md). |
-| **3** | **Ask in your own words** | Write to Claude the way you'd write to a friend. Each skill's page has ready sentences to try. |
+**1. Pick a skill**<br>
+From the skills table below. Each skill has a page that says what it does and what it needs.
+
+**2. Install it**<br>
+In the Claude app or in Claude Code. Both are explained step by step in the [install guide](docs/install.en.md).
+
+**3. Ask in your own words**<br>
+Write to Claude the way you'd write to a friend. Each skill's page has ready sentences to try.
 
 ## Skills
 
-| Skill | What it does | What you need | Download |
-|---|---|---|:---:|
-| Coming soon | The first skill is on its way | | |
+| Skill | What it does | Download |
+|---|---|:---:|
+| Coming soon | The first skill is on its way | |
 
 Press **Watch** at the top of the page to hear about each new skill.
 
 ## Install, in short
 
-| Where do you use Claude? | How |
-|---|---|
-| **The Claude app** (web or desktop) | Download the skill's ZIP from the table, then upload it in Customize › Skills. |
-| **Claude Code**, all the skills at once | One command inside Claude Code, and new skills arrive when you update. |
-| **Claude Code**, one skill | Clone the repo and run `./install.sh` with the skill's name. |
+- **In the Claude app** (web or desktop): download the skill's ZIP from the table, then upload it in Customize › Skills.
+- **In Claude Code, all the skills at once:** one command, and new skills arrive when you update.
+- **In Claude Code, one skill:** clone the repo and run `./install.sh` with the skill's name.
 
 The full walkthrough with commands: [install guide](docs/install.en.md).
 
