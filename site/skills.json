@@ -1,0 +1,1363 @@
+{
+ "stars_date_ar": "٨ ديسمبر ٢٠٢٦",
+ "stars_date_en": "8 Dec 2026",
+ "repo": "https://github.com/mohammeddal/ai-skills",
+ "groups": [
+  {
+   "id": "do",
+   "name_ar": "ماذا تريد أن تفعل؟"
+  },
+  {
+   "id": "job",
+   "name_ar": "حسب مهنتك"
+  },
+  {
+   "id": "level",
+   "name_ar": "من أين تبدأ؟"
+  }
+ ],
+ "tiles": [
+  {
+   "id": "start",
+   "group": "level",
+   "name_ar": "أبدأ من الصفر"
+  },
+  {
+   "id": "video",
+   "group": "do",
+   "name_ar": "أصنع فيديو",
+   "keywords_ar": "مونتاج موشن"
+  },
+  {
+   "id": "study",
+   "group": "do",
+   "name_ar": "أدرس وأتعلم"
+  },
+  {
+   "id": "accountant",
+   "group": "job",
+   "name_ar": "أنا محاسب"
+  },
+  {
+   "id": "lawyer",
+   "group": "job",
+   "name_ar": "أنا محامي"
+  },
+  {
+   "id": "dentist",
+   "group": "job",
+   "name_ar": "طبيب أسنان"
+  },
+  {
+   "id": "design",
+   "group": "do",
+   "name_ar": "أرسم وأصمم"
+  },
+  {
+   "id": "save",
+   "group": "level",
+   "name_ar": "أوفّر استخدامي"
+  },
+  {
+   "id": "decide",
+   "group": "do",
+   "name_ar": "أفكّر وأقرر"
+  },
+  {
+   "id": "market",
+   "group": "do",
+   "name_ar": "أسوّق مشروعي"
+  },
+  {
+   "id": "build",
+   "group": "do",
+   "name_ar": "برامج وألعاب"
+  }
+ ],
+ "reels": [
+  {
+   "code": "DgnseFhS9nl",
+   "href": "https://www.instagram.com/reel/DgnseFhS9nl/",
+   "pending": false,
+   "posted_at": "2026-12-06T20:18Z",
+   "slug": "handy",
+   "title_ar": "Handy يكتب بدالك",
+   "intro_ar": "احجي ويا ChatGPT و Claude بدل ما تكتب.",
+   "steps_ar": [
+    "نزّل Handy من GitHub.",
+    "اختار موديل Whisper لأنه يفتهم عربي: من Settings ثم Models اختار Whisper Large v3 Turbo.",
+    "اكبس Option + Space واحجي، وكلامك ينكتب وحده. فلّت لما تخلص."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Handy على GitHub",
+     "url": "https://github.com/cjpais/Handy"
+    }
+   ],
+   "note_ar": "ليش مو مايك شات جي بي تي؟ يشتغل بأي برنامج، وصوتك يبقى بجهازك.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "Dgl_IPpNPju",
+   "href": "https://www.instagram.com/reel/Dgl_IPpNPju/",
+   "pending": false,
+   "posted_at": "2026-12-06T04:22Z",
+   "slug": "five-skills",
+   "title_ar": "٥ سكلز يبدأ بها كل مبتدئ",
+   "intro_ar": "Claude للمبتدئ: ٥ سكلز تبدأ بيها.",
+   "steps_ar": [
+    "Humanizer: كتابتك ما تبيّن إنها من الذكاء الاصطناعي.",
+    "Skill Creator من Anthropic: الشغل اللي تعيده كل يوم يصير سكل.",
+    "Excel: انطيه أرقامك، يرجعلك جدول بالمعادلات.",
+    "Caveman: جوابه يقصر، ورسائلك تكفّي أكثر.",
+    "PowerPoint: عرض بعشر شرايح، ملف جاهز."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "Excel و PowerPoint جاهزة بكلود. التفعيل: Settings › Capabilities › Code execution and file creation، وبعدين Customize › Skills.",
+   "kind": "reel",
+   "skills": [
+    "Humanizer",
+    "Skill Creator",
+    "Excel",
+    "Caveman",
+    "PowerPoint"
+   ]
+  },
+  {
+   "code": "Dgkl2hfNdGR",
+   "href": "https://www.instagram.com/reel/Dgkl2hfNdGR/",
+   "pending": false,
+   "posted_at": "2026-12-05T15:22Z",
+   "slug": "anatomy",
+   "title_ar": "درسك يصير آلة تتحرك",
+   "intro_ar": "Claude يحوّل درسك لآلة تتحرك، للأستاذ والطالب اللي يريد يفهم مو يحفظ.",
+   "steps_ar": [
+    "بكلود كود نزّل مهارة Anatomy.",
+    "اكتب /anatomy وفكرة درسك.",
+    "افتح الملف، غيّر رقم، وشوف الآلة تتغير."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "قلّه يكتب الأسماء بالعربي، وإلا يكتبها بالإنكليزي. القلب اللي بالفيديو أخذ ٣٢ دقيقة.",
+   "kind": "reel",
+   "skills": [
+    "Anatomy"
+   ]
+  },
+  {
+   "code": "Dgjhcznzd7k",
+   "href": "https://www.instagram.com/reel/Dgjhcznzd7k/",
+   "pending": false,
+   "posted_at": "2026-12-05T05:25Z",
+   "slug": "lecture",
+   "title_ar": "كلود يتفرج على محاضرتك",
+   "intro_ar": "Claude يتفرج على محاضرتك، ويطلعلك ملخص وأسئلة امتحان. بكلود كود، مو بالشات.",
+   "steps_ar": [
+    "نزّل مهارة claude-video من GitHub.",
+    "اكتب /watch، الصق رابط المحاضرة، واطلب ملخص و١٠ أسئلة.",
+    "اسأله شنو كان مكتوب بأي سلايد."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "المحاضرة ساعة وأكثر؟ قطّعها، أو استخدم NotebookLM، أو مفتاح Gemini.",
+   "kind": "reel",
+   "skills": [
+    "/watch (claude-video)"
+   ]
+  },
+  {
+   "code": "Dgg0cGUulhA",
+   "href": "https://www.instagram.com/reel/Dgg0cGUulhA/",
+   "pending": false,
+   "posted_at": "2026-12-04T04:13Z",
+   "slug": "check-github",
+   "title_ar": "افحص رابط GitHub",
+   "intro_ar": "رابط GitHub تحت كل فيديو ذكاء اصطناعي؟ افحصه بـ Claude. ٣ حركات قبل ما تنصّب أي أداة:",
+   "steps_ar": [
+    "النجوم: ٢٠ ألف وفوق يعني ناس كثير جرّبوها قبلك.",
+    "آخر تحديث: إذا صار له سنة، صاحبه نساه. اتركه.",
+    "انسخ الرابط ودزّه لكلود واسأله."
+   ],
+   "prompts": [
+    {
+     "label_ar": "السؤال اللي تدزّه لكلود ويا الرابط",
+     "text": "هل هذا رسمي؟ بيه مشكلة؟ شنو يسوي؟ يفيدني لو ما يفيدني؟ قبل ما أنصّبه"
+    }
+   ],
+   "links": [],
+   "note_ar": "",
+   "kind": "reel",
+   "skills": [
+    "HyperFrames"
+   ]
+  },
+  {
+   "code": "DgeVuVdKlcc",
+   "href": "https://www.instagram.com/reel/DgeVuVdKlcc/",
+   "pending": false,
+   "posted_at": "2026-12-03T05:06Z",
+   "slug": "video-skills",
+   "title_ar": "٣ سكلز للمونتاج بكلود",
+   "intro_ar": "Claude لكل مونتير: ٣ سكلز، كل فيديو بشكل غير. كلها لـ Claude Code.",
+   "steps_ar": [
+    "Bang Motion: مقدمة فيديو والكاميرا تتحرك.",
+    "Vox Explainer: موضوع واحد يصير فيديو شرح بالصوت والموسيقى (يصرف رصيد، ٣–٨ دولار للفيلم).",
+    "Claude Drawing: يرسم بالكود، بدون موديل صور، ٨٣ ستايل."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "",
+   "kind": "reel",
+   "skills": [
+    "Bang Motion",
+    "Vox Explainer",
+    "Claude Drawing"
+   ]
+  },
+  {
+   "code": "Dgb9ZLxtTHU",
+   "href": "https://www.instagram.com/reel/Dgb9ZLxtTHU/",
+   "pending": false,
+   "posted_at": "2026-12-02T06:55Z",
+   "slug": "dentists",
+   "title_ar": "مساعد عيادة الأسنان",
+   "intro_ar": "ابنِ مساعد لعيادة الأسنان بـ Gemini و Claude.",
+   "steps_ar": [
+    "الأدوات: Gemini Live (الكاميرا على النشرة)، و Claude مع Small Business plugin لردود التقييمات.",
+    "السكلز: شرح الخطة وعرض سعر، تعليمات بعد العلاج، منشورات.",
+    "الريبوهات: DentalSegmentator و Weasis و Easy!Appointments."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "SlicerDentalSegmentator",
+     "url": "https://github.com/gaudot/SlicerDentalSegmentator"
+    },
+    {
+     "label": "Weasis",
+     "url": "https://github.com/nroduit/Weasis"
+    },
+    {
+     "label": "Easy!Appointments",
+     "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+     "label": "Anthropic skills: docx, pdf, xlsx",
+     "url": "https://github.com/anthropics/skills"
+    }
+   ],
+   "note_ar": "لا تحط أشعة أو اسم مريض بأي أداة عامة. أدوات مساعدة، والتشخيص قرارك.",
+   "kind": "reel",
+   "skills": [
+    "Dental AI Skills"
+   ]
+  },
+  {
+   "code": "DgbsWeZAhv-",
+   "href": "https://www.instagram.com/reel/DgbsWeZAhv-/",
+   "pending": false,
+   "posted_at": "2026-12-02T04:26Z",
+   "slug": "lawyers",
+   "title_ar": "مساعد المحامي",
+   "intro_ar": "ابنِ مساعد محامي ذكي بـ Claude. نفس العدة بثلاث خطوات:",
+   "steps_ar": [
+    "الأدوات: Claude Cowork وClaude بالـ Word وGemini Notebook لملفات القضية.",
+    "السكلز: claude-for-legal من Anthropic، وثلاث سكلز لشغلك.",
+    "ريبوهات مفتوحة: docassemble وPython-Redlines وStirling-PDF."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Legal plugin لـ Claude Cowork",
+     "url": "https://claude.com/marketplace/plugins/legal"
+    },
+    {
+     "label": "Claude بالـ Word",
+     "url": "https://claude.com/docs/office-agents/word"
+    },
+    {
+     "label": "docassemble",
+     "url": "https://github.com/jhpyle/docassemble"
+    },
+    {
+     "label": "Python-Redlines",
+     "url": "https://github.com/JSv4/Python-Redlines"
+    },
+    {
+     "label": "Stirling-PDF",
+     "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+    }
+   ],
+   "note_ar": "اللي يطلع مسودة، والمحامي يراجعها ويعتمدها. Cowork وClaude بالـ Word يحتاجن اشتراك Claude مدفوع.",
+   "kind": "reel",
+   "skills": [
+    "Claude for Legal"
+   ]
+  },
+  {
+   "code": "DgW29wbJWD_",
+   "href": "https://www.instagram.com/reel/DgW29wbJWD_/",
+   "pending": false,
+   "posted_at": "2026-11-30T07:22Z",
+   "slug": "accountants",
+   "title_ar": "مساعد المحاسب",
+   "intro_ar": "ابنِ مساعد محاسب ذكي بـ Claude Cowork، يطابق المعاملات ويجهز التقارير المالية.",
+   "steps_ar": [
+    "نزّل Finance plugin من Anthropic.",
+    "خصّصه حسب نظام دولتك وشركتك وشغلك.",
+    "اربطه بملفات Excel، أو بالنظام المحاسبي عن طريق MCP."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Finance plugin من Anthropic",
+     "url": "https://claude.com/marketplace/plugins/finance"
+    }
+   ],
+   "note_ar": "وإنت تراجع النتائج وتعتمدها. يحتاج اشتراك Claude مدفوع.",
+   "kind": "reel",
+   "skills": [
+    "Knowledge Work Plugins"
+   ]
+  },
+  {
+   "code": "DgUI8G5Jkyc",
+   "href": "https://www.instagram.com/reel/DgUI8G5Jkyc/",
+   "pending": false,
+   "posted_at": "2026-11-29T06:02Z",
+   "slug": "restaurant-orders",
+   "title_ar": "مطعمك يستلم الطلبات ٢٤ ساعة على واتساب بـ ChatGPT",
+   "intro_ar": "مطعم Rusty's بكاليفورنيا عنده مساعد ذكي يرد على مكالمات الزبائن ويستلم الطلبات. نفس الفكرة لمطعمك بثلاث أدوات:",
+   "steps_ar": [
+    "واتساب: الزبون يكتب طلبه.",
+    "شات جي بي تي: يفهم الطلب ويرتّبه.",
+    "n8n: يربطهم ويوصل الطلب لمطعمك."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "وما تحتاج أقوى موديل: موديل رخيص من جيميناي أو كلود (هايكو) أو شات جي بي تي يكفي.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "DgEfaodxnCA",
+   "href": "https://www.instagram.com/reel/DgEfaodxnCA/",
+   "pending": false,
+   "posted_at": "2026-11-23T04:10Z",
+   "slug": "learn-editing",
+   "title_ar": "تعلّم المونتاج من أنجح الناس",
+   "intro_ar": "تعلّم المونتاج من أنجح الناس مع Claude. ثلاث حركات من فيديو ناجح:",
+   "steps_ar": [
+    "بدأ بالمشاكل، وخلّى الرقم للآخر.",
+    "كل مشكلة بثلاث خطوات: المشكلة، السبب، الحل.",
+    "كل كلمة يقولها تصير شي بالشاشة."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "أي فيديو تحب تتعلم منه؟ اكتبلي بالتعليقات، وأرد عليك برابط الأداة.",
+   "kind": "reel",
+   "skills": [
+    "rea-video"
+   ]
+  },
+  {
+   "code": "Df1Mx_1P8By",
+   "href": "https://www.instagram.com/reel/Df1Mx_1P8By/",
+   "pending": false,
+   "posted_at": "2026-11-17T05:39Z",
+   "slug": "video-notes",
+   "title_ar": "علّم كلود من أي فيديو",
+   "intro_ar": "أي فيديو تعليمي بالإنجليزي، كلود يحوله لملاحظات تقراها. للطلاب وكل واحد يتعلم من يوتيوب.",
+   "steps_ar": [],
+   "prompts": [],
+   "links": [],
+   "note_ar": "بدل ما تعيد الفيديو عشر مرات، كلود يطلعلك الأفكار المهمة مرتبة تراجعها بدقايق.",
+   "kind": "reel",
+   "skills": [
+    "/watch (claude-video)"
+   ]
+  },
+  {
+   "code": "Dfvvee6xIAb",
+   "href": "https://www.instagram.com/reel/Dfvvee6xIAb/",
+   "pending": false,
+   "posted_at": "2026-11-15T02:47Z",
+   "slug": "eli5",
+   "title_ar": "اشرح لي كأني طفل",
+   "intro_ar": "جملة وحدة تخلّي كلود يشرحلك أي شي بالصور.",
+   "steps_ar": [
+    "شنو تسوّي: بدل ما كلود يرد بثلاث فقرات ما تقراها، يسوّيلك صفحة وحدة، رسومات كبيرة وكلام قليل.",
+    "جرّبها على ملف ما تفهمه: عقد شغل طويل، ارفعه واسأله «شنو حقوقي؟»",
+    "شلون تحصّلها: انسخ الجملة بأي محادثة ويا كلود، ووراها سؤالك. وبكلود كود، سطرين ويصير عندك أمر جاهز."
+   ],
+   "prompts": [
+    {
+     "label_ar": "الجملة: انسخها بأي محادثة ويا كلود، ووراها سؤالك",
+     "text": "اشرحلي كأني ما أعرف أي شي عن الموضوع، بصفحة ويب بيها صور كبيرة، وكلام قليل"
+    },
+    {
+     "label_ar": "نفس الجملة بالإنكليزي، مثل ما هي بملف الأداة",
+     "text": "Explain like I'm someone who knows nothing about this topic, using a HTML artifact with big pictures and few words."
+    }
+   ],
+   "links": [],
+   "note_ar": "",
+   "kind": "reel",
+   "skills": [
+    "ELI5"
+   ]
+  },
+  {
+   "code": "DfphlQYSk_X",
+   "href": "https://www.instagram.com/reel/DfphlQYSk_X/",
+   "pending": false,
+   "posted_at": "2026-11-12T16:50Z",
+   "slug": "roast-room",
+   "title_ar": "مجلس المستشارين",
+   "intro_ar": "سبع مستشارين بحاسبتك يتناقشون على قرارك قبل لا تصرف فلس.",
+   "steps_ar": [
+    "كل واحد يعطي كل خيار درجة من عشرة.",
+    "بعدين يتناقشون ويصوتون.",
+    "وإذا واحد بس شاف خطر يدمرك، الحكم ما يطلع «سوّيها»."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "تشتغل بكلود كود بس تاكل من حدود اشتراكك. وتذكر هذولا مو الناس الحقيقيين، نسخ مبنية على كلامهم المنشور.",
+   "kind": "reel",
+   "skills": [
+    "Roast Room"
+   ]
+  },
+  {
+   "code": "Dfm81adS3W5",
+   "href": "https://www.instagram.com/reel/Dfm81adS3W5/",
+   "pending": false,
+   "posted_at": "2026-11-11T16:50Z",
+   "slug": "hairline",
+   "title_ar": "رسومات تتبع الماوس",
+   "intro_ar": "رسمة تلحق الماوس، وما رسمها ولا مصمم، كلود رسمها. الأداة اسمها هيرلاين، سكل تنضاف لكلود كود بثلاث خطوات:",
+   "steps_ar": [
+    "انسخ رابط GitHub (تحت، ببطاقة السكل).",
+    "افتح كلود كود، الصق الرابط، واطلب منه يثبّتها.",
+    "اكتب الأمر وبعدين فكرتك، مثلاً استكان جاي."
+   ],
+   "prompts": [],
+   "links": [],
+   "note_ar": "كلود يقترح عليك ثلاث أفكار، تختار وحدة ويرسمها، يفحصها على عشر قواعد تصميم، ويجربها بمتصفح حقيقي. وبالأخير يسلمك ملف واحد بس، تفتحه وتشتغل.",
+   "kind": "reel",
+   "skills": [
+    "Hairline"
+   ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "claude-in-chrome",
+   "title_ar": "٣ شغلات مملة يسويها Claude بمتصفحك",
+   "intro_ar": "لكل واحد شغله على المتصفح، مع «كلود في كروم»:",
+   "steps_ar": [
+    "البحث الطويل. قلّه: دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام",
+    "الاستمارة المملة. انطيه ملاحظاتك وقلّه: عبّيها، بس وقّف قبل الإرسال",
+    "عندك موقع؟ قلّه: جرّبه كأنك زبون، وطلّعلي أي خلل"
+   ],
+   "prompts": [
+    {
+     "label_ar": "البحث الطويل",
+     "text": "دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام"
+    },
+    {
+     "label_ar": "الاستمارة المملة",
+     "text": "عبّيها، بس وقّف قبل الإرسال"
+    },
+    {
+     "label_ar": "عندك موقع؟",
+     "text": "جرّبه كأنك زبون، وطلّعلي أي خلل"
+    }
+   ],
+   "links": [
+    {
+     "label": "«كلود في كروم»: إضافة لمتصفح كروم",
+     "url": "https://claude.com/chrome"
+    }
+   ],
+   "note_ar": "يحتاج اشتراك مدفوع بكلود.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "flashcards",
+   "title_ar": "ChatGPT يحوّل أغلاطك بالامتحان لبطاقات مراجعة",
+   "intro_ar": "",
+   "steps_ar": [
+    "الصق الأسئلة اللي غلطت بيها واطلب بطاقة لكل غلطة: سؤال بوجه، وجواب قصير بالوجه الثاني",
+    "قلّه يحطها بجدول بعمودين، السؤال والجواب، وينزّلها كملف",
+    "استورد الملف بـ Anki، ويرجعلك كل بطاقة بالوقت اللي تقرب تنساها"
+   ],
+   "prompts": [
+    {
+     "label_ar": "البرومبت ١: الصق الأسئلة وأجوبتك مكان القوسين",
+     "text": "هاي أسئلة غلطت بيها بالامتحان التجريبي: (الصق الأسئلة وأجوبتك) سويلي بطاقة لكل غلطة، سؤال بوجه، وجواب قصير بالوجه الثاني."
+    },
+    {
+     "label_ar": "البرومبت ٢",
+     "text": "حطها بجدول بعمودين، السؤال والجواب، ونزّلها كملف CSV."
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "Anki بالحاسبة",
+     "url": "https://apps.ankiweb.net"
+    }
+   ],
+   "note_ar": "تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile.",
+   "kind": "reel",
+   "skills": []
+  }
+ ],
+ "pages": [
+  {
+   "slug": "five-beginner-skills",
+   "title_ar": "٥ سكلز يبدأ بها كل مبتدئ",
+   "title_en": "5 skills every beginner should start with",
+   "skills": [
+    {
+     "name": "Humanizer",
+     "by": "blader",
+     "stars": 78329,
+     "cc": [
+      "/plugin marketplace add blader/humanizer",
+      "/plugin install humanizer@humanizer"
+     ],
+     "term": null,
+     "reel": "Dgl_IPpNPju",
+     "tiles": [
+      "start",
+      "market"
+     ],
+     "pending": false,
+     "url": "https://github.com/blader/humanizer",
+     "short": "github.com/blader/humanizer",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "يعيد كتابة نصّك حتى لا يبدو مكتوباً بالذكاء الاصطناعي.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": null,
+      "app": "طريقة صاحب السكل: من صفحة المستودع اضغط <span dir=\"ltr\">Code › Download ZIP</span>، ثم ارفع الملف من <span dir=\"ltr\">Customize › Skills</span>.",
+      "needs": null,
+      "try": "<span dir=\"ltr\"><code>/humanizer</code></span> ثم الصق نصّك",
+      "note": "مبني على أنماط الكتابة الإنجليزية، ولم نجرّبه على العربية بعد.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٧٨ ألف"
+     },
+     "en": {
+      "what": "Rewrites your text so it doesn't read as AI-written.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": null,
+      "app": "The maker's way: on the repo page press Code › Download ZIP, then upload the file in Customize › Skills.",
+      "needs": null,
+      "try": "<code>/humanizer</code>, then paste your text",
+      "note": "Built on English writing patterns; not tried on Arabic yet.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "78k"
+     }
+    },
+    {
+     "name": "Skill Creator",
+     "by": "Anthropic",
+     "stars": 205819,
+     "cc": [
+      "/plugin marketplace add anthropics/skills",
+      "/plugin install example-skills@anthropic-agent-skills"
+     ],
+     "term": null,
+     "reel": "Dgl_IPpNPju",
+     "tiles": [
+      "start"
+     ],
+     "pending": false,
+     "url": "https://github.com/anthropics/skills",
+     "short": "github.com/anthropics/skills",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "يحوّل أي شغل تكرره إلى سكل جاهز، فلا تشرحه لكلود مرة ثانية.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": null,
+      "app": "موجود في تطبيق كلود. بعد ما تنتهي من شغلة وتعجبك النتيجة، اطلب منه أن يحوّلها إلى سكل.",
+      "needs": null,
+      "try": "«حوّل هذه المحادثة إلى سكل»",
+      "note": null,
+      "steps": null,
+      "licence": "لكل سكل رخصته داخل مجلده",
+      "stars": "٢٠٥ ألف"
+     },
+     "en": {
+      "what": "Turns any job you repeat into a ready skill, so you never explain it to Claude again.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": null,
+      "app": "Already in the Claude app. When you finish a job and like the result, ask Claude to turn it into a skill.",
+      "needs": null,
+      "try": "\"Turn this chat into a skill\"",
+      "note": null,
+      "steps": null,
+      "licence": "Each skill carries its own licence in its folder",
+      "stars": "205k"
+     }
+    },
+    {
+     "name": "Excel",
+     "by": "Anthropic",
+     "stars": null,
+     "cc": [
+      "/plugin marketplace add anthropics/skills",
+      "/plugin install document-skills@anthropic-agent-skills"
+     ],
+     "term": null,
+     "reel": "Dgl_IPpNPju",
+     "tiles": [
+      "start",
+      "accountant"
+     ],
+     "pending": false,
+     "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+     "short": "support.claude.com/en/articles/12512180-using-skills-in-claude",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "أعطه أرقامك، فيرجع لك ملف Excel حقيقي بالجداول والمعادلات.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": null,
+      "app": "موجود في تطبيق كلود. فعّل <span dir=\"ltr\">Code execution and file creation</span> من <span dir=\"ltr\">Settings › Capabilities</span>، ثم اطلب الملف.",
+      "needs": null,
+      "try": "«اصنع لي جدول Excel لمصاريف الشهر مع المعادلات»",
+      "note": null,
+      "steps": null,
+      "licence": null,
+      "stars": null
+     },
+     "en": {
+      "what": "Give it your numbers and it hands back a real Excel file, with tables and formulas.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": null,
+      "app": "Already in the Claude app. Turn on \"Code execution and file creation\" in Settings › Capabilities, then ask for the file.",
+      "needs": null,
+      "try": "\"Make me an Excel sheet of this month's expenses, with formulas\"",
+      "note": null,
+      "steps": null,
+      "licence": null,
+      "stars": null
+     }
+    },
+    {
+     "name": "Caveman",
+     "by": "Julius Brussee",
+     "stars": 125592,
+     "cc": [
+      "/plugin marketplace add JuliusBrussee/caveman",
+      "/plugin install caveman@caveman"
+     ],
+     "term": null,
+     "reel": "Dgl_IPpNPju",
+     "tiles": [
+      "save"
+     ],
+     "pending": false,
+     "url": "https://github.com/JuliusBrussee/caveman",
+     "short": "github.com/JuliusBrussee/caveman",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يجعل كلود يجاوب بكلام قليل جداً، فيكفيك استخدامك مدة أطول.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "<span dir=\"ltr\"><code>/caveman</code></span> ثم اسأل سؤالك",
+      "note": "مصمّم على الجمل الإنجليزية القصيرة.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "١٢٥ ألف"
+     },
+     "en": {
+      "what": "Makes Claude answer in very few words, so your usage lasts longer.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "<code>/caveman</code>, then ask your question",
+      "note": "Designed around short English phrasing.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "125k"
+     }
+    },
+    {
+     "name": "PowerPoint",
+     "by": "Anthropic",
+     "stars": null,
+     "cc": [
+      "/plugin marketplace add anthropics/skills",
+      "/plugin install document-skills@anthropic-agent-skills"
+     ],
+     "term": null,
+     "reel": "Dgl_IPpNPju",
+     "tiles": [
+      "start"
+     ],
+     "pending": false,
+     "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+     "short": "support.claude.com/en/articles/12512180-using-skills-in-claude",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "يصنع عرض PowerPoint كاملاً، ملفاً جاهزاً للتنزيل. ومعه أيضاً Word و PDF.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": "هو نفس أمر Excel، فإذا نصّبته مرة يكفي.",
+      "app": "موجود في تطبيق كلود، بنفس إعداد Excel.",
+      "needs": null,
+      "try": "«اصنع لي عرضاً من عشر شرائح عن مشروعي»",
+      "note": null,
+      "steps": null,
+      "licence": null,
+      "stars": null
+     },
+     "en": {
+      "what": "Makes a full PowerPoint deck as a ready file to download. Word and PDF come with it too.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": "It's the same command as Excel, so once is enough.",
+      "app": "Already in the Claude app, with the same setting as Excel.",
+      "needs": null,
+      "try": "\"Make me a ten-slide deck about my project\"",
+      "note": null,
+      "steps": null,
+      "licence": null,
+      "stars": null
+     }
+    }
+   ]
+  },
+  {
+   "slug": "video-skills",
+   "title_ar": "٣ سكلز للمونتاج بكلود",
+   "title_en": "3 skills to make videos with Claude",
+   "skills": [
+    {
+     "name": "Bang Motion",
+     "by": "Bang Tutorial",
+     "stars": 3607,
+     "cc": [
+      "/plugin marketplace add bangtutorial/bang-motion",
+      "/plugin install bang-motion@bang-motion"
+     ],
+     "term": null,
+     "reel": "DgeVuVdKlcc",
+     "tiles": [
+      "video"
+     ],
+     "pending": false,
+     "url": "https://github.com/bangtutorial/bang-motion",
+     "short": "github.com/bangtutorial/bang-motion",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يصنع مقدمات وموشن كرافك للفيديو داخل المتصفح.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "لتصدير الفيديو MP4 تحتاج Node و ffmpeg على جهازك.",
+      "try": "«اصنع لي مقدمة خمس ثوانٍ لقناتي»",
+      "note": "للكتابة العربية: اطلب أن تتحرك الكلمة كاملة، لا حرفاً حرفاً، حتى تبقى الحروف متصلة.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٣٫٦ ألف"
+     },
+     "en": {
+      "what": "Makes video openers and motion graphics in the browser.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "To export an MP4 you need Node and ffmpeg on your computer.",
+      "try": "\"Make me a five-second opener for my channel\"",
+      "note": "For Arabic text: ask it to animate whole words, never letter by letter, so the letters stay joined.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "3.6k"
+     }
+    },
+    {
+     "name": "Vox Explainer",
+     "by": "CK42BB",
+     "stars": 416,
+     "cc": null,
+     "term": [
+      "git clone https://github.com/CK42BB/vox-explainer-skill ~/.claude/skills/vox-explainer"
+     ],
+     "reel": "DgeVuVdKlcc",
+     "tiles": [
+      "video"
+     ],
+     "pending": false,
+     "url": "https://github.com/CK42BB/vox-explainer-skill",
+     "short": "github.com/CK42BB/vox-explainer-skill",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يحوّل أي موضوع إلى فيديو شرح بأسلوب Vox: نص، صوت، صور، حركة، وموسيقى.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "مفتاح من Atlas Cloud، يُدفع حسب الاستعمال. صاحب السكل يقدّر الكلفة بين ٣ و٨ دولارات لكل فيديو مدته دقيقة (أسعار يوليو ٢٠٢٦). وتحتاج ffmpeg على جهازك.",
+      "try": "«اصنع فيديو شرح عن تاريخ القهوة»",
+      "note": "أمر التنصيب في صفحة السكل فيه كلمة YOURUSER. الأمر الصحيح هو الذي هنا. ولم نتأكد بعد أن صوته يتكلم العربية.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٤١٦"
+     },
+     "en": {
+      "what": "Turns any topic into a Vox-style explainer video: script, voice, images, motion and music.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "An Atlas Cloud key, paid per use. The maker estimates $3 to $8 per one-minute film (July 2026 prices). You also need ffmpeg on your computer.",
+      "try": "\"Make an explainer video about the history of coffee\"",
+      "note": "The install line on the skill's page says YOURUSER; the right one is the line here. We haven't checked whether its voice speaks Arabic.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "416"
+     }
+    },
+    {
+     "name": "Claude Drawing",
+     "by": "cloveric",
+     "stars": 603,
+     "cc": null,
+     "term": [
+      "git clone https://github.com/cloveric/claude-drawing-skill.git ~/.claude/skills/claude-drawing",
+      "pip install -r ~/.claude/skills/claude-drawing/requirements.txt"
+     ],
+     "reel": "DgeVuVdKlcc",
+     "tiles": [
+      "design"
+     ],
+     "pending": false,
+     "url": "https://github.com/cloveric/claude-drawing-skill",
+     "short": "github.com/cloveric/claude-drawing-skill",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يجعل كلود يرسم لوحات بالكود، بـ ٨٣ أسلوباً من الحبر إلى الألوان المائية.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Python على جهازك.",
+      "try": "«ارسم لي منظر غروب بأسلوب الألوان المائية»",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٦٠٣"
+     },
+     "en": {
+      "what": "Makes Claude paint pictures with code, in 83 styles from ink wash to watercolour.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Python on your computer.",
+      "try": "\"Paint me a sunset in watercolour style\"",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "603"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "eli5",
+   "title_ar": "اشرح لي كأني طفل (ELI5)",
+   "title_en": "Explain it like I'm five (ELI5)",
+   "skills": [
+    {
+     "name": "ELI5",
+     "by": "Claude community plugins",
+     "stars": 4999,
+     "cc": [
+      "/plugin marketplace add anthropics/claude-plugins-community",
+      "/plugin install eli5@claude-community"
+     ],
+     "term": null,
+     "reel": "Dfvvee6xIAb",
+     "tiles": [
+      "study"
+     ],
+     "pending": false,
+     "url": "https://github.com/anthropics/claude-plugins-community",
+     "short": "github.com/anthropics/claude-plugins-community",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يشرح أي موضوع في صفحة صور كبيرة وكلام قليل.",
+      "where": "Claude Code، و Claude Cowork",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "<span dir=\"ltr\"><code>/eli5</code></span> كيف يعمل الإنترنت",
+      "note": "أنثروبيك ستغلق قائمة الإضافات هذه، فقد يتوقف الأمر. إذا توقف، ابحث عن ELI5 في <span dir=\"ltr\">claude.com/plugins</span>. ولم نجرّب الشرح بالعربية بعد.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "٤٫٩ ألف"
+     },
+     "en": {
+      "what": "Explains any topic as one page of big pictures and few words.",
+      "where": "Claude Code and Claude Cowork",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "<code>/eli5 how the internet works</code>",
+      "note": "Anthropic is retiring this plugin list, so these commands may stop working. If they do, look for ELI5 at claude.com/plugins. Not tried in Arabic yet.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "4.9k"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hairline",
+   "title_ar": "رسومات تتبع الماوس (Hairline)",
+   "title_en": "Drawings that follow your mouse (Hairline)",
+   "skills": [
+    {
+     "name": "Hairline",
+     "by": "Lucas Markes",
+     "stars": 4680,
+     "cc": null,
+     "term": [
+      "npx skills add lucasmarkes/hairline"
+     ],
+     "reel": "Dfm81adS3W5",
+     "tiles": [
+      "design"
+     ],
+     "pending": false,
+     "url": "https://github.com/lucasmarkes/hairline",
+     "short": "github.com/lucasmarkes/hairline",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يرسم شخصيات من خطوط تتحرك مع مؤشر الماوس، في ملف HTML واحد تضيفه لموقعك.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node على جهازك.",
+      "try": "«ارسم لي شخصية Hairline لقطة تلاحق الماوس»",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٤٫٦ ألف"
+     },
+     "en": {
+      "what": "Draws line figures that move with your mouse pointer, as one HTML file you can add to your site.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node on your computer.",
+      "try": "\"Draw me a Hairline figure of a cat chasing the mouse\"",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "4.6k"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "watch",
+   "title_ar": "كلود يشاهد أي فيديو (/watch)",
+   "title_en": "Claude watches any video (/watch)",
+   "skills": [
+    {
+     "name": "/watch (claude-video)",
+     "by": "bradautomates",
+     "stars": 23099,
+     "cc": [
+      "/plugin marketplace add bradautomates/claude-video",
+      "/plugin install watch@claude-video"
+     ],
+     "term": null,
+     "reel": "Df1Mx_1P8By",
+     "tiles": [
+      "study"
+     ],
+     "pending": false,
+     "url": "https://github.com/bradautomates/claude-video",
+     "short": "github.com/bradautomates/claude-video",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "كلود يشاهد فيديو يوتيوب أو محاضرة، ثم يجاوبك عنها.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Python 3.10 أو أحدث، و ffmpeg، و yt-dlp. على الماك: <span dir=\"ltr\"><code>brew install python ffmpeg yt-dlp</code></span>",
+      "try": "<span dir=\"ltr\"><code>/watch</code></span> ثم رابط الفيديو، و«لخّص لي أهم النقاط»",
+      "note": "استعمله مع فيديوهاتك، أو فيديوهات يُسمح بتنزيلها.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٢٣ ألف"
+     },
+     "en": {
+      "what": "Claude watches a YouTube video or a lecture, then answers your questions about it.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Python 3.10 or newer, ffmpeg and yt-dlp. On a Mac: <code>brew install python ffmpeg yt-dlp</code>",
+      "try": "<code>/watch</code> with the video link, then \"summarise the main points\"",
+      "note": "Use it on your own videos, or videos you're allowed to download.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "23k"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "job-kits",
+   "title_ar": "سكلز جاهزة للمحاسبين والمحامين وأطباء الأسنان",
+   "title_en": "Ready skills for accountants, lawyers and dentists",
+   "skills": [
+    {
+     "name": "Knowledge Work Plugins",
+     "by": "Anthropic",
+     "stars": 37739,
+     "cc": [
+      "/plugin marketplace add anthropics/knowledge-work-plugins",
+      "/plugin install finance@knowledge-work-plugins"
+     ],
+     "term": null,
+     "reel": "DgW29wbJWD_",
+     "tiles": [
+      "accountant",
+      "lawyer"
+     ],
+     "pending": false,
+     "url": "https://github.com/anthropics/knowledge-work-plugins",
+     "short": "github.com/anthropics/knowledge-work-plugins",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "إضافات رسمية للشغل المكتبي: المحاسبة (finance)، القانون (legal)، التسويق (marketing)، والمشاريع الصغيرة (small-business).",
+      "where": "Claude Cowork، و Claude Code",
+      "cc_after": "بدّل <span dir=\"ltr\"><code>finance</code></span> بـ <span dir=\"ltr\"><code>legal</code></span> أو <span dir=\"ltr\"><code>marketing</code></span> أو <span dir=\"ltr\"><code>small-business</code></span>.",
+      "app": "في Claude Cowork: ثبّتها من <span dir=\"ltr\">claude.com/plugins</span>.",
+      "needs": "خطة كلود مدفوعة.",
+      "try": "«طابق كشف البنك مع دفتر الحسابات لهذا الشهر»",
+      "note": "النتائج مسودات يراجعها مختص قبل اعتمادها.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "٣٧ ألف"
+     },
+     "en": {
+      "what": "Official plugins for office work: accounting (finance), law (legal), marketing, and small businesses (small-business).",
+      "where": "Claude Cowork and Claude Code",
+      "cc_after": "Swap <code>finance</code> for <code>legal</code>, <code>marketing</code> or <code>small-business</code>.",
+      "app": "In Claude Cowork: install them from claude.com/plugins.",
+      "needs": "A paid Claude plan.",
+      "try": "\"Reconcile this month's bank statement with the ledger\"",
+      "note": "The results are drafts for a professional to review.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "37k"
+     }
+    },
+    {
+     "name": "Claude for Legal",
+     "by": "Anthropic",
+     "stars": 10202,
+     "cc": [
+      "/plugin marketplace add anthropics/claude-for-legal",
+      "/plugin install commercial-legal@claude-for-legal"
+     ],
+     "term": null,
+     "reel": "DgbsWeZAhv-",
+     "tiles": [
+      "lawyer"
+     ],
+     "pending": false,
+     "url": "https://github.com/anthropics/claude-for-legal",
+     "short": "github.com/anthropics/claude-for-legal",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "إضافات للمحامين: مراجعة العقود بنداً بنداً، والخصوصية، وقانون الشركات.",
+      "where": "Claude Cowork، و Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "خطة كلود مدفوعة.",
+      "try": "«راجع هذا العقد وعلّم البنود الخطرة»",
+      "note": "مبنية على القانون الأمريكي والبريطاني، ولا تعرف قوانين الدول العربية. كل نتيجة يراجعها محامٍ.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "١٠ ألف"
+     },
+     "en": {
+      "what": "Plugins for lawyers: contract review clause by clause, privacy and corporate law.",
+      "where": "Claude Cowork and Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "A paid Claude plan.",
+      "try": "\"Review this contract and flag the risky clauses\"",
+      "note": "Built around US and UK law; it doesn't know Arab countries' laws. A lawyer reviews every result.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "10k"
+     }
+    },
+    {
+     "name": "Dental AI Skills",
+     "by": "Tuminha",
+     "stars": 9,
+     "cc": null,
+     "term": [
+      "git clone https://github.com/Tuminha/dental-ai-skills.git",
+      "cp -r dental-ai-skills/research-critic ~/.claude/skills/"
+     ],
+     "reel": "Dgb9ZLxtTHU",
+     "tiles": [
+      "dentist"
+     ],
+     "pending": false,
+     "url": "https://github.com/Tuminha/dental-ai-skills",
+     "short": "github.com/Tuminha/dental-ai-skills",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "سكلز لأطباء الأسنان: نقد الأبحاث، مراجعة الأدلة السريرية، وصناعة المحتوى.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": "انسخ أي سكل آخر من المجلد بنفس الطريقة. القائمة في صفحة المستودع.",
+      "app": "صاحب السكلز يشرح طريقة تطبيق كلود في صفحته (Option A).",
+      "needs": null,
+      "try": "«انقد هذه الدراسة وقل لي نقاط ضعفها»",
+      "note": "مستودع صغير من شخص واحد (٩ نجوم). وليس نصيحة طبية.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٩"
+     },
+     "en": {
+      "what": "Skills for dentists: research critique, clinical evidence review and content creation.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": "Copy any other skill from the folder the same way; the list is on the repo page.",
+      "app": "The maker explains the Claude app way on the repo page (Option A).",
+      "needs": null,
+      "try": "\"Critique this study and tell me its weak points\"",
+      "note": "A small repo by one person (9 stars). Not medical advice.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "9"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "older-reels",
+   "title_ar": "من فيديوهات سابقة",
+   "title_en": "From earlier videos",
+   "skills": [
+    {
+     "name": "Roast Room",
+     "by": "Nate Herk",
+     "stars": 2413,
+     "cc": null,
+     "term": [
+      "git clone https://github.com/nateherkai/roast-room.git",
+      "cd roast-room",
+      "claude"
+     ],
+     "reel": "DfphlQYSk_X",
+     "tiles": [
+      "decide"
+     ],
+     "pending": false,
+     "url": "https://github.com/nateherkai/roast-room",
+     "short": "github.com/nateherkai/roast-room",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "مجلس مستشارين بالذكاء الاصطناعي يناقش قرار مشروعك، ثم يعطيك حكماً وتقريراً.",
+      "where": "Claude Code",
+      "cc_after": "ثم اكتب داخل Claude Code <span dir=\"ltr\"><code>/roast-room</code></span> وبعده قرارك.",
+      "app": null,
+      "needs": "Node 20 أو أحدث.",
+      "try": "<span dir=\"ltr\"><code>/roast-room</code></span> هل أفتح فرعاً ثانياً لمطعمي؟",
+      "note": "المستشارون يقلّدون أسلوب أشخاص معروفين، وليسوا هم.",
+      "steps": null,
+      "licence": "لا تذكرها صفحة المستودع",
+      "stars": "٢٫٤ ألف"
+     },
+     "en": {
+      "what": "A council of AI advisors argues over your business decision, then gives you a verdict and a report.",
+      "where": "Claude Code",
+      "cc_after": "Then type <code>/roast-room</code> inside Claude Code, followed by your decision.",
+      "app": null,
+      "needs": "Node 20 or newer.",
+      "try": "<code>/roast-room Should I open a second branch of my restaurant?</code>",
+      "note": "The advisors imitate well-known people's public styles; they are not those people.",
+      "steps": null,
+      "licence": "Not stated on the repo page",
+      "stars": "2.4k"
+     }
+    },
+    {
+     "name": "rea-video",
+     "by": "JuneYaooo",
+     "stars": 17189,
+     "cc": [
+      "/plugin marketplace add JuneYaooo/rea-video",
+      "/plugin install rea-video@rea-video"
+     ],
+     "term": null,
+     "reel": "DgEfaodxnCA",
+     "tiles": [
+      "video"
+     ],
+     "pending": false,
+     "url": "https://github.com/JuneYaooo/rea-video",
+     "short": "github.com/JuneYaooo/rea-video",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يفكّك أي فيديو لقطة لقطة، ويشرح لك كيف تعيد صنعه.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "«فكّك لي هذا الفيديو واشرح كيف أعيد صنعه» مع رابط الفيديو",
+      "note": "لا يقرأ الكتابة أو الكلام العربي بنفسه، فاطلب من كلود أن يراجع النتيجة.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "١٧ ألف"
+     },
+     "en": {
+      "what": "Breaks any video down shot by shot and explains how to remake it.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "\"Break this video down and tell me how to remake it\", with the video link",
+      "note": "It can't read Arabic text or speech by itself, so ask Claude to review the result.",
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "17k"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "more-skills",
+   "title_ar": "سكلز أخرى تستحق التجربة",
+   "title_en": "More skills worth trying",
+   "skills": [
+    {
+     "name": "HyperFrames",
+     "by": "HeyGen",
+     "stars": 97452,
+     "cc": [
+      "/plugin marketplace add heygen-com/hyperframes",
+      "/plugin install hyperframes@hyperframes"
+     ],
+     "term": null,
+     "reel": "Dgg0cGUulhA",
+     "tiles": [
+      "video"
+     ],
+     "pending": false,
+     "url": "https://github.com/heygen-com/hyperframes",
+     "short": "github.com/heygen-com/hyperframes",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "أداة من HeyGen: كلود يصنع فيديو موشن كرافك بالكود، أو يعدّل فيديوك.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "«اصنع لي فيديو ١٥ ثانية يعرض أرقام هذا الشهر»",
+      "note": null,
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "٩٧ ألف"
+     },
+     "en": {
+      "what": "HeyGen's tool: Claude makes motion-graphics video in code, or edits your footage.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "\"Make a 15-second video showing this month's numbers\"",
+      "note": null,
+      "steps": null,
+      "licence": "Apache-2.0",
+      "stars": "97k"
+     }
+    },
+    {
+     "name": "Anatomy",
+     "by": "wheresryan22",
+     "stars": 30847,
+     "cc": null,
+     "term": [
+      "npx skills add wheresryan22/anatomy -g -a claude-code"
+     ],
+     "reel": "Dgkl2hfNdGR",
+     "tiles": [
+      "study"
+     ],
+     "pending": false,
+     "url": "https://github.com/wheresryan22/anatomy",
+     "short": "github.com/wheresryan22/anatomy",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يرسم أي جهاز أو آلة رسماً ثلاثي الأبعاد تفكّكه قطعة قطعة.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node على جهازك.",
+      "try": "«ارسم لي محرك سيارة وفكّكه»",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٣٠ ألف"
+     },
+     "en": {
+      "what": "Draws any machine or object in 3D that you can take apart piece by piece.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node on your computer.",
+      "try": "\"Draw a car engine and take it apart\"",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "30k"
+     }
+    }
+   ]
+  }
+ ]
+}
