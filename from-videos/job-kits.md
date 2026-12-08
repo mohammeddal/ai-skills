@@ -19,7 +19,7 @@
 **الرابط:** <span dir="ltr">[github.com/anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)</span>، من Anthropic<br>
 **النجوم:** ٣٧ ألف<br>
 **الرخصة:** Apache-2.0<br>
-**يعمل في:** Claude Cowork، وClaude Code
+**يعمل في:** Claude Cowork، و Claude Code
 
 **التنصيب:** اكتب داخل Claude Code:
 
@@ -49,7 +49,7 @@
 **الرابط:** <span dir="ltr">[github.com/anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal)</span>، من Anthropic<br>
 **النجوم:** ١٠ ألف<br>
 **الرخصة:** Apache-2.0<br>
-**يعمل في:** Claude Cowork، وClaude Code
+**يعمل في:** Claude Cowork، و Claude Code
 
 **التنصيب:** اكتب داخل Claude Code:
 

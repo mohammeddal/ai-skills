@@ -107,7 +107,7 @@ PAGES = [
            note_ar="مصمّم على الجمل الإنجليزية القصيرة.",
            note_en="Designed around short English phrasing."),
       dict(name="PowerPoint", by="Anthropic", repo="https://support.claude.com/en/articles/12512180-using-skills-in-claude", stars=None, licence=None,
-           what_ar="يصنع عرض PowerPoint كاملاً، ملفاً جاهزاً للتنزيل. ومعه أيضاً Word وPDF.",
+           what_ar="يصنع عرض PowerPoint كاملاً، ملفاً جاهزاً للتنزيل. ومعه أيضاً Word و PDF.",
            what_en="Makes a full PowerPoint deck as a ready file to download. Word and PDF come with it too.",
            where_ar=CC_APP_AR, where_en=CC_APP_EN,
            cc=["/plugin marketplace add anthropics/skills", "/plugin install document-skills@anthropic-agent-skills"],
@@ -131,7 +131,7 @@ PAGES = [
            what_en="Makes video openers and motion graphics in the browser.",
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
            cc=["/plugin marketplace add bangtutorial/bang-motion", "/plugin install bang-motion@bang-motion"],
-           needs_ar="لتصدير الفيديو MP4 تحتاج Node وffmpeg على جهازك.",
+           needs_ar="لتصدير الفيديو MP4 تحتاج Node و ffmpeg على جهازك.",
            needs_en="To export an MP4 you need Node and ffmpeg on your computer.",
            try_ar="«اصنع لي مقدمة خمس ثوانٍ لقناتي»",
            try_en="\"Make me a five-second opener for my channel\"",
@@ -168,7 +168,7 @@ PAGES = [
       dict(name="ELI5", by="Claude community plugins", repo="anthropics/claude-plugins-community", stars=4999, licence="Apache-2.0",
            what_ar="يشرح أي موضوع في صفحة صور كبيرة وكلام قليل.",
            what_en="Explains any topic as one page of big pictures and few words.",
-           where_ar="Claude Code، وClaude Cowork", where_en="Claude Code and Claude Cowork",
+           where_ar="Claude Code، و Claude Cowork", where_en="Claude Code and Claude Cowork",
            cc=["/plugin marketplace add anthropics/claude-plugins-community", "/plugin install eli5@claude-community"],
            try_ar="<span dir=\"ltr\"><code>/eli5</code></span> كيف يعمل الإنترنت",
            try_en="`/eli5 how the internet works`",
@@ -203,7 +203,7 @@ PAGES = [
            what_en="Claude watches a YouTube video or a lecture, then answers your questions about it.",
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
            cc=["/plugin marketplace add bradautomates/claude-video", "/plugin install watch@claude-video"],
-           needs_ar="Python 3.10 أو أحدث، وffmpeg، وyt-dlp. على الماك: <span dir=\"ltr\"><code>brew install python ffmpeg yt-dlp</code></span>",
+           needs_ar="Python 3.10 أو أحدث، و ffmpeg، و yt-dlp. على الماك: <span dir=\"ltr\"><code>brew install python ffmpeg yt-dlp</code></span>",
            needs_en="Python 3.10 or newer, ffmpeg and yt-dlp. On a Mac: `brew install python ffmpeg yt-dlp`",
            try_ar="<span dir=\"ltr\"><code>/watch</code></span> ثم رابط الفيديو، و«لخّص لي أهم النقاط»",
            try_en="`/watch` with the video link, then \"summarise the main points\"",
@@ -221,7 +221,7 @@ PAGES = [
       dict(name="Knowledge Work Plugins", by="Anthropic", repo="anthropics/knowledge-work-plugins", stars=37739, licence="Apache-2.0",
            what_ar="إضافات رسمية للشغل المكتبي: المحاسبة (finance)، القانون (legal)، التسويق (marketing)، والمشاريع الصغيرة (small-business).",
            what_en="Official plugins for office work: accounting (finance), law (legal), marketing, and small businesses (small-business).",
-           where_ar="Claude Cowork، وClaude Code", where_en="Claude Cowork and Claude Code",
+           where_ar="Claude Cowork، و Claude Code", where_en="Claude Cowork and Claude Code",
            cc=["/plugin marketplace add anthropics/knowledge-work-plugins", "/plugin install finance@knowledge-work-plugins"],
            cc_after_ar="بدّل <span dir=\"ltr\"><code>finance</code></span> بـ <span dir=\"ltr\"><code>legal</code></span> أو <span dir=\"ltr\"><code>marketing</code></span> أو <span dir=\"ltr\"><code>small-business</code></span>.",
            cc_after_en="Swap `finance` for `legal`, `marketing` or `small-business`.",
@@ -235,7 +235,7 @@ PAGES = [
       dict(name="Claude for Legal", by="Anthropic", repo="anthropics/claude-for-legal", stars=10202, licence="Apache-2.0",
            what_ar="إضافات للمحامين: مراجعة العقود بنداً بنداً، والخصوصية، وقانون الشركات.",
            what_en="Plugins for lawyers: contract review clause by clause, privacy and corporate law.",
-           where_ar="Claude Cowork، وClaude Code", where_en="Claude Cowork and Claude Code",
+           where_ar="Claude Cowork، و Claude Code", where_en="Claude Cowork and Claude Code",
            cc=["/plugin marketplace add anthropics/claude-for-legal", "/plugin install commercial-legal@claude-for-legal"],
            needs_ar="خطة كلود مدفوعة.", needs_en="A paid Claude plan.",
            try_ar="«راجع هذا العقد وعلّم البنود الخطرة»",
@@ -319,7 +319,7 @@ PAGES = [
            cc=["/plugin marketplace add Leonxlnx/taste-skill", "/plugin install taste-skill@taste-skill"],
            try_ar="«صمّم لي صفحة هبوط لمقهى»", try_en="\"Design a landing page for a café\""),
       dict(name="Impeccable", by="Paul Bakaus", repo="pbakaus/impeccable", stars=123986, licence="Apache-2.0",
-           what_ar="أوامر تصميم لكلود مثل polish وbolder وcritique، لتحسين شكل الصفحة.",
+           what_ar="أوامر تصميم لكلود مثل polish و bolder و critique، لتحسين شكل الصفحة.",
            what_en="Design commands for Claude, such as polish, bolder and critique, to improve a page's look.",
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
            term=["npx impeccable install"],
@@ -364,7 +364,7 @@ PAGES = [
            what_en="A kit that makes Claude Code edit your videos, Reels and Shorts.",
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
            term=["git clone https://github.com/nateherkai/herk-edit-kit.git", "cd herk-edit-kit", "npm ci", "npm run setup"],
-           needs_ar="Node 22 أو أحدث، وGit، وffmpeg، وكروم. بعض الخدمات الإضافية تحتاج مفاتيح مدفوعة.",
+           needs_ar="Node 22 أو أحدث، و Git، و ffmpeg، وكروم. بعض الخدمات الإضافية تحتاج مفاتيح مدفوعة.",
            needs_en="Node 22 or newer, Git, ffmpeg and Chrome. Some optional services need paid keys.",
            try_ar="«منتج لي هذا الفيديو كريل مع كابشن»", try_en="\"Edit this video into a Reel with captions\""),
       dict(name="HyperFrames", by="HeyGen", repo="heygen-com/hyperframes", stars=97452, licence="Apache-2.0",
@@ -553,7 +553,39 @@ def replace_block(path, block):
     path.write_text(s[:i] + "\n" + block + "\n" + s[j:], encoding="utf-8")
 
 
+def site_data():
+    """The same list, shaped for a website page."""
+    import re
+    def html(s):  # English fields use `code`; Arabic fields already hold <span>/<code>
+        return re.sub(r"`([^`]+)`", r"<code>\1</code>", s) if s else s
+    pages = []
+    for p in PAGES:
+        items = []
+        for s in p["skills"]:
+            d = {k: s.get(k) for k in ("name", "by", "stars", "cc", "term")}
+            d["url"] = url(s["repo"]) if s.get("repo") else None
+            d["short"] = short(s["repo"]) if s.get("repo") else None
+            d["app"] = bool(s.get("app_ar"))
+            d["code"] = bool(s.get("cc") or s.get("term"))
+            for lang in ("ar", "en"):
+                d[lang] = {k: html(s.get(f"{k}_{lang}")) for k in
+                           ("what", "where", "cc_after", "app", "needs", "try", "note", "steps")}
+                d[lang]["licence"] = lic(s.get("licence"), lang)
+                d[lang]["stars"] = (stars_ar if lang == "ar" else stars_en)(s["stars"]) if s.get("stars") else None
+            items.append(d)
+        pages.append({"slug": p["slug"], "title_ar": p["title_ar"], "title_en": p["title_en"],
+                      "list_ar": p["list_ar"], "list_en": p["list_en"], "skills": items})
+    return {"stars_date_ar": STARS_DATE_AR, "stars_date_en": STARS_DATE_EN,
+            "repo": "https://github.com/mohammeddal/ai-skills", "pages": pages}
+
+
 def main():
+    import sys, json
+    if "--js" in sys.argv:  # python3 tools/video_pages.py --js <file>: window.SKILLS = {...}
+        out = Path(sys.argv[sys.argv.index("--js") + 1])
+        out.write_text("window.SKILLS = " + json.dumps(site_data(), ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+        print(f"wrote {out}")
+        return
     OUT.mkdir(exist_ok=True)
     for p in PAGES:
         (OUT / f"{p['slug']}.md").write_text(page_ar(p), encoding="utf-8")

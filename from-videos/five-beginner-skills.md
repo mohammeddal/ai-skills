@@ -110,7 +110,7 @@
 
 ## ٥. PowerPoint
 
-يصنع عرض PowerPoint كاملاً، ملفاً جاهزاً للتنزيل. ومعه أيضاً Word وPDF.
+يصنع عرض PowerPoint كاملاً، ملفاً جاهزاً للتنزيل. ومعه أيضاً Word و PDF.
 
 **الرابط:** <span dir="ltr">[support.claude.com/en/articles/12512180-using-skills-in-claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)</span>، من Anthropic<br>
 **يعمل في:** Claude Code، وتطبيق كلود

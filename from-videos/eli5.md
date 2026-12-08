@@ -19,7 +19,7 @@
 **الرابط:** <span dir="ltr">[github.com/anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community)</span>، من Claude community plugins<br>
 **النجوم:** ٤٫٩ ألف<br>
 **الرخصة:** Apache-2.0<br>
-**يعمل في:** Claude Code، وClaude Cowork
+**يعمل في:** Claude Code، و Claude Cowork
 
 **التنصيب:** اكتب داخل Claude Code:
 

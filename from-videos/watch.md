@@ -32,7 +32,7 @@
 
 <div dir="rtl">
 
-**تحتاج:** Python 3.10 أو أحدث، وffmpeg، وyt-dlp. على الماك: <span dir="ltr"><code>brew install python ffmpeg yt-dlp</code></span>
+**تحتاج:** Python 3.10 أو أحدث، و ffmpeg، و yt-dlp. على الماك: <span dir="ltr"><code>brew install python ffmpeg yt-dlp</code></span>
 
 **جرّب:** <span dir="ltr"><code>/watch</code></span> ثم رابط الفيديو، و«لخّص لي أهم النقاط»
 

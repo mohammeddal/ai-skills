@@ -60,7 +60,7 @@
 
 ## ٣. Impeccable
 
-أوامر تصميم لكلود مثل polish وbolder وcritique، لتحسين شكل الصفحة.
+أوامر تصميم لكلود مثل polish و bolder و critique، لتحسين شكل الصفحة.
 
 **الرابط:** <span dir="ltr">[github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable)</span>، من Paul Bakaus<br>
 **النجوم:** ١٢٣ ألف<br>
@@ -199,7 +199,7 @@ npm run setup
 
 <div dir="rtl">
 
-**تحتاج:** Node 22 أو أحدث، وGit، وffmpeg، وكروم. بعض الخدمات الإضافية تحتاج مفاتيح مدفوعة.
+**تحتاج:** Node 22 أو أحدث، و Git، و ffmpeg، وكروم. بعض الخدمات الإضافية تحتاج مفاتيح مدفوعة.
 
 **جرّب:** «منتج لي هذا الفيديو كريل مع كابشن»
 
