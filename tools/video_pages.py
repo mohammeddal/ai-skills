@@ -51,6 +51,8 @@ def stars_en(n):
 #   app_ar / app_en          the Claude app route (optional)
 #   needs_ar / needs_en      what else it needs (optional)
 #   try_ar / try_en          something to ask
+#   steps_ar / steps_en      a workflow: its steps in order (tool + prompt each);
+#                            repo, stars, licence and install may then be left out
 #   note_ar / note_en        a caution (optional)
 # ---------------------------------------------------------------------------
 
@@ -448,13 +450,19 @@ def code(lines):
 
 def skill_ar(i, s):
     out = [f"## {ar(i)}. {s['name']}", "", s["what_ar"], ""]
-    facts = [f"**الرابط:** <span dir=\"ltr\">[{short(s['repo'])}]({url(s['repo'])})</span>، من {s['by']}"]
+    facts = []
+    if s.get("repo"):
+        facts.append(f"**الرابط:** <span dir=\"ltr\">[{short(s['repo'])}]({url(s['repo'])})</span>، من {s['by']}")
     if s.get("stars") is not None:
         facts.append(f"**النجوم:** {stars_ar(s['stars'])}")
     if lic(s.get("licence"), "ar"):
         facts.append(f"**الرخصة:** {lic(s['licence'], 'ar')}")
-    facts.append(f"**يعمل في:** {s['where_ar']}")
-    out += ["<br>\n".join(facts), ""]
+    if s.get("where_ar"):
+        facts.append(f"**يعمل في:** {s['where_ar']}")
+    if facts:
+        out += ["<br>\n".join(facts), ""]
+    if s.get("steps_ar"):
+        out += ["**الخطوات:**", ""] + [f"{ar(k)}. {t}<br>" for k, t in enumerate(s["steps_ar"], 1)] + [""]
     if s.get("cc"):
         out += ["**التنصيب:** اكتب داخل Claude Code:", "", "</div>", "", code(s["cc"]), "", '<div dir="rtl">', ""]
     if s.get("term"):
@@ -465,7 +473,8 @@ def skill_ar(i, s):
         out += [f"**في تطبيق كلود:** {s['app_ar']}", ""]
     if s.get("needs_ar"):
         out += [f"**تحتاج:** {s['needs_ar']}", ""]
-    out += [f"**جرّب:** {s['try_ar']}", ""]
+    if s.get("try_ar"):
+        out += [f"**جرّب:** {s['try_ar']}", ""]
     if s.get("note_ar"):
         out += [f"> {s['note_ar']}", ""]
     return out
@@ -473,13 +482,19 @@ def skill_ar(i, s):
 
 def skill_en(i, s):
     out = [f"## {i}. {s['name']}", "", s["what_en"], ""]
-    facts = [f"**Link:** [{short(s['repo'])}]({url(s['repo'])}), by {s['by']}"]
+    facts = []
+    if s.get("repo"):
+        facts.append(f"**Link:** [{short(s['repo'])}]({url(s['repo'])}), by {s['by']}")
     if s.get("stars") is not None:
         facts.append(f"**Stars:** {stars_en(s['stars'])}")
     if lic(s.get("licence"), "en"):
         facts.append(f"**Licence:** {lic(s['licence'], 'en')}")
-    facts.append(f"**Works in:** {s['where_en']}")
-    out += ["<br>\n".join(facts), ""]
+    if s.get("where_en"):
+        facts.append(f"**Works in:** {s['where_en']}")
+    if facts:
+        out += ["<br>\n".join(facts), ""]
+    if s.get("steps_en"):
+        out += ["**Steps:**", ""] + [f"{k}. {t}" for k, t in enumerate(s["steps_en"], 1)] + [""]
     if s.get("cc"):
         out += ["**Install:** type inside Claude Code:", "", code(s["cc"]), ""]
     if s.get("term"):
@@ -490,7 +505,8 @@ def skill_en(i, s):
         out += [f"**In the Claude app:** {s['app_en']}", ""]
     if s.get("needs_en"):
         out += [f"**You need:** {s['needs_en']}", ""]
-    out += [f"**Try:** {s['try_en']}", ""]
+    if s.get("try_en"):
+        out += [f"**Try:** {s['try_en']}", ""]
     if s.get("note_en"):
         out += [f"> {s['note_en']}", ""]
     return out
