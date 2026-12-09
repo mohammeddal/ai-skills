@@ -308,8 +308,6 @@ PENDING = {
         prompts=[("بعد ما ترفع المحاضرة", "حوّلها إلى فيديو تعليمي")],
         links=[("تنزيل السكل arabic-lecture-video (ZIP)",
                 "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"),
-               ("السكل على GitHub: اقرا ملفاته قبل التنصيب",
-                "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video"),
                ("Gemini", "https://gemini.google.com")],
         note_ar="راجع كل شي قبل ما تشاركه ويا طلابك."),
 }
@@ -701,6 +699,35 @@ PAGES = [
   },
 ]
 
+# My own skills, kept in this repo's skills/ folder (9 Dec 2026: "add the links of these skills in our
+# websites"). Same fields as above. They go on the website like the others, but not into from-videos/ or the
+# "from my videos" table, whose pages say other people made the skills: the front page's own skills table
+# lists them instead.
+OWN_PAGES = [
+  {
+    "slug": "my-skills",
+    "title_ar": "سكلز صنعتها",
+    "title_en": "Skills I made",
+    "skills": [
+      dict(name="arabic-lecture-video", reel="lecture-video-skill", tiles=["study", "video"], by="Mohammed Dala Ali",
+           repo="https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video", stars=None,
+           licence="MIT، والرسومات CC BY 4.0 من Servier Medical Art|MIT; drawings CC BY 4.0 from Servier Medical Art",
+           what_ar="يحوّل محاضرتك (PDF أو سلايدات) إلى فيديو تعليمي: قلم يرسم كل مشهد، ورسومات لجسم الإنسان، وكابشن، وسؤال في النهاية.",
+           what_en="Turns your lecture (PDF or slides) into a teaching video: a pen draws each scene, with drawings of the human body, captions and a quiz at the end.",
+           where_ar=CC_APP_AR, where_en=CC_APP_EN,
+           term=["git clone https://github.com/mohammeddal/ai-skills.git", "cd ai-skills", "./install.sh arabic-lecture-video"],
+           app_ar="نزّل ملف <span dir=\"ltr\">arabic-lecture-video.zip</span> من صفحة السكل، ثم <span dir=\"ltr\">Customize › Skills › Upload a skill</span>.",
+           app_en="Download arabic-lecture-video.zip from the skill's page, then Customize › Skills › Upload a skill.",
+           needs_ar="تفعيل <span dir=\"ltr\">Code execution and file creation</span> من <span dir=\"ltr\">Settings › Capabilities</span>.",
+           needs_en="Code execution and file creation turned on in Settings › Capabilities.",
+           try_ar="ارفع المحاضرة وقل: «حوّلها إلى فيديو تعليمي»",
+           try_en="Upload the lecture and say: \"Turn it into a teaching video\"",
+           note_ar="راجع كل رقم ومصطلح مع المحاضرة الأصلية قبل أن تشارك الفيديو مع طلابك.",
+           note_en="Check every number and term against the original lecture before you share the video with students."),
+    ],
+  },
+]
+
 # ---------------------------------------------------------------------------
 
 def url(repo):
@@ -884,7 +911,7 @@ def site_data():
     def html(s):  # English fields use `code`; Arabic fields already hold <span>/<code>
         return re.sub(r"`([^`]+)`", r"<code>\1</code>", s) if s else s
     pages, seen = [], set()
-    for p in PAGES:
+    for p in OWN_PAGES + PAGES:
         items = []
         for s in p["skills"]:
             pending = s.get("reel") in PENDING
@@ -951,7 +978,7 @@ def problems():
     out = []
     tile_ids = {t["id"] for t in TILES}
     group_ids = {g["id"] for g in GROUPS}
-    shown_names = {s["name"] for p in PAGES for s in p["skills"] if reel_code(s.get("reel"))}
+    shown_names = {s["name"] for p in PAGES + OWN_PAGES for s in p["skills"] if reel_code(s.get("reel"))}
     slugs = {}
     for c, r in list(REELS.items()) + [(f"PENDING:{k}", v) for k, v in PENDING.items()]:
         if r["kind"] not in IG_PATH:
@@ -983,7 +1010,7 @@ def problems():
         if t["group"] not in group_ids:
             out.append(f"TILES: {t['id']} is in an unknown group {t['group']!r}")
     by_name = {}
-    for p in PAGES:
+    for p in PAGES + OWN_PAGES:
         for s in p["skills"]:
             n = s["name"]
             if n in by_name and by_name[n].get("repo") != s.get("repo"):

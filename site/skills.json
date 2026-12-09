@@ -697,20 +697,70 @@
      "url": "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"
     },
     {
-     "label": "السكل على GitHub: اقرا ملفاته قبل التنصيب",
-     "url": "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video"
-    },
-    {
      "label": "Gemini",
      "url": "https://gemini.google.com"
     }
    ],
    "note_ar": "راجع كل شي قبل ما تشاركه ويا طلابك.",
    "kind": "reel",
-   "skills": []
+   "skills": [
+    "arabic-lecture-video"
+   ]
   }
  ],
  "pages": [
+  {
+   "slug": "my-skills",
+   "title_ar": "سكلز صنعتها",
+   "title_en": "Skills I made",
+   "skills": [
+    {
+     "name": "arabic-lecture-video",
+     "by": "Mohammed Dala Ali",
+     "stars": null,
+     "cc": null,
+     "term": [
+      "git clone https://github.com/mohammeddal/ai-skills.git",
+      "cd ai-skills",
+      "./install.sh arabic-lecture-video"
+     ],
+     "reel": "lecture-video-skill",
+     "tiles": [
+      "study",
+      "video"
+     ],
+     "pending": true,
+     "url": "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video",
+     "short": "github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "يحوّل محاضرتك (PDF أو سلايدات) إلى فيديو تعليمي: قلم يرسم كل مشهد، ورسومات لجسم الإنسان، وكابشن، وسؤال في النهاية.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": null,
+      "app": "نزّل ملف <span dir=\"ltr\">arabic-lecture-video.zip</span> من صفحة السكل، ثم <span dir=\"ltr\">Customize › Skills › Upload a skill</span>.",
+      "needs": "تفعيل <span dir=\"ltr\">Code execution and file creation</span> من <span dir=\"ltr\">Settings › Capabilities</span>.",
+      "try": "ارفع المحاضرة وقل: «حوّلها إلى فيديو تعليمي»",
+      "note": "راجع كل رقم ومصطلح مع المحاضرة الأصلية قبل أن تشارك الفيديو مع طلابك.",
+      "steps": null,
+      "licence": "MIT، والرسومات CC BY 4.0 من Servier Medical Art",
+      "stars": null
+     },
+     "en": {
+      "what": "Turns your lecture (PDF or slides) into a teaching video: a pen draws each scene, with drawings of the human body, captions and a quiz at the end.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": null,
+      "app": "Download arabic-lecture-video.zip from the skill's page, then Customize › Skills › Upload a skill.",
+      "needs": "Code execution and file creation turned on in Settings › Capabilities.",
+      "try": "Upload the lecture and say: \"Turn it into a teaching video\"",
+      "note": "Check every number and term against the original lecture before you share the video with students.",
+      "steps": null,
+      "licence": "MIT; drawings CC BY 4.0 from Servier Medical Art",
+      "stars": null
+     }
+    }
+   ]
+  },
   {
    "slug": "five-beginner-skills",
    "title_ar": "٥ سكلز يبدأ بها كل مبتدئ",

@@ -1,4 +1,7 @@
-"""Render a structured lecture to an H.264/AAC MP4 and a caption file."""
+"""Render a structured lecture to an H.264/AAC MP4 and a caption file.
+
+Two looks: "pen" (the default: a stylus draws each scene on alternating light and dark grounds, with
+anatomy scenes traced from real medical drawings) and "classic" (calm dark cards). See pen.py."""
 
 import argparse
 from array import array
@@ -236,6 +239,9 @@ def load_lesson(path):
     if lesson.get("language") not in {"ar", "en"}:
         raise ValueError("language must be ar or en.")
     required_text(lesson, "subject", 70)
+    style = lesson.setdefault("style", "pen")
+    if style not in {"pen", "classic"}:
+        raise ValueError("style must be pen or classic.")
     scenes = lesson["scenes"]
     if not 1 <= len(scenes) <= 30:
         raise ValueError("A lesson must contain between 1 and 30 scenes.")
@@ -269,6 +275,25 @@ def load_lesson(path):
             if layout == "quiz" and not 0 <= scene["answer"] < len(nodes):
                 raise ValueError("Quiz answer must be a zero-based choice index.")
             count = len(nodes)
+        elif layout == "anatomy":
+            if style != "pen":
+                raise ValueError("The anatomy layout needs the pen style.")
+            from pen import library
+            pictures = library()["pictures"]
+            if scene.get("picture") not in pictures:
+                raise ValueError(f"picture must be one of: {', '.join(pictures)}.")
+            labels = scene.get("labels", [])
+            if not 1 <= len(labels) <= 6:
+                raise ValueError("An anatomy scene needs 1–6 labels.")
+            for label in labels:
+                required_text(label, "text", 40)
+                if "point" in label:
+                    if label["point"] not in pictures[scene["picture"]]["points"]:
+                        raise ValueError(f"Unknown point {label['point']!r} on {scene['picture']}.")
+                elif not (isinstance(label.get("at"), list) and len(label["at"]) == 2
+                          and all(isinstance(v, (int, float)) and 0 <= v <= 1 for v in label["at"])):
+                    raise ValueError("Each label needs a named point or \"at\": [x, y] between 0 and 1.")
+            count = len(labels)
         else:
             raise ValueError(f"Unknown scene layout: {layout}.")
         last_reveal = 0
@@ -328,14 +353,22 @@ def timestamp(seconds):
     return f"{hours:02}:{minutes:02}:{whole:02},{ms:03}"
 
 
-def render(lesson, output, recording, speed):
+def reading_seconds(cue):
+    words = len(cue.get("caption", cue["speech"]).split())
+    return max(2.2, words * 0.42 + 0.8) + cue.get("hold", 0.3)
+
+
+def render(lesson, output, recording, speed, silent=False):
     if not features.check_feature("raqm"):
         raise RuntimeError("This renderer needs a Pillow build with libraqm for Arabic shaping.")
     ffmpeg = find_ffmpeg()
     with TemporaryDirectory(prefix="lecture-") as directory:
         scratch = Path(directory)
         cues = [cue for scene in lesson["scenes"] for cue in scene["cues"]]
-        if recording:
+        if silent:
+            durations = [reading_seconds(cue) for cue in cues]
+            pcm = b"\0" * 2 * round(sum(durations) * RATE)
+        elif recording:
             pcm = read_recording(ffmpeg, recording)
             if not pcm:
                 raise ValueError("The voice recording contains no audio.")
@@ -352,6 +385,27 @@ def render(lesson, output, recording, speed):
         with wave.open(str(audio), "wb") as stream:
             stream.setparams((1, 2, RATE, 0, "NONE", "not compressed"))
             stream.writeframes(pcm)
+
+        if lesson["style"] == "pen":
+            import pen
+            cue_times, timing, clock = [], [], 0.0
+            for scene in lesson["scenes"]:
+                spans = []
+                for _ in scene["cues"]:
+                    spans.append((clock, clock + durations[len(cue_times)]))
+                    cue_times.append(spans[-1])
+                    clock = spans[-1][1]
+                timing.append(spans)
+            output.parent.mkdir(parents=True, exist_ok=True)
+            partial = scratch / "complete.mp4"
+            pen.render(lesson, cue_times, timing, total, None if silent else audio, partial, ffmpeg)
+            shutil.move(str(partial), output)
+            output.with_suffix(".srt").write_text("".join(
+                f"{i}\n{timestamp(a)} --> {timestamp(b)}\n{cue.get('caption', cue['speech'])}\n\n"
+                for i, ((a, b), cue) in enumerate(zip(cue_times, cues), 1)), encoding="utf-8")
+            print(f"{output} | {total:.1f} s | {len(cues)} captions | {pen.W}x{pen.H} | pen look"
+                  + (" | silent" if silent else ""))
+            return
 
         index, clock, frame_count = 0, 0.0, 0
         credits, caption_blocks = [], []
@@ -408,11 +462,15 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--voiceover", type=Path)
     parser.add_argument("--speed", type=int, default=150, help="Synthetic speech rate.")
+    parser.add_argument("--silent", action="store_true",
+                        help="No narration: each caption stays on screen long enough to read.")
     args = parser.parse_args()
     if args.output.suffix.lower() != ".mp4":
         parser.error("The output must end in .mp4.")
     try:
-        render(load_lesson(args.lesson), args.output, args.voiceover, args.speed)
+        if args.silent and args.voiceover:
+            parser.error("Use --silent or --voiceover, not both.")
+        render(load_lesson(args.lesson), args.output, args.voiceover, args.speed, args.silent)
     except (RuntimeError, ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"Rendering failed: {error}\n")
 

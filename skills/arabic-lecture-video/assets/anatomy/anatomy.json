@@ -1,0 +1,526 @@
+{
+ "credit": "Illustration adapted from Servier Medical Art, CC BY 4.0",
+ "licence": "https://creativecommons.org/licenses/by/4.0/",
+ "pictures": {
+  "digestive": {
+   "file": "digestive.png",
+   "en": "Digestive system",
+   "ar": "الجهاز الهضمي",
+   "source": "https://smart.servier.com/smart_image/complete-digestive-apparatus/",
+   "points": {
+    "mouth": {
+     "at": [
+      0.3,
+      0.165
+     ],
+     "en": "Mouth",
+     "ar": "الفم"
+    },
+    "esophagus": {
+     "at": [
+      0.53,
+      0.33
+     ],
+     "en": "Esophagus",
+     "ar": "المريء"
+    },
+    "liver": {
+     "at": [
+      0.18,
+      0.51
+     ],
+     "en": "Liver",
+     "ar": "الكبد"
+    },
+    "gallbladder": {
+     "at": [
+      0.17,
+      0.56
+     ],
+     "en": "Gallbladder",
+     "ar": "المرارة"
+    },
+    "stomach": {
+     "at": [
+      0.72,
+      0.56
+     ],
+     "en": "Stomach",
+     "ar": "المعدة"
+    },
+    "small_intestine": {
+     "at": [
+      0.45,
+      0.79
+     ],
+     "en": "Small intestine",
+     "ar": "الأمعاء الدقيقة"
+    },
+    "large_intestine": {
+     "at": [
+      0.07,
+      0.77
+     ],
+     "en": "Large intestine",
+     "ar": "الأمعاء الغليظة"
+    },
+    "rectum": {
+     "at": [
+      0.53,
+      0.96
+     ],
+     "en": "Rectum",
+     "ar": "المستقيم"
+    }
+   }
+  },
+  "heart": {
+   "file": "heart.png",
+   "en": "Heart (front view)",
+   "ar": "القلب (من الأمام)",
+   "source": "https://smart.servier.com/smart_image/heart-organ/",
+   "points": {
+    "aorta": {
+     "at": [
+      0.4,
+      0.14
+     ],
+     "en": "Aorta",
+     "ar": "الشريان الأبهر"
+    },
+    "superior_vena_cava": {
+     "at": [
+      0.19,
+      0.12
+     ],
+     "en": "Superior vena cava",
+     "ar": "الوريد الأجوف العلوي"
+    },
+    "inferior_vena_cava": {
+     "at": [
+      0.2,
+      0.93
+     ],
+     "en": "Inferior vena cava",
+     "ar": "الوريد الأجوف السفلي"
+    },
+    "pulmonary_artery": {
+     "at": [
+      0.62,
+      0.21
+     ],
+     "en": "Pulmonary artery",
+     "ar": "الشريان الرئوي"
+    },
+    "right_atrium": {
+     "at": [
+      0.17,
+      0.55
+     ],
+     "en": "Right atrium",
+     "ar": "الأذين الأيمن"
+    },
+    "left_atrium": {
+     "at": [
+      0.72,
+      0.4
+     ],
+     "en": "Left atrium",
+     "ar": "الأذين الأيسر"
+    },
+    "right_ventricle": {
+     "at": [
+      0.4,
+      0.7
+     ],
+     "en": "Right ventricle",
+     "ar": "البطين الأيمن"
+    },
+    "left_ventricle": {
+     "at": [
+      0.8,
+      0.75
+     ],
+     "en": "Left ventricle",
+     "ar": "البطين الأيسر"
+    }
+   }
+  },
+  "kidney": {
+   "file": "kidney.png",
+   "en": "Kidney (section)",
+   "ar": "الكلية (مقطع)",
+   "source": "https://smart.servier.com/smart_image/kidney/",
+   "points": {
+    "cortex": {
+     "at": [
+      0.14,
+      0.55
+     ],
+     "en": "Cortex",
+     "ar": "القشرة"
+    },
+    "pyramid": {
+     "at": [
+      0.3,
+      0.35
+     ],
+     "en": "Renal pyramid",
+     "ar": "الهرم الكلوي"
+    },
+    "renal_pelvis": {
+     "at": [
+      0.55,
+      0.45
+     ],
+     "en": "Renal pelvis",
+     "ar": "حوض الكلية"
+    },
+    "ureter": {
+     "at": [
+      0.92,
+      0.85
+     ],
+     "en": "Ureter",
+     "ar": "الحالب"
+    }
+   }
+  },
+  "lungs": {
+   "file": "lungs.png",
+   "en": "Lungs",
+   "ar": "الرئتان",
+   "source": "https://smart.servier.com/smart_image/lungs-11/",
+   "points": {
+    "trachea": {
+     "at": [
+      0.5,
+      0.1
+     ],
+     "en": "Trachea",
+     "ar": "القصبة الهوائية"
+    },
+    "bronchi": {
+     "at": [
+      0.47,
+      0.44
+     ],
+     "en": "Bronchi",
+     "ar": "القصبات"
+    },
+    "right_lung": {
+     "at": [
+      0.25,
+      0.45
+     ],
+     "en": "Right lung",
+     "ar": "الرئة اليمنى"
+    },
+    "left_lung": {
+     "at": [
+      0.75,
+      0.45
+     ],
+     "en": "Left lung",
+     "ar": "الرئة اليسرى"
+    }
+   }
+  },
+  "brain": {
+   "file": "brain.png",
+   "en": "Brain (side view)",
+   "ar": "الدماغ (من الجانب)",
+   "source": "https://smart.servier.com/smart_image/brain/",
+   "points": {
+    "frontal_lobe": {
+     "at": [
+      0.18,
+      0.35
+     ],
+     "en": "Frontal lobe",
+     "ar": "الفص الجبهي"
+    },
+    "parietal_lobe": {
+     "at": [
+      0.65,
+      0.2
+     ],
+     "en": "Parietal lobe",
+     "ar": "الفص الجداري"
+    },
+    "occipital_lobe": {
+     "at": [
+      0.9,
+      0.6
+     ],
+     "en": "Occipital lobe",
+     "ar": "الفص القذالي"
+    },
+    "temporal_lobe": {
+     "at": [
+      0.4,
+      0.75
+     ],
+     "en": "Temporal lobe",
+     "ar": "الفص الصدغي"
+    }
+   }
+  },
+  "liver": {
+   "file": "liver.png",
+   "en": "Liver",
+   "ar": "الكبد",
+   "source": "https://smart.servier.com/smart_image/liver/",
+   "points": {
+    "right_lobe": {
+     "at": [
+      0.25,
+      0.3
+     ],
+     "en": "Right lobe",
+     "ar": "الفص الأيمن"
+    },
+    "left_lobe": {
+     "at": [
+      0.72,
+      0.17
+     ],
+     "en": "Left lobe",
+     "ar": "الفص الأيسر"
+    }
+   }
+  },
+  "stomach": {
+   "file": "stomach.png",
+   "en": "Stomach",
+   "ar": "المعدة",
+   "source": "https://smart.servier.com/smart_image/stomach-2/",
+   "points": {
+    "esophagus": {
+     "at": [
+      0.38,
+      0.1
+     ],
+     "en": "Esophagus",
+     "ar": "المريء"
+    },
+    "fundus": {
+     "at": [
+      0.75,
+      0.15
+     ],
+     "en": "Fundus",
+     "ar": "قاع المعدة"
+    },
+    "body": {
+     "at": [
+      0.62,
+      0.5
+     ],
+     "en": "Body",
+     "ar": "جسم المعدة"
+    },
+    "pylorus": {
+     "at": [
+      0.12,
+      0.73
+     ],
+     "en": "Pylorus",
+     "ar": "البوّاب"
+    }
+   }
+  },
+  "neuron": {
+   "file": "neuron.png",
+   "en": "Neuron",
+   "ar": "الخلية العصبية",
+   "source": "https://smart.servier.com/smart_image/neuron/",
+   "points": {
+    "dendrites": {
+     "at": [
+      0.12,
+      0.22
+     ],
+     "en": "Dendrites",
+     "ar": "التغصّنات"
+    },
+    "cell_body": {
+     "at": [
+      0.45,
+      0.37
+     ],
+     "en": "Cell body",
+     "ar": "جسم الخلية"
+    },
+    "nucleus": {
+     "at": [
+      0.52,
+      0.28
+     ],
+     "en": "Nucleus",
+     "ar": "النواة"
+    },
+    "axon": {
+     "at": [
+      0.54,
+      0.61
+     ],
+     "en": "Axon",
+     "ar": "المحور العصبي"
+    },
+    "myelin": {
+     "at": [
+      0.5,
+      0.8
+     ],
+     "en": "Myelin sheath",
+     "ar": "غمد الميالين"
+    },
+    "axon_terminals": {
+     "at": [
+      0.33,
+      0.97
+     ],
+     "en": "Axon terminals",
+     "ar": "نهايات المحور"
+    }
+   }
+  },
+  "eye": {
+   "file": "eye.png",
+   "en": "Eye (section)",
+   "ar": "العين (مقطع)",
+   "source": "https://smart.servier.com/smart_image/eye/",
+   "points": {
+    "cornea": {
+     "at": [
+      0.9,
+      0.45
+     ],
+     "en": "Cornea",
+     "ar": "القرنية"
+    },
+    "lens": {
+     "at": [
+      0.75,
+      0.47
+     ],
+     "en": "Lens",
+     "ar": "العدسة"
+    },
+    "vitreous": {
+     "at": [
+      0.55,
+      0.5
+     ],
+     "en": "Vitreous body",
+     "ar": "الجسم الزجاجي"
+    },
+    "retina": {
+     "at": [
+      0.25,
+      0.32
+     ],
+     "en": "Retina",
+     "ar": "الشبكية"
+    },
+    "optic_nerve": {
+     "at": [
+      0.1,
+      0.58
+     ],
+     "en": "Optic nerve",
+     "ar": "العصب البصري"
+    }
+   }
+  },
+  "skeleton": {
+   "file": "skeleton.png",
+   "en": "Skeleton",
+   "ar": "الهيكل العظمي",
+   "source": "https://smart.servier.com/smart_image/skeleton/",
+   "points": {
+    "skull": {
+     "at": [
+      0.5,
+      0.05
+     ],
+     "en": "Skull",
+     "ar": "الجمجمة"
+    },
+    "ribs": {
+     "at": [
+      0.36,
+      0.25
+     ],
+     "en": "Ribs",
+     "ar": "الأضلاع"
+    },
+    "spine": {
+     "at": [
+      0.5,
+      0.36
+     ],
+     "en": "Spine",
+     "ar": "العمود الفقري"
+    },
+    "pelvis": {
+     "at": [
+      0.38,
+      0.42
+     ],
+     "en": "Pelvis",
+     "ar": "الحوض"
+    },
+    "humerus": {
+     "at": [
+      0.21,
+      0.27
+     ],
+     "en": "Humerus",
+     "ar": "عظم العضد"
+    },
+    "femur": {
+     "at": [
+      0.36,
+      0.6
+     ],
+     "en": "Femur",
+     "ar": "عظم الفخذ"
+    },
+    "tibia": {
+     "at": [
+      0.4,
+      0.82
+     ],
+     "en": "Tibia",
+     "ar": "عظم الظنبوب"
+    }
+   }
+  },
+  "cell": {
+   "file": "cell.png",
+   "en": "Cell (empty)",
+   "ar": "خلية (فارغة)",
+   "source": "https://smart.servier.com/smart_image/cell-2/",
+   "points": {
+    "membrane": {
+     "at": [
+      0.04,
+      0.5
+     ],
+     "en": "Cell membrane",
+     "ar": "غشاء الخلية"
+    },
+    "cytoplasm": {
+     "at": [
+      0.5,
+      0.5
+     ],
+     "en": "Cytoplasm",
+     "ar": "السيتوبلازم"
+    }
+   }
+  }
+ }
+}
