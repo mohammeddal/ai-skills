@@ -256,6 +256,17 @@ PENDING = {
         links=[("OpenRouter: الـ API key", "https://openrouter.ai/keys"),
                ("Amazon Ergo على OpenRouter (amazon/ergo-1.0)", "https://openrouter.ai/amazon/ergo-1.0")],
         note_ar="للمبرمجين: Ergo موجود على Amazon Bedrock. لا تنشر المفتاح لأحد، وحط حد للصرف عليه بـ OpenRouter."),
+    "craft-anything": reel(
+        "craft-anything", "انسخ تصميم أي موقع يعجبك مع Claude", piece="2026-12-08-craft-anything-your-own-website",
+        intro_ar="جربت Craft Anything على موقع Salis بإذن صاحبه: نسخة شبه الأصلي ٧٩٪ بـ٤٢ دقيقة، والبرتقالي بدل البنفسجي. "
+                 "الشكل والألوان والخطوط طلعت صح، والأقسام اللي تظهر مع النزول طلعت فاضية.",
+        steps_ar=["نزّل Craft Anything من GitHub (ماك وويندوز)",
+                  "لازم Claude Code يكون مسجّل دخول على جهازك",
+                  "اختار A website، حط رابط الموقع، وقلّه شنو تريد مثله وشنو تغيّر",
+                  "اضغط Start: يدرس الموقع، يبني، ويقارن لحد ما يقرب"],
+        links=[("Craft Anything على GitHub", "https://github.com/storytold/craft-anything"),
+               ("موقع Salis اللي جربت عليه", "https://salis-iq.com")],
+        note_ar="جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه."),
 }
 
 GROUPS = [

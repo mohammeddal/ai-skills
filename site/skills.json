@@ -558,6 +558,35 @@
    "note_ar": "للمبرمجين: Ergo موجود على Amazon Bedrock. لا تنشر المفتاح لأحد، وحط حد للصرف عليه بـ OpenRouter.",
    "kind": "reel",
    "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "craft-anything",
+   "title_ar": "انسخ تصميم أي موقع يعجبك مع Claude",
+   "intro_ar": "جربت Craft Anything على موقع Salis بإذن صاحبه: نسخة شبه الأصلي ٧٩٪ بـ٤٢ دقيقة، والبرتقالي بدل البنفسجي. الشكل والألوان والخطوط طلعت صح، والأقسام اللي تظهر مع النزول طلعت فاضية.",
+   "steps_ar": [
+    "نزّل Craft Anything من GitHub (ماك وويندوز)",
+    "لازم Claude Code يكون مسجّل دخول على جهازك",
+    "اختار A website، حط رابط الموقع، وقلّه شنو تريد مثله وشنو تغيّر",
+    "اضغط Start: يدرس الموقع، يبني، ويقارن لحد ما يقرب"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Craft Anything على GitHub",
+     "url": "https://github.com/storytold/craft-anything"
+    },
+    {
+     "label": "موقع Salis اللي جربت عليه",
+     "url": "https://salis-iq.com"
+    }
+   ],
+   "note_ar": "جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه.",
+   "kind": "reel",
+   "skills": []
   }
  ],
  "pages": [
