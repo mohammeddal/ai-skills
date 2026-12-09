@@ -32,7 +32,7 @@ Write to Claude the way you'd write to a friend. Each skill's page has ready sen
 
 | Skill | What it does | Download |
 |---|---|:---:|
-| Coming soon | The first skill is on its way | |
+| [`arabic-lecture-video`](skills/arabic-lecture-video) | Turns your lecture into a teaching video in Arabic, with diagrams, captions and a quiz | [ZIP](https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip) |
 
 Press **Watch** at the top of the page to hear about each new skill.
 

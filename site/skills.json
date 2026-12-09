@@ -669,6 +669,45 @@
    "note_ar": "جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه.",
    "kind": "reel",
    "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "lecture-video-skill",
+   "title_ar": "حوّل محاضرتك لفيديو تعليمي بالرسم مع Claude",
+   "intro_ar": "ثلاث خطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
+   "steps_ar": [
+    "نزّل ملف السكل arabic-lecture-video (ZIP)",
+    "بكلود شغّل Code execution من Settings ← Capabilities",
+    "Customize ← Skills ← Upload a skill، واختار الملف",
+    "ارفع محاضرتك PDF أو سلايدات، وقلّه: حوّلها إلى فيديو تعليمي",
+    "الصوت: سجّل صوتك ويا المحاضرة، أو خلّي Gemini يسجّلها بصوت إي آي"
+   ],
+   "prompts": [
+    {
+     "label_ar": "بعد ما ترفع المحاضرة",
+     "text": "حوّلها إلى فيديو تعليمي"
+    }
+   ],
+   "links": [
+    {
+     "label": "تنزيل السكل arabic-lecture-video (ZIP)",
+     "url": "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"
+    },
+    {
+     "label": "السكل على GitHub: اقرا ملفاته قبل التنصيب",
+     "url": "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video"
+    },
+    {
+     "label": "Gemini",
+     "url": "https://gemini.google.com"
+    }
+   ],
+   "note_ar": "راجع كل شي قبل ما تشاركه ويا طلابك.",
+   "kind": "reel",
+   "skills": []
   }
  ],
  "pages": [

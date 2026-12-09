@@ -297,6 +297,21 @@ PENDING = {
         links=[("Craft Anything على GitHub", "https://github.com/storytold/craft-anything"),
                ("موقع Salis اللي جربت عليه", "https://salis-iq.com")],
         note_ar="جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه."),
+    "lecture-video-skill": reel(
+        "lecture-video-skill", "حوّل محاضرتك لفيديو تعليمي بالرسم مع Claude", piece="2026-12-08-lecture-to-video-skill",
+        intro_ar="ثلاث خطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
+        steps_ar=["نزّل ملف السكل arabic-lecture-video (ZIP)",
+                  "بكلود شغّل Code execution من Settings ← Capabilities",
+                  "Customize ← Skills ← Upload a skill، واختار الملف",
+                  "ارفع محاضرتك PDF أو سلايدات، وقلّه: حوّلها إلى فيديو تعليمي",
+                  "الصوت: سجّل صوتك ويا المحاضرة، أو خلّي Gemini يسجّلها بصوت إي آي"],
+        prompts=[("بعد ما ترفع المحاضرة", "حوّلها إلى فيديو تعليمي")],
+        links=[("تنزيل السكل arabic-lecture-video (ZIP)",
+                "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"),
+               ("السكل على GitHub: اقرا ملفاته قبل التنصيب",
+                "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video"),
+               ("Gemini", "https://gemini.google.com")],
+        note_ar="راجع كل شي قبل ما تشاركه ويا طلابك."),
 }
 
 GROUPS = [

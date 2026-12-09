@@ -34,7 +34,7 @@
 
 | السكل | ماذا يفعل | التنزيل |
 |---|---|:---:|
-| قريباً | أول سكل في الطريق | |
+| [`arabic-lecture-video`](skills/arabic-lecture-video) | يحوّل محاضرتك إلى فيديو تعليمي بالعربي، برسومات وكابشن وسؤال | [ZIP](https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip) |
 
 اضغط **Watch** أعلى الصفحة ليصلك كل سكل جديد.
 
