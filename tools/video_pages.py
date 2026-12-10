@@ -310,6 +310,18 @@ PENDING = {
                 "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"),
                ("Gemini", "https://gemini.google.com")],
         note_ar="راجع كل شي قبل ما تشاركه ويا طلابك."),
+    "chatgpt-knows-your-shop": reel(
+        "chatgpt-knows-your-shop", "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
+        piece="2026-12-09-chatgpt-knows-your-shop",
+        intro_ar="لكل مطعم، عيادة، مكتب أو محل:",
+        steps_ar=["افتح ChatGPT واسأله ثلاث مرات: «منو أحسن مطعم بمنطقتي؟» وبدّل المطعم بشغلتك",
+                  "صفحتك بخرائط جوجل (Google Business Profile): الاسم، الرقم، الدوام، الصور، وشنو تسوي بالضبط",
+                  "اطلب تقييم من كل زبون، مو بس المرتاح، ورد على كل وحدة، حتى الزعلانة",
+                  "بموقعك: صفحة أسئلة وأجوبة، بكم؟ وين؟ شوكت تفتحون؟"],
+        prompts=[("اسأله بنفسك", "منو أحسن مطعم بمنطقتي؟")],
+        links=[("ChatGPT", "https://chatgpt.com"),
+               ("صفحتك بخرائط جوجل (Google Business Profile)", "https://www.google.com/business/")],
+        note_ar="ما أحد يضمن الترتيب، بس هاي تكبّر فرصتك. لا تشتري جوائز أو تقييمات وهمية: تخسر ثقة الناس."),
 }
 
 GROUPS = [

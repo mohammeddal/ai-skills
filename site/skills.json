@@ -706,6 +706,40 @@
    "skills": [
     "arabic-lecture-video"
    ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "chatgpt-knows-your-shop",
+   "title_ar": "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
+   "intro_ar": "لكل مطعم، عيادة، مكتب أو محل:",
+   "steps_ar": [
+    "افتح ChatGPT واسأله ثلاث مرات: «منو أحسن مطعم بمنطقتي؟» وبدّل المطعم بشغلتك",
+    "صفحتك بخرائط جوجل (Google Business Profile): الاسم، الرقم، الدوام، الصور، وشنو تسوي بالضبط",
+    "اطلب تقييم من كل زبون، مو بس المرتاح، ورد على كل وحدة، حتى الزعلانة",
+    "بموقعك: صفحة أسئلة وأجوبة، بكم؟ وين؟ شوكت تفتحون؟"
+   ],
+   "prompts": [
+    {
+     "label_ar": "اسأله بنفسك",
+     "text": "منو أحسن مطعم بمنطقتي؟"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "صفحتك بخرائط جوجل (Google Business Profile)",
+     "url": "https://www.google.com/business/"
+    }
+   ],
+   "note_ar": "ما أحد يضمن الترتيب، بس هاي تكبّر فرصتك. لا تشتري جوائز أو تقييمات وهمية: تخسر ثقة الناس.",
+   "kind": "reel",
+   "skills": []
   }
  ],
  "pages": [
