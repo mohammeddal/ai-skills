@@ -257,14 +257,7 @@ REELS = {
                ("Higgsfield", "https://higgsfield.ai")],
         note_ar="الفيديو اللي بالريل سوّاه Gemini من صورتين. إذا السكرول يقطّع، قلّه: «الفيديو يقطّع ويا السكرول، جهّزه حتى يمشي ناعم». "
                 "uberdesigner يحتاج حساب: ٣ برومبتات باليوم بدون اشتراك، والباقي باشتراك."),
-}
-
-# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
-# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
-# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
-# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
-PENDING = {
-    "claude-in-chrome": reel(
+    "Dgu8dAPhW5p": reel(
         "claude-in-chrome", "٣ شغلات مملة يسويها Claude بمتصفحك", piece="2026-12-06-claude-in-chrome-3-jobs",
         intro_ar="لكل واحد شغله على المتصفح، مع «كلود في كروم»:",
         steps_ar=["البحث الطويل. قلّه: دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام",
@@ -275,7 +268,7 @@ PENDING = {
                  ("عندك موقع؟", "جرّبه كأنك زبون، وطلّعلي أي خلل")],
         links=[("«كلود في كروم»: إضافة لمتصفح كروم", "https://claude.com/chrome")],
         note_ar="يحتاج اشتراك مدفوع بكلود."),
-    "flashcards": reel(
+    "DgvKwuOi_hI": reel(
         "flashcards", "ChatGPT يحوّل أغلاطك بالامتحان لبطاقات مراجعة",
         piece="2026-12-03-university-ai-workflows/05-chatgpt-mistakes-to-flashcards",
         steps_ar=["الصق الأسئلة اللي غلطت بيها واطلب بطاقة لكل غلطة: سؤال بوجه، وجواب قصير بالوجه الثاني",
@@ -286,7 +279,7 @@ PENDING = {
                  ("البرومبت ٢", "حطها بجدول بعمودين، السؤال والجواب، ونزّلها كملف CSV.")],
         links=[("ChatGPT", "https://chatgpt.com"), ("Anki بالحاسبة", "https://apps.ankiweb.net")],
         note_ar="تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile."),
-    "craft-anything": reel(
+    "Dgvc49ghd5q": reel(
         "craft-anything", "انسخ تصميم أي موقع يعجبك مع Claude", piece="2026-12-08-craft-anything-your-own-website",
         intro_ar="جربت Craft Anything على موقع Salis بإذن صاحبه: نسخة شبه الأصلي ٧٩٪ بـ٤٢ دقيقة، والبرتقالي بدل البنفسجي. "
                  "الشكل والألوان والخطوط طلعت صح، والأقسام اللي تظهر مع النزول طلعت فاضية.",
@@ -297,9 +290,9 @@ PENDING = {
         links=[("Craft Anything على GitHub", "https://github.com/storytold/craft-anything"),
                ("موقع Salis اللي جربت عليه", "https://salis-iq.com")],
         note_ar="جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه."),
-    "lecture-video-skill": reel(
+    "DgwUt5_RImP": reel(
         "lecture-video-skill", "حوّل محاضرتك لفيديو تعليمي بالرسم مع Claude", piece="2026-12-08-lecture-to-video-skill",
-        intro_ar="ثلاث خطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
+        intro_ar="الخطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
         steps_ar=["نزّل ملف السكل arabic-lecture-video (ZIP)",
                   "بكلود شغّل Code execution من Settings ← Capabilities",
                   "Customize ← Skills ← Upload a skill، واختار الملف",
@@ -310,6 +303,13 @@ PENDING = {
                 "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"),
                ("Gemini", "https://gemini.google.com")],
         note_ar="راجع كل شي قبل ما تشاركه ويا طلابك."),
+}
+
+# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
+# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
+# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
+# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
+PENDING = {
     "chatgpt-knows-your-shop": reel(
         "chatgpt-knows-your-shop", "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
         piece="2026-12-09-chatgpt-knows-your-shop",

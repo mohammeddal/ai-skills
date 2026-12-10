@@ -76,6 +76,146 @@
  ],
  "reels": [
   {
+   "code": "DgwUt5_RImP",
+   "href": "https://www.instagram.com/reel/DgwUt5_RImP/",
+   "pending": false,
+   "posted_at": "2026-12-10T04:43Z",
+   "slug": "lecture-video-skill",
+   "title_ar": "حوّل محاضرتك لفيديو تعليمي بالرسم مع Claude",
+   "intro_ar": "الخطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
+   "steps_ar": [
+    "نزّل ملف السكل arabic-lecture-video (ZIP)",
+    "بكلود شغّل Code execution من Settings ← Capabilities",
+    "Customize ← Skills ← Upload a skill، واختار الملف",
+    "ارفع محاضرتك PDF أو سلايدات، وقلّه: حوّلها إلى فيديو تعليمي",
+    "الصوت: سجّل صوتك ويا المحاضرة، أو خلّي Gemini يسجّلها بصوت إي آي"
+   ],
+   "prompts": [
+    {
+     "label_ar": "بعد ما ترفع المحاضرة",
+     "text": "حوّلها إلى فيديو تعليمي"
+    }
+   ],
+   "links": [
+    {
+     "label": "تنزيل السكل arabic-lecture-video (ZIP)",
+     "url": "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"
+    },
+    {
+     "label": "Gemini",
+     "url": "https://gemini.google.com"
+    }
+   ],
+   "note_ar": "راجع كل شي قبل ما تشاركه ويا طلابك.",
+   "kind": "reel",
+   "skills": [
+    "arabic-lecture-video"
+   ]
+  },
+  {
+   "code": "Dgvc49ghd5q",
+   "href": "https://www.instagram.com/reel/Dgvc49ghd5q/",
+   "pending": false,
+   "posted_at": "2026-12-09T20:36Z",
+   "slug": "craft-anything",
+   "title_ar": "انسخ تصميم أي موقع يعجبك مع Claude",
+   "intro_ar": "جربت Craft Anything على موقع Salis بإذن صاحبه: نسخة شبه الأصلي ٧٩٪ بـ٤٢ دقيقة، والبرتقالي بدل البنفسجي. الشكل والألوان والخطوط طلعت صح، والأقسام اللي تظهر مع النزول طلعت فاضية.",
+   "steps_ar": [
+    "نزّل Craft Anything من GitHub (ماك وويندوز)",
+    "لازم Claude Code يكون مسجّل دخول على جهازك",
+    "اختار A website، حط رابط الموقع، وقلّه شنو تريد مثله وشنو تغيّر",
+    "اضغط Start: يدرس الموقع، يبني، ويقارن لحد ما يقرب"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Craft Anything على GitHub",
+     "url": "https://github.com/storytold/craft-anything"
+    },
+    {
+     "label": "موقع Salis اللي جربت عليه",
+     "url": "https://salis-iq.com"
+    }
+   ],
+   "note_ar": "جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "DgvKwuOi_hI",
+   "href": "https://www.instagram.com/reel/DgvKwuOi_hI/",
+   "pending": false,
+   "posted_at": "2026-12-09T17:57Z",
+   "slug": "flashcards",
+   "title_ar": "ChatGPT يحوّل أغلاطك بالامتحان لبطاقات مراجعة",
+   "intro_ar": "",
+   "steps_ar": [
+    "الصق الأسئلة اللي غلطت بيها واطلب بطاقة لكل غلطة: سؤال بوجه، وجواب قصير بالوجه الثاني",
+    "قلّه يحطها بجدول بعمودين، السؤال والجواب، وينزّلها كملف",
+    "استورد الملف بـ Anki، ويرجعلك كل بطاقة بالوقت اللي تقرب تنساها"
+   ],
+   "prompts": [
+    {
+     "label_ar": "البرومبت ١: الصق الأسئلة وأجوبتك مكان القوسين",
+     "text": "هاي أسئلة غلطت بيها بالامتحان التجريبي: (الصق الأسئلة وأجوبتك) سويلي بطاقة لكل غلطة، سؤال بوجه، وجواب قصير بالوجه الثاني."
+    },
+    {
+     "label_ar": "البرومبت ٢",
+     "text": "حطها بجدول بعمودين، السؤال والجواب، ونزّلها كملف CSV."
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "Anki بالحاسبة",
+     "url": "https://apps.ankiweb.net"
+    }
+   ],
+   "note_ar": "تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "Dgu8dAPhW5p",
+   "href": "https://www.instagram.com/reel/Dgu8dAPhW5p/",
+   "pending": false,
+   "posted_at": "2026-12-09T15:52Z",
+   "slug": "claude-in-chrome",
+   "title_ar": "٣ شغلات مملة يسويها Claude بمتصفحك",
+   "intro_ar": "لكل واحد شغله على المتصفح، مع «كلود في كروم»:",
+   "steps_ar": [
+    "البحث الطويل. قلّه: دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام",
+    "الاستمارة المملة. انطيه ملاحظاتك وقلّه: عبّيها، بس وقّف قبل الإرسال",
+    "عندك موقع؟ قلّه: جرّبه كأنك زبون، وطلّعلي أي خلل"
+   ],
+   "prompts": [
+    {
+     "label_ar": "البحث الطويل",
+     "text": "دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام"
+    },
+    {
+     "label_ar": "الاستمارة المملة",
+     "text": "عبّيها، بس وقّف قبل الإرسال"
+    },
+    {
+     "label_ar": "عندك موقع؟",
+     "text": "جرّبه كأنك زبون، وطلّعلي أي خلل"
+    }
+   ],
+   "links": [
+    {
+     "label": "«كلود في كروم»: إضافة لمتصفح كروم",
+     "url": "https://claude.com/chrome"
+    }
+   ],
+   "note_ar": "يحتاج اشتراك مدفوع بكلود.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "Dgtv2QMtn9E",
    "href": "https://www.instagram.com/reel/Dgtv2QMtn9E/",
    "pending": false,
@@ -572,146 +712,6 @@
    "href": null,
    "pending": true,
    "posted_at": null,
-   "slug": "claude-in-chrome",
-   "title_ar": "٣ شغلات مملة يسويها Claude بمتصفحك",
-   "intro_ar": "لكل واحد شغله على المتصفح، مع «كلود في كروم»:",
-   "steps_ar": [
-    "البحث الطويل. قلّه: دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام",
-    "الاستمارة المملة. انطيه ملاحظاتك وقلّه: عبّيها، بس وقّف قبل الإرسال",
-    "عندك موقع؟ قلّه: جرّبه كأنك زبون، وطلّعلي أي خلل"
-   ],
-   "prompts": [
-    {
-     "label_ar": "البحث الطويل",
-     "text": "دوّرلي على عشر محلات بمدينتي، وخلّيها بجدول بالأسماء والأرقام"
-    },
-    {
-     "label_ar": "الاستمارة المملة",
-     "text": "عبّيها، بس وقّف قبل الإرسال"
-    },
-    {
-     "label_ar": "عندك موقع؟",
-     "text": "جرّبه كأنك زبون، وطلّعلي أي خلل"
-    }
-   ],
-   "links": [
-    {
-     "label": "«كلود في كروم»: إضافة لمتصفح كروم",
-     "url": "https://claude.com/chrome"
-    }
-   ],
-   "note_ar": "يحتاج اشتراك مدفوع بكلود.",
-   "kind": "reel",
-   "skills": []
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "flashcards",
-   "title_ar": "ChatGPT يحوّل أغلاطك بالامتحان لبطاقات مراجعة",
-   "intro_ar": "",
-   "steps_ar": [
-    "الصق الأسئلة اللي غلطت بيها واطلب بطاقة لكل غلطة: سؤال بوجه، وجواب قصير بالوجه الثاني",
-    "قلّه يحطها بجدول بعمودين، السؤال والجواب، وينزّلها كملف",
-    "استورد الملف بـ Anki، ويرجعلك كل بطاقة بالوقت اللي تقرب تنساها"
-   ],
-   "prompts": [
-    {
-     "label_ar": "البرومبت ١: الصق الأسئلة وأجوبتك مكان القوسين",
-     "text": "هاي أسئلة غلطت بيها بالامتحان التجريبي: (الصق الأسئلة وأجوبتك) سويلي بطاقة لكل غلطة، سؤال بوجه، وجواب قصير بالوجه الثاني."
-    },
-    {
-     "label_ar": "البرومبت ٢",
-     "text": "حطها بجدول بعمودين، السؤال والجواب، ونزّلها كملف CSV."
-    }
-   ],
-   "links": [
-    {
-     "label": "ChatGPT",
-     "url": "https://chatgpt.com"
-    },
-    {
-     "label": "Anki بالحاسبة",
-     "url": "https://apps.ankiweb.net"
-    }
-   ],
-   "note_ar": "تنزيل الملف يحتاج تسجيل دخول. Anki بالحاسبة: File ← Import، وعلى الآيفون: AnkiMobile.",
-   "kind": "reel",
-   "skills": []
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "craft-anything",
-   "title_ar": "انسخ تصميم أي موقع يعجبك مع Claude",
-   "intro_ar": "جربت Craft Anything على موقع Salis بإذن صاحبه: نسخة شبه الأصلي ٧٩٪ بـ٤٢ دقيقة، والبرتقالي بدل البنفسجي. الشكل والألوان والخطوط طلعت صح، والأقسام اللي تظهر مع النزول طلعت فاضية.",
-   "steps_ar": [
-    "نزّل Craft Anything من GitHub (ماك وويندوز)",
-    "لازم Claude Code يكون مسجّل دخول على جهازك",
-    "اختار A website، حط رابط الموقع، وقلّه شنو تريد مثله وشنو تغيّر",
-    "اضغط Start: يدرس الموقع، يبني، ويقارن لحد ما يقرب"
-   ],
-   "prompts": [],
-   "links": [
-    {
-     "label": "Craft Anything على GitHub",
-     "url": "https://github.com/storytold/craft-anything"
-    },
-    {
-     "label": "موقع Salis اللي جربت عليه",
-     "url": "https://salis-iq.com"
-    }
-   ],
-   "note_ar": "جربه بس على موقعك، أو موقع عندك إذن صاحبه. لكل موقع حقوق: خلّيه يلهمك، لا تنسخه.",
-   "kind": "reel",
-   "skills": []
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "lecture-video-skill",
-   "title_ar": "حوّل محاضرتك لفيديو تعليمي بالرسم مع Claude",
-   "intro_ar": "ثلاث خطوات ويا سكل arabic-lecture-video. الملف بالرابط تحت.",
-   "steps_ar": [
-    "نزّل ملف السكل arabic-lecture-video (ZIP)",
-    "بكلود شغّل Code execution من Settings ← Capabilities",
-    "Customize ← Skills ← Upload a skill، واختار الملف",
-    "ارفع محاضرتك PDF أو سلايدات، وقلّه: حوّلها إلى فيديو تعليمي",
-    "الصوت: سجّل صوتك ويا المحاضرة، أو خلّي Gemini يسجّلها بصوت إي آي"
-   ],
-   "prompts": [
-    {
-     "label_ar": "بعد ما ترفع المحاضرة",
-     "text": "حوّلها إلى فيديو تعليمي"
-    }
-   ],
-   "links": [
-    {
-     "label": "تنزيل السكل arabic-lecture-video (ZIP)",
-     "url": "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"
-    },
-    {
-     "label": "Gemini",
-     "url": "https://gemini.google.com"
-    }
-   ],
-   "note_ar": "راجع كل شي قبل ما تشاركه ويا طلابك.",
-   "kind": "reel",
-   "skills": [
-    "arabic-lecture-video"
-   ]
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
    "slug": "chatgpt-knows-your-shop",
    "title_ar": "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
    "intro_ar": "لكل مطعم، عيادة، مكتب أو محل:",
@@ -799,12 +799,12 @@
       "cd ai-skills",
       "./install.sh arabic-lecture-video"
      ],
-     "reel": "lecture-video-skill",
+     "reel": "DgwUt5_RImP",
      "tiles": [
       "study",
       "video"
      ],
-     "pending": true,
+     "pending": false,
      "url": "https://github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video",
      "short": "github.com/mohammeddal/ai-skills/tree/main/skills/arabic-lecture-video",
      "app": true,
