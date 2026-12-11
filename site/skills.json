@@ -822,6 +822,36 @@
    "note_ar": "تأكد من كل رقم وكل اسم قبل ما ترسل: أحياناً يألّف. بالاشتراكات الأقل، Work محدود وبس على تطبيق الكمبيوتر.",
    "kind": "reel",
    "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
+   "slug": "claude-does-your-marketing",
+   "title_ar": "Claude يسوّي تسويقك بـ٣ سكلز، بدل شركة تسويق",
+   "intro_ar": "لكل صاحب محل، مطعم أو مشروع: ثلاث سكلز من مجموعة Marketing Skills (٥٣ سكل تسويق).",
+   "steps_ar": [
+    "product-marketing: سكل يتعلّم شغلك: منتجك، زبونك، وشنو يميزك، ويحفظه بملف، وكل السكلز الباقية تقرا منه",
+    "cro: سكل يفحص صفحتك: يقلك ليش الزائر يطلع بدون ما يشتري، وشنو تغيّر",
+    "ads: سكل يخطط إعلاناتك، ويقلك أي إعلان توقفه قبل ما ياكل فلوسك"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Claude Code",
+     "url": "https://claude.com/product/claude-code"
+    },
+    {
+     "label": "أسعار كلود (كلود كود ضمن برو)",
+     "url": "https://claude.com/pricing"
+    }
+   ],
+   "note_ar": "ما ينشر شي بدون موافقتك، وما يوصل لحساباتك إلا إذا ربطتها. ويحتاج كلود كود، يعني اشتراك كلود برو.",
+   "kind": "reel",
+   "skills": [
+    "Marketing Skills"
+   ]
   }
  ],
  "pages": [
@@ -1621,6 +1651,49 @@
    "title_ar": "سكلز أخرى تستحق التجربة",
    "title_en": "More skills worth trying",
    "skills": [
+    {
+     "name": "Marketing Skills",
+     "by": "Corey Haines",
+     "stars": 65178,
+     "cc": [
+      "/plugin marketplace add coreyhaines31/marketingskills",
+      "/plugin install marketing-skills@marketingskills"
+     ],
+     "term": null,
+     "reel": "claude-does-your-marketing",
+     "tiles": [
+      "market"
+     ],
+     "pending": true,
+     "url": "https://github.com/coreyhaines31/marketingskills",
+     "short": "github.com/coreyhaines31/marketingskills",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "سكلز تسويق: كتابة إعلانية، SEO، تحسين التحويل، والنمو.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "«اكتب لي صفحة بيع لدورتي»",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٦٥ ألف"
+     },
+     "en": {
+      "what": "Marketing skills: copywriting, SEO, conversion and growth.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": null,
+      "try": "\"Write a sales page for my course\"",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "65k"
+     }
+    },
     {
      "name": "HyperFrames",
      "by": "HeyGen",

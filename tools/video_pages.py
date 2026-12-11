@@ -348,6 +348,16 @@ PENDING = {
         links=[("ChatGPT", "https://chatgpt.com"),
                ("ChatGPT Work من OpenAI", "https://openai.com/index/chatgpt-for-your-most-ambitious-work")],
         note_ar="تأكد من كل رقم وكل اسم قبل ما ترسل: أحياناً يألّف. بالاشتراكات الأقل، Work محدود وبس على تطبيق الكمبيوتر."),
+    "claude-does-your-marketing": reel(
+        "claude-does-your-marketing", "Claude يسوّي تسويقك بـ٣ سكلز، بدل شركة تسويق",
+        piece="2026-12-09-claude-does-your-marketing",
+        intro_ar="لكل صاحب محل، مطعم أو مشروع: ثلاث سكلز من مجموعة Marketing Skills (٥٣ سكل تسويق).",
+        steps_ar=["product-marketing: سكل يتعلّم شغلك: منتجك، زبونك، وشنو يميزك، ويحفظه بملف، وكل السكلز الباقية تقرا منه",
+                  "cro: سكل يفحص صفحتك: يقلك ليش الزائر يطلع بدون ما يشتري، وشنو تغيّر",
+                  "ads: سكل يخطط إعلاناتك، ويقلك أي إعلان توقفه قبل ما ياكل فلوسك"],
+        links=[("Claude Code", "https://claude.com/product/claude-code"),
+               ("أسعار كلود (كلود كود ضمن برو)", "https://claude.com/pricing")],
+        note_ar="ما ينشر شي بدون موافقتك، وما يوصل لحساباتك إلا إذا ربطتها. ويحتاج كلود كود، يعني اشتراك كلود برو."),
 }
 
 GROUPS = [
@@ -664,7 +674,7 @@ PAGES = [
            try_en="\"What did people say about Claude Code in the last 30 days?\"",
            note_ar="بعض المصادر تحتاج مفاتيح خاصة بها، والتفاصيل في صفحة المستودع.",
            note_en="Some sources need their own keys; see the repo page."),
-      dict(name="Marketing Skills", tiles=["market"], by="Corey Haines", repo="coreyhaines31/marketingskills", stars=65178, licence="MIT",
+      dict(name="Marketing Skills", tiles=["market"], reel="claude-does-your-marketing", by="Corey Haines", repo="coreyhaines31/marketingskills", stars=65178, licence="MIT",
            what_ar="سكلز تسويق: كتابة إعلانية، SEO، تحسين التحويل، والنمو.",
            what_en="Marketing skills: copywriting, SEO, conversion and growth.",
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
