@@ -310,6 +310,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "world-in-2500-dots": reel(
+        "world-in-2500-dots", "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
+        piece="2026-12-10-world-in-2500-dots",
+        intro_ar="لو العالم ٢٥٠٠ نقطة، كل نقطة ٣٫٣ مليون إنسان: تقريباً ١٠٠٠ نقطة تستخدم أدوات الذكاء الاصطناعي كل شهر، بس ١٥ نقطة تدفع اشتراك ChatGPT. يعني عندك مجال تبدي اليوم:",
+        steps_ar=["اختار شغلة وحدة تسويها كل يوم، مثل كتابة إيميل أو مراجعة درس",
+                  "جرّب أداة وحدة: شات جي بي تي أو Claude، وابدي بيها",
+                  "أول خطوة ممكن تكون سؤال واحد",
+                  "بعدين شوف فيديوهات وتعلّم، وجرّب الخطوة الوراها، والوراها"],
+        links=[("ChatGPT", "https://chatgpt.com"),
+               ("Claude", "https://claude.ai"),
+               ("أرقام الاستخدام: DataReportal", "https://datareportal.com")],
+        note_ar="الأرقام تقريبية: ٢٥٠٠ × ٣٫٣ مليون ≈ سكان العالم. الألف نقطة حسب تقديرات DataReportal (أكتوبر ٢٠٢٦)، والـ١٥ من إعلان OpenAI بفبراير ٢٠٢٦ عن ٥٠ مليون مشترك مدفوع."),
     "chatgpt-knows-your-shop": reel(
         "chatgpt-knows-your-shop", "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
         piece="2026-12-09-chatgpt-knows-your-shop",
