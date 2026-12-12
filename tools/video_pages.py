@@ -97,6 +97,15 @@ def reel(slug, title_ar, intro_ar="", steps_ar=(), prompts=(), links=(), note_ar
 
 
 REELS = {
+    "Dg1mdkXBZnn": reel(
+        "astra-night-run", "تجربتي ويّا GPT-6.3 Astra",
+        intro_ar="شلون سويت لقطة السباق؟ خطّطت حركة الكاميرا ويّا أسترا وولّدت المشهد بـ Google Flow.",
+        steps_ar=["أول ثانيتين نشوف نصب الشهيد وانعكاسه بالمي.",
+                  "بعدين تنزل الكاميرا يم التاير ونشوف رذاذ المطر.",
+                  "آخر ٣ ثواني نثبت ورا السيارة ونسمع تبديلة الغيار."],
+        links=[("إعلان OpenAI الأصلي", "https://www.youtube.com/watch?v=DqJv5m-Tr6s&t=107s"),
+               ("Google Flow", "https://flow.google.com/")],
+        note_ar="المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI."),
     "DgnseFhS9nl": reel(
         "handy", "Handy يكتب بدالك",
         intro_ar="احجي ويا ChatGPT و Claude بدل ما تكتب.",
@@ -310,16 +319,6 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
-    "astra-night-run": reel(
-        "astra-night-run", "تجربتي ويّا GPT-6.3 Astra",
-        piece="2026-12-11-astra-night-run",
-        intro_ar="شلون سويت لقطة السباق؟ خطّطت حركة الكاميرا ويّا أسترا وولّدت المشهد بـ Google Flow.",
-        steps_ar=["أول ثانيتين نشوف نصب الشهيد وانعكاسه بالمي.",
-                  "بعدين تنزل الكاميرا يم التاير ونشوف رذاذ المطر.",
-                  "آخر ٣ ثواني نثبت ورا السيارة ونسمع تبديلة الغيار."],
-        links=[("إعلان OpenAI الأصلي", "https://www.youtube.com/watch?v=DqJv5m-Tr6s&t=107s"),
-               ("Google Flow", "https://flow.google.com/")],
-        note_ar="المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI."),
     "world-in-2500-dots": reel(
         "world-in-2500-dots", "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
         piece="2026-12-10-world-in-2500-dots",

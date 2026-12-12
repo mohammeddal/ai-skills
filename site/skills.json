@@ -76,6 +76,34 @@
  ],
  "reels": [
   {
+   "code": "Dg1mdkXBZnn",
+   "href": "https://www.instagram.com/reel/Dg1mdkXBZnn/",
+   "pending": false,
+   "posted_at": "2026-12-12T05:55Z",
+   "slug": "astra-night-run",
+   "title_ar": "تجربتي ويّا GPT-6.3 Astra",
+   "intro_ar": "شلون سويت لقطة السباق؟ خطّطت حركة الكاميرا ويّا أسترا وولّدت المشهد بـ Google Flow.",
+   "steps_ar": [
+    "أول ثانيتين نشوف نصب الشهيد وانعكاسه بالمي.",
+    "بعدين تنزل الكاميرا يم التاير ونشوف رذاذ المطر.",
+    "آخر ٣ ثواني نثبت ورا السيارة ونسمع تبديلة الغيار."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "إعلان OpenAI الأصلي",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s&t=107s"
+    },
+    {
+     "label": "Google Flow",
+     "url": "https://flow.google.com/"
+    }
+   ],
+   "note_ar": "المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "DgwUt5_RImP",
    "href": "https://www.instagram.com/reel/DgwUt5_RImP/",
    "pending": false,
@@ -706,34 +734,6 @@
    "skills": [
     "Hairline"
    ]
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "astra-night-run",
-   "title_ar": "تجربتي ويّا GPT-6.3 Astra",
-   "intro_ar": "شلون سويت لقطة السباق؟ خطّطت حركة الكاميرا ويّا أسترا وولّدت المشهد بـ Google Flow.",
-   "steps_ar": [
-    "أول ثانيتين نشوف نصب الشهيد وانعكاسه بالمي.",
-    "بعدين تنزل الكاميرا يم التاير ونشوف رذاذ المطر.",
-    "آخر ٣ ثواني نثبت ورا السيارة ونسمع تبديلة الغيار."
-   ],
-   "prompts": [],
-   "links": [
-    {
-     "label": "إعلان OpenAI الأصلي",
-     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s&t=107s"
-    },
-    {
-     "label": "Google Flow",
-     "url": "https://flow.google.com/"
-    }
-   ],
-   "note_ar": "المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI.",
-   "kind": "reel",
-   "skills": []
   },
   {
    "code": null,
