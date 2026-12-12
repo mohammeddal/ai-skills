@@ -712,6 +712,34 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "astra-night-run",
+   "title_ar": "تجربتي ويّا GPT-6.3 Astra",
+   "intro_ar": "شلون سويت لقطة السباق؟ خطّطت حركة الكاميرا ويّا أسترا وولّدت المشهد بـ Google Flow.",
+   "steps_ar": [
+    "أول ثانيتين نشوف نصب الشهيد وانعكاسه بالمي.",
+    "بعدين تنزل الكاميرا يم التاير ونشوف رذاذ المطر.",
+    "آخر ٣ ثواني نثبت ورا السيارة ونسمع تبديلة الغيار."
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "إعلان OpenAI الأصلي",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s&t=107s"
+    },
+    {
+     "label": "Google Flow",
+     "url": "https://flow.google.com/"
+    }
+   ],
+   "note_ar": "المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "world-in-2500-dots",
    "title_ar": "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
    "intro_ar": "لو العالم ٢٥٠٠ نقطة، كل نقطة ٣٫٣ مليون إنسان: تقريباً ١٠٠٠ نقطة تستخدم أدوات الذكاء الاصطناعي كل شهر، بس ١٥ نقطة تدفع اشتراك ChatGPT. يعني عندك مجال تبدي اليوم:",
