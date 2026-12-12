@@ -319,6 +319,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "cartoon-with-claude": reel(
+        "cartoon-with-claude", "شلون تسوي كارتون بـ Claude بثلاث خطوات",
+        piece="2026-12-11-cartoon-with-claude",
+        intro_ar="للمعلم، للأهل، ولكل واحد عنده قصة يريد يشوفها كارتون:",
+        steps_ar=["انسخ رابط سكل Papercraft، واطلب من كلود ينصّبها كسكل",
+                  "احكيله القصة: كتاب يفتح على مدينة ورق، أو سمكة موظفة بأول يوم دوام",
+                  "خلّيها تصير فيلم: الكاميرا تمشي جوّا الكتاب"],
+        prompts=[("تنصيب السكل", "نصّبلي هذا السكل https://github.com/xikhar/papercraft"),
+                 ("القصة", "سوّيلي كارتون ورق، كتاب يفتح على مدينة، وبيها سمكة موظفة بأول يوم دوام"),
+                 ("الفيلم", "خلّيها فيلم، والكاميرا تمشي جوّا الكتاب")],
+        links=[("Claude Code", "https://claude.com/product/claude-code")],
+        note_ar="أول نسخة مو النهائية، عدّل عليها لحد ما تقتنع. وتحتاج كلود كود، يعني اشتراك. وحتى يطلع ملف فيديو يحتاج Chrome و Python و ffmpeg، اطلب من كلود ينصّبها."),
     "world-in-2500-dots": reel(
         "world-in-2500-dots", "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
         piece="2026-12-10-world-in-2500-dots",
@@ -716,6 +728,14 @@ PAGES = [
            where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
            cc=["/plugin marketplace add heygen-com/hyperframes", "/plugin install hyperframes@hyperframes"],
            try_ar="«اصنع لي فيديو ١٥ ثانية يعرض أرقام هذا الشهر»", try_en="\"Make a 15-second video showing this month's numbers\""),
+      dict(name="Papercraft", reel="cartoon-with-claude", tiles=["video", "design"], by="xikhar", repo="xikhar/papercraft", stars=4454, licence="MIT",
+           what_ar="كلود يصنع مشاهد وأفلام كارتون من ورق مقصوص، تنفتح مثل كتاب مجسّم.",
+           what_en="Claude builds pop-up papercraft scenes and films them.",
+           where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
+           term=["npx skills add xikhar/papercraft"],
+           needs_ar="Node على جهازك. ولحفظ الفيديو: Python و Playwright مع كروم و ffmpeg.",
+           needs_en="Node on your computer. To save a video: Python, Playwright with Chrome, and ffmpeg.",
+           try_ar="«اصنع لي كارتون ورق: كتاب يفتح على مدينة»", try_en="\"Make a paper cartoon: a book that opens onto a city\""),
       dict(name="Anatomy", reel="Dgkl2hfNdGR", tiles=["study"], by="wheresryan22", repo="wheresryan22/anatomy", stars=30847, licence="MIT",
            what_ar="يرسم أي جهاز أو آلة رسماً ثلاثي الأبعاد تفكّكه قطعة قطعة.",
            what_en="Draws any machine or object in 3D that you can take apart piece by piece.",

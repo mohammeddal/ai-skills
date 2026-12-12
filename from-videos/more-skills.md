@@ -225,7 +225,30 @@ npm run setup
 
 **جرّب:** «اصنع لي فيديو ١٥ ثانية يعرض أرقام هذا الشهر»
 
-## ١٠. Anatomy
+## ١٠. Papercraft
+
+كلود يصنع مشاهد وأفلام كارتون من ورق مقصوص، تنفتح مثل كتاب مجسّم.
+
+**الرابط:** <span dir="ltr">[github.com/xikhar/papercraft](https://github.com/xikhar/papercraft)</span>، من xikhar<br>
+**النجوم:** ٤٫٤ ألف<br>
+**الرخصة:** MIT<br>
+**يعمل في:** Claude Code
+
+**التنصيب:** اكتب في الطرفية (Terminal):
+
+</div>
+
+```
+npx skills add xikhar/papercraft
+```
+
+<div dir="rtl">
+
+**تحتاج:** Node على جهازك. ولحفظ الفيديو: Python و Playwright مع كروم و ffmpeg.
+
+**جرّب:** «اصنع لي كارتون ورق: كتاب يفتح على مدينة»
+
+## ١١. Anatomy
 
 يرسم أي جهاز أو آلة رسماً ثلاثي الأبعاد تفكّكه قطعة قطعة.
 
@@ -248,7 +271,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 **جرّب:** «ارسم لي محرك سيارة وفكّكه»
 
-## ١١. MedSci Skills
+## ١٢. MedSci Skills
 
 سكلز للبحث الطبي: تبحث عن المراجع في PubMed وتتأكد منها.
 
@@ -272,7 +295,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 > للبحث فقط، وليس للتشخيص أو العلاج.
 
-## ١٢. Scientific Agent Skills
+## ١٣. Scientific Agent Skills
 
 مكتبة كبيرة من سكلز البحث العلمي.
 
@@ -295,7 +318,7 @@ npx skills add K-Dense-AI/scientific-agent-skills
 
 **جرّب:** «حلّل لي هذه البيانات واكتب النتائج»
 
-## ١٣. PM Claude Skills
+## ١٤. PM Claude Skills
 
 أكثر من ألف سكل مهني جاهز: خطط، تقارير، رسائل، وغيرها.
 
@@ -318,7 +341,7 @@ npx pm-claude-skills add --agent claude
 
 **جرّب:** «اكتب لي خطة مشروع لإطلاق متجر»
 
-## ١٤. Matt Pocock's skills (grill-me)
+## ١٥. Matt Pocock's skills (grill-me)
 
 سكلز للمبرمجين، منها grill-me الذي يسألك عن خطتك قبل أن تبدأ.
 
@@ -339,7 +362,7 @@ npx pm-claude-skills add --agent claude
 
 **جرّب:** «استعمل grill-me على خطتي»
 
-## ١٥. Launch Your Agent
+## ١٦. Launch Your Agent
 
 يأخذك من فكرة إلى وكيل ذكاء اصطناعي يعمل.
 

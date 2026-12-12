@@ -740,6 +740,45 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "cartoon-with-claude",
+   "title_ar": "شلون تسوي كارتون بـ Claude بثلاث خطوات",
+   "intro_ar": "للمعلم، للأهل، ولكل واحد عنده قصة يريد يشوفها كارتون:",
+   "steps_ar": [
+    "انسخ رابط سكل Papercraft، واطلب من كلود ينصّبها كسكل",
+    "احكيله القصة: كتاب يفتح على مدينة ورق، أو سمكة موظفة بأول يوم دوام",
+    "خلّيها تصير فيلم: الكاميرا تمشي جوّا الكتاب"
+   ],
+   "prompts": [
+    {
+     "label_ar": "تنصيب السكل",
+     "text": "نصّبلي هذا السكل https://github.com/xikhar/papercraft"
+    },
+    {
+     "label_ar": "القصة",
+     "text": "سوّيلي كارتون ورق، كتاب يفتح على مدينة، وبيها سمكة موظفة بأول يوم دوام"
+    },
+    {
+     "label_ar": "الفيلم",
+     "text": "خلّيها فيلم، والكاميرا تمشي جوّا الكتاب"
+    }
+   ],
+   "links": [
+    {
+     "label": "Claude Code",
+     "url": "https://claude.com/product/claude-code"
+    }
+   ],
+   "note_ar": "أول نسخة مو النهائية، عدّل عليها لحد ما تقتنع. وتحتاج كلود كود، يعني اشتراك. وحتى يطلع ملف فيديو يحتاج Chrome و Python و ffmpeg، اطلب من كلود ينصّبها.",
+   "kind": "reel",
+   "skills": [
+    "Papercraft"
+   ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "world-in-2500-dots",
    "title_ar": "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
    "intro_ar": "لو العالم ٢٥٠٠ نقطة، كل نقطة ٣٫٣ مليون إنسان: تقريباً ١٠٠٠ نقطة تستخدم أدوات الذكاء الاصطناعي كل شهر، بس ١٥ نقطة تدفع اشتراك ChatGPT. يعني عندك مجال تبدي اليوم:",
@@ -1796,6 +1835,49 @@
       "steps": null,
       "licence": "Apache-2.0",
       "stars": "97k"
+     }
+    },
+    {
+     "name": "Papercraft",
+     "by": "xikhar",
+     "stars": 4454,
+     "cc": null,
+     "term": [
+      "npx skills add xikhar/papercraft"
+     ],
+     "reel": "cartoon-with-claude",
+     "tiles": [
+      "video",
+      "design"
+     ],
+     "pending": true,
+     "url": "https://github.com/xikhar/papercraft",
+     "short": "github.com/xikhar/papercraft",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "كلود يصنع مشاهد وأفلام كارتون من ورق مقصوص، تنفتح مثل كتاب مجسّم.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node على جهازك. ولحفظ الفيديو: Python و Playwright مع كروم و ffmpeg.",
+      "try": "«اصنع لي كارتون ورق: كتاب يفتح على مدينة»",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٤٫٤ ألف"
+     },
+     "en": {
+      "what": "Claude builds pop-up papercraft scenes and films them.",
+      "where": "Claude Code",
+      "cc_after": null,
+      "app": null,
+      "needs": "Node on your computer. To save a video: Python, Playwright with Chrome, and ffmpeg.",
+      "try": "\"Make a paper cartoon: a book that opens onto a city\"",
+      "note": null,
+      "steps": null,
+      "licence": "MIT",
+      "stars": "4.4k"
      }
     },
     {

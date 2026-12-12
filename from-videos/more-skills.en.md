@@ -187,7 +187,26 @@ HeyGen's tool: Claude makes motion-graphics video in code, or edits your footage
 
 **Try:** "Make a 15-second video showing this month's numbers"
 
-## 10. Anatomy
+## 10. Papercraft
+
+Claude builds pop-up papercraft scenes and films them.
+
+**Link:** [github.com/xikhar/papercraft](https://github.com/xikhar/papercraft), by xikhar<br>
+**Stars:** 4.4k<br>
+**Licence:** MIT<br>
+**Works in:** Claude Code
+
+**Install:** type in the Terminal:
+
+```
+npx skills add xikhar/papercraft
+```
+
+**You need:** Node on your computer. To save a video: Python, Playwright with Chrome, and ffmpeg.
+
+**Try:** "Make a paper cartoon: a book that opens onto a city"
+
+## 11. Anatomy
 
 Draws any machine or object in 3D that you can take apart piece by piece.
 
@@ -206,7 +225,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 **Try:** "Draw a car engine and take it apart"
 
-## 11. MedSci Skills
+## 12. MedSci Skills
 
 Skills for medical research: look up references in PubMed and check them.
 
@@ -226,7 +245,7 @@ Skills for medical research: look up references in PubMed and check them.
 
 > For research only, not diagnosis or treatment.
 
-## 12. Scientific Agent Skills
+## 13. Scientific Agent Skills
 
 A large library of science research skills.
 
@@ -245,7 +264,7 @@ npx skills add K-Dense-AI/scientific-agent-skills
 
 **Try:** "Analyse this data and write up the results"
 
-## 13. PM Claude Skills
+## 14. PM Claude Skills
 
 Over a thousand ready professional skills: plans, reports, messages and more.
 
@@ -264,7 +283,7 @@ npx pm-claude-skills add --agent claude
 
 **Try:** "Write me a project plan to launch a shop"
 
-## 14. Matt Pocock's skills (grill-me)
+## 15. Matt Pocock's skills (grill-me)
 
 Skills for developers, including grill-me, which questions your plan before you start.
 
@@ -281,7 +300,7 @@ Skills for developers, including grill-me, which questions your plan before you 
 
 **Try:** "Use grill-me on my plan"
 
-## 15. Launch Your Agent
+## 16. Launch Your Agent
 
 Takes you from an idea to a working AI agent.
 
