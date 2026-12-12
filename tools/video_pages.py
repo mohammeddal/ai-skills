@@ -319,6 +319,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "gemini-sees-your-screen": reel(
+        "gemini-sees-your-screen", "Gemini يشوف شاشتك ويقول لك وين تدوس",
+        piece="2026-12-11-gemini-live-sees-your-screen",
+        intro_ar="لأهلك، للطالب، ولأي واحد فتح تطبيق جديد وما عرف يستخدمه:",
+        steps_ar=["افتح جيميناي واختار لايف (Live)",
+                  "اضغط + وبعدين مشاركة الشاشة (Screen share)، ووافق",
+                  "افتح التطبيق اللي تريده واسأله بالعربي: وين أدوس؟",
+                  "ولمّا تخلّص، دوس الزر الأحمر حتى ما يشوف شاشتك"],
+        prompts=[("يعلّمك على تطبيق", "علّمني على هذا التطبيق خطوة خطوة، وانتظرني بعد كل خطوة"),
+                 ("يترجم لك الصفحة", "ترجم لي هاي الصفحة للعربي"),
+                 ("يدلّك على الزر", "أريد أزيل خلفية الفيديو، وين أدوس؟")],
+        links=[("Gemini", "https://gemini.google.com")],
+        note_ar="جيميناي يشوف كل شي على شاشتك، حتى الإشعارات. شغّل عدم الإزعاج قبل ما تبدأ، ولا تفتح شي خاص. والترجمة يقولها بصوته، ما يغيّر الكتابة اللي على الصفحة."),
     "cartoon-with-claude": reel(
         "cartoon-with-claude", "شلون تسوي كارتون بـ Claude بثلاث خطوات",
         piece="2026-12-11-cartoon-with-claude",
