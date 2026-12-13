@@ -312,14 +312,7 @@ REELS = {
                 "https://github.com/mohammeddal/ai-skills/raw/main/downloads/arabic-lecture-video.zip"),
                ("Gemini", "https://gemini.google.com")],
         note_ar="راجع كل شي قبل ما تشاركه ويا طلابك."),
-}
-
-# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
-# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
-# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
-# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
-PENDING = {
-    "gemini-sees-your-screen": reel(
+    "Dg4X_R4o7DU": reel(
         "gemini-sees-your-screen", "Gemini يشوف شاشتك ويقول لك وين تدوس",
         piece="2026-12-11-gemini-live-sees-your-screen",
         intro_ar="لأهلك، للطالب، ولأي واحد فتح تطبيق جديد وما عرف يستخدمه:",
@@ -332,6 +325,23 @@ PENDING = {
                  ("يدلّك على الزر", "أريد أزيل خلفية الفيديو، وين أدوس؟")],
         links=[("Gemini", "https://gemini.google.com")],
         note_ar="جيميناي يشوف كل شي على شاشتك، حتى الإشعارات. شغّل عدم الإزعاج قبل ما تبدأ، ولا تفتح شي خاص. والترجمة يقولها بصوته، ما يغيّر الكتابة اللي على الصفحة."),
+}
+
+# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
+# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
+# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
+# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
+PENDING = {
+    "mall-knows-where-you-stopped": reel(
+        "mall-knows-where-you-stopped", "المول والسوبرماركت يعرفون وين وقفت: AI Heat Map",
+        piece="2026-12-12-mall-knows-where-you-stopped",
+        intro_ar="بعضهم، ومن مشيتك: كاميرا السقف تشوفك نقطة إلها رقم، مو اسم. تعدّ ثوانيك، وتسوي خريطة حرارية. عندك محل؟ سوّيها بورقة وقلم:",
+        steps_ar=["خطط المحل",
+                  "راقبه ساعة، وحط نقطة وين ما وقف واحد",
+                  "أكثر مكان بي نقاط، خلّي بي البضاعة اللي تريد تبيعها أكثر شي"],
+        links=[("الخبر: ويستفيلد تتابع رحلة الزائر بالمول", "https://srnnews.com/mall-operator-westfield-to-use-cctv-data-on-shoppers-to-drive-growth/"),
+               ("شلون كاميرا السقف تسوي خريطة حرارية (Seeed Studio)", "https://wiki.seeedstudio.com/solutions/retail-heatmap-grafana/")],
+        note_ar="ويستفيلد، ٦٥ مول بأوروبا وأمريكا: البداية بأوروبا، ومديرهم يقول: بدون بصمة وجه."),
     "cartoon-with-claude": reel(
         "cartoon-with-claude", "شلون تسوي كارتون بـ Claude بثلاث خطوات",
         piece="2026-12-11-cartoon-with-claude",
