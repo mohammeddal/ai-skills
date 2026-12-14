@@ -45,6 +45,7 @@
 <!-- videos:start -->
 | الفيديو | السكلز |
 |---|---|
+| [حوّل درسك إلى لعبة (Game-Anything)](from-videos/lesson-into-a-game.md) | Game-Anything |
 | [٥ سكلز يبدأ بها كل مبتدئ](from-videos/five-beginner-skills.md) | Humanizer، Skill Creator، Excel، Caveman، PowerPoint |
 | [٣ سكلز للمونتاج بكلود](from-videos/video-skills.md) | Bang Motion، Vox Explainer، Claude Drawing |
 | [اشرح لي كأني طفل (ELI5)](from-videos/eli5.md) | ELI5 |

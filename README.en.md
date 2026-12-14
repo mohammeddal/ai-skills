@@ -43,6 +43,7 @@ Skills other people made that I mentioned in my videos. Each page has the link t
 <!-- videos:start -->
 | Video | Skills |
 |---|---|
+| [Turn a lesson into a game (Game-Anything)](from-videos/lesson-into-a-game.en.md) | Game-Anything |
 | [5 skills every beginner should start with](from-videos/five-beginner-skills.en.md) | Humanizer, Skill Creator, Excel, Caveman, PowerPoint |
 | [3 skills to make videos with Claude](from-videos/video-skills.en.md) | Bang Motion, Vox Explainer, Claude Drawing |
 | [Explain it like I'm five (ELI5)](from-videos/eli5.en.md) | ELI5 |

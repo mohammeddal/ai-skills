@@ -76,6 +76,89 @@
  ],
  "reels": [
   {
+   "code": "Dg74WoVCUi6",
+   "href": "https://www.instagram.com/reel/Dg74WoVCUi6/",
+   "pending": false,
+   "posted_at": "2026-12-14T16:26Z",
+   "slug": "first-claude-project",
+   "title_ar": "شلون تتعلّم Claude بأول مشروع إلك؟",
+   "intro_ar": "شفت عشرين فيديو عن كلود ولحد الآن ما جرّبت شي؟ اختار مشروع من شغلك، مثل تقرير شهري أو جرد للمحل.",
+   "steps_ar": [
+    "ساعة تحچي وياه. إلمن المشروع وشنو الهدف؟ خلّيه يسألك عن الناقص.",
+    "ساعة ترسمون الخطة سوا قبل ما تبدون.",
+    "٦ ساعات تشتغل بإيدك، خطوة خطوة، وتراجع النتيجة وياه."
+   ],
+   "prompts": [
+    {
+     "label_ar": "جرّب تبدي بهالجملة 👇",
+     "text": "أريد أسوي [المشروع] حتى [الهدف]. قبل ما نبدأ، اسألني سؤال واحد كل مرة عن المعلومات الناقصة. من نكمّل، خلّينا نرسم الخطة ونحدد شلون نعرف إنّ المشروع تمّ."
+    }
+   ],
+   "links": [],
+   "note_ar": "",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "Dg7BkstMg-o",
+   "href": "https://www.instagram.com/reel/Dg7BkstMg-o/",
+   "pending": false,
+   "posted_at": "2026-12-14T08:28Z",
+   "slug": "lesson-into-a-game",
+   "title_ar": "شلون تحوّل درسك الممل إلى لعبة بـ Claude؟",
+   "intro_ar": "باللعبة إنت صاحب محل. بعت الراديو بـ٨٤ وكلفته ٩١، يعني خسرت ٧. لو ترجع لنفس اللحظة، شنو أكبر خصم تقدر تنطيه بدون ما تخسر؟",
+   "steps_ar": [
+    "اطلب من Claude Code ينصّب سكيل Game-Anything من HKUDS.",
+    "انطيه الدرس واختار منو تصير باللعبة.",
+    "من تخسر، اسأله «يا قرار أنا أخذته وخلّاني أخسر؟» وجرّب مرة ثانية."
+   ],
+   "prompts": [
+    {
+     "label_ar": "انسخ الرابط وانطيه لكلود كود ويّه هالجملة 👇",
+     "text": "https://github.com/HKUDS/Game-Anything نصّبلي هاي السكيل. حوّل درسي إلى لعبة، وخلّيني أرجع للحظة اللي غلطت بيها وأجرّب قرار ثاني."
+    }
+   ],
+   "links": [
+    {
+     "label": "رابط السكيل",
+     "url": "https://github.com/HKUDS/Game-Anything"
+    }
+   ],
+   "note_ar": "راجع المعلومات ويا كتابك واحفظ الخطوات.",
+   "kind": "reel",
+   "skills": [
+    "Game-Anything"
+   ]
+  },
+  {
+   "code": "Dg5eq20P4MB",
+   "href": "https://www.instagram.com/reel/Dg5eq20P4MB/",
+   "pending": false,
+   "posted_at": "2026-12-13T18:04Z",
+   "slug": "mall-knows-where-you-stopped",
+   "title_ar": "المول والسوبرماركت يعرفون وين وقفت: AI Heat Map",
+   "intro_ar": "بعضهم، ومن مشيتك: كاميرا السقف تشوفك نقطة إلها رقم، مو اسم. تعدّ ثوانيك، وتسوي خريطة حرارية. عندك محل؟ سوّيها بورقة وقلم:",
+   "steps_ar": [
+    "خطط المحل",
+    "راقبه ساعة، وحط نقطة وين ما وقف واحد",
+    "أكثر مكان بي نقاط، خلّي بي البضاعة اللي تريد تبيعها أكثر شي"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "الخبر: ويستفيلد تتابع رحلة الزائر بالمول",
+     "url": "https://srnnews.com/mall-operator-westfield-to-use-cctv-data-on-shoppers-to-drive-growth/"
+    },
+    {
+     "label": "شلون كاميرا السقف تسوي خريطة حرارية (Seeed Studio)",
+     "url": "https://wiki.seeedstudio.com/solutions/retail-heatmap-grafana/"
+    }
+   ],
+   "note_ar": "ويستفيلد، ٦٥ مول بأوروبا وأمريكا: البداية بأوروبا، ومديرهم يقول: بدون بصمة وجه.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "Dg4X_R4o7DU",
    "href": "https://www.instagram.com/reel/Dg4X_R4o7DU/",
    "pending": false,
@@ -114,6 +197,81 @@
    "skills": []
   },
   {
+   "code": "Dg23EysBq-3",
+   "href": "https://www.instagram.com/reel/Dg23EysBq-3/",
+   "pending": false,
+   "posted_at": "2026-12-12T17:39Z",
+   "slug": "cartoon-with-claude",
+   "title_ar": "شلون تسوي كارتون بـ Claude بثلاث خطوات",
+   "intro_ar": "للمعلم، للأهل، ولكل واحد عنده قصة يريد يشوفها كارتون:",
+   "steps_ar": [
+    "انسخ رابط سكل Papercraft، واطلب من كلود ينصّبها كسكل",
+    "احكيله القصة: كتاب يفتح على مدينة ورق، أو سمكة موظفة بأول يوم دوام",
+    "خلّيها تصير فيلم: الكاميرا تمشي جوّا الكتاب"
+   ],
+   "prompts": [
+    {
+     "label_ar": "تنصيب السكل",
+     "text": "نصّبلي هذا السكل https://github.com/xikhar/papercraft"
+    },
+    {
+     "label_ar": "القصة",
+     "text": "سوّيلي كارتون ورق، كتاب يفتح على مدينة، وبيها سمكة موظفة بأول يوم دوام"
+    },
+    {
+     "label_ar": "الفيلم",
+     "text": "خلّيها فيلم، والكاميرا تمشي جوّا الكتاب"
+    }
+   ],
+   "links": [
+    {
+     "label": "Claude Code",
+     "url": "https://claude.com/product/claude-code"
+    }
+   ],
+   "note_ar": "أول نسخة مو النهائية، عدّل عليها لحد ما تقتنع. وتحتاج كلود كود، يعني اشتراك. وحتى يطلع ملف فيديو يحتاج Chrome و Python و ffmpeg، اطلب من كلود ينصّبها.",
+   "kind": "reel",
+   "skills": [
+    "Papercraft"
+   ]
+  },
+  {
+   "code": "Dg14AMARbKE",
+   "href": "https://www.instagram.com/reel/Dg14AMARbKE/",
+   "pending": false,
+   "posted_at": "2026-12-12T08:28Z",
+   "slug": "second-opinion",
+   "title_ar": "شلون تختبر فكرتك إذا ChatGPT يجاملك؟",
+   "intro_ar": "قبل ما تبدأ مشروع، اكتب نفس الفكرة لشات جي بي تي وكلود وجيميني، واسأل كل واحد منهم 👇",
+   "steps_ar": [
+    "انسخ هذا السؤال وجرّبه بمحادثة جديدة بكل أداة 👇",
+    "قارن اعتراضاتهم، وجرّب تختبر واحد منها اليوم."
+   ],
+   "prompts": [
+    {
+     "label_ar": "انطيني أقوى رأي ضد فكرتي",
+     "text": "فكرتي هي [اكتب فكرتك]. انطيني أقوى رأي ضد فكرتي. على أي افتراض بنيت اعتراضك؟ وشنو أبسط تجربة أقدر أسويها اليوم حتى أتأكد؟"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "Claude",
+     "url": "https://claude.ai"
+    },
+    {
+     "label": "Gemini",
+     "url": "https://gemini.google.com"
+    }
+   ],
+   "note_ar": "مثلاً، إذا فكرتك تسوي دورة عن الذكاء الاصطناعي، جرّب تعطي درس واحد وشوف كم شخص يطبّق اللي تعلّمه قبل ما تسجّل دورة كاملة.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "Dg1mdkXBZnn",
    "href": "https://www.instagram.com/reel/Dg1mdkXBZnn/",
    "pending": false,
@@ -138,6 +296,144 @@
     }
    ],
    "note_ar": "المشهد متخيّل بالذكاء الاصطناعي. لقطات المقارنة من إعلان OpenAI.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "Dg0NLB3Rdav",
+   "href": "https://www.instagram.com/reel/Dg0NLB3Rdav/",
+   "pending": false,
+   "posted_at": "2026-12-11T16:54Z",
+   "slug": "world-in-2500-dots",
+   "title_ar": "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
+   "intro_ar": "لو العالم ٢٥٠٠ نقطة، كل نقطة ٣٫٣ مليون إنسان: تقريباً ١٠٠٠ نقطة تستخدم أدوات الذكاء الاصطناعي كل شهر، بس ١٥ نقطة تدفع اشتراك ChatGPT. يعني عندك مجال تبدي اليوم:",
+   "steps_ar": [
+    "اختار شغلة وحدة تسويها كل يوم، مثل كتابة إيميل أو مراجعة درس",
+    "جرّب أداة وحدة: شات جي بي تي أو Claude، وابدي بيها",
+    "أول خطوة ممكن تكون سؤال واحد",
+    "بعدين شوف فيديوهات وتعلّم، وجرّب الخطوة الوراها، والوراها"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "Claude",
+     "url": "https://claude.ai"
+    },
+    {
+     "label": "أرقام الاستخدام: DataReportal",
+     "url": "https://datareportal.com"
+    }
+   ],
+   "note_ar": "الأرقام تقريبية: ٢٥٠٠ × ٣٫٣ مليون ≈ سكان العالم. الألف نقطة حسب تقديرات DataReportal (أكتوبر ٢٠٢٦)، والـ١٥ من إعلان OpenAI بفبراير ٢٠٢٦ عن ٥٠ مليون مشترك مدفوع.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "DgzU8evuv-I",
+   "href": "https://www.instagram.com/reel/DgzU8evuv-I/",
+   "pending": false,
+   "posted_at": "2026-12-11T08:43Z",
+   "slug": "claude-does-your-marketing",
+   "title_ar": "Claude يسوّي تسويقك بـ٣ سكلز، بدل شركة تسويق",
+   "intro_ar": "لكل صاحب محل، مطعم أو مشروع: ثلاث سكلز من مجموعة Marketing Skills (٥٣ سكل تسويق).",
+   "steps_ar": [
+    "product-marketing: سكل يتعلّم شغلك: منتجك، زبونك، وشنو يميزك، ويحفظه بملف، وكل السكلز الباقية تقرا منه",
+    "cro: سكل يفحص صفحتك: يقلك ليش الزائر يطلع بدون ما يشتري، وشنو تغيّر",
+    "ads: سكل يخطط إعلاناتك، ويقلك أي إعلان توقفه قبل ما ياكل فلوسك"
+   ],
+   "prompts": [],
+   "links": [
+    {
+     "label": "Claude Code",
+     "url": "https://claude.com/product/claude-code"
+    },
+    {
+     "label": "أسعار كلود (كلود كود ضمن برو)",
+     "url": "https://claude.com/pricing"
+    }
+   ],
+   "note_ar": "ما ينشر شي بدون موافقتك، وما يوصل لحساباتك إلا إذا ربطتها. ويحتاج كلود كود، يعني اشتراك كلود برو.",
+   "kind": "reel",
+   "skills": [
+    "Marketing Skills"
+   ]
+  },
+  {
+   "code": "Dgy5P65tPS2",
+   "href": "https://www.instagram.com/reel/Dgy5P65tPS2/",
+   "pending": false,
+   "posted_at": "2026-12-11T04:41Z",
+   "slug": "chatgpt-knows-your-shop",
+   "title_ar": "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
+   "intro_ar": "لكل مطعم، عيادة، مكتب أو محل:",
+   "steps_ar": [
+    "افتح ChatGPT واسأله ثلاث مرات: «منو أحسن مطعم بمنطقتي؟» وبدّل المطعم بشغلتك",
+    "صفحتك بخرائط جوجل (Google Business Profile): الاسم، الرقم، الدوام، الصور، وشنو تسوي بالضبط",
+    "اطلب تقييم من كل زبون، مو بس المرتاح، ورد على كل وحدة، حتى الزعلانة",
+    "بموقعك: صفحة أسئلة وأجوبة، بكم؟ وين؟ شوكت تفتحون؟"
+   ],
+   "prompts": [
+    {
+     "label_ar": "اسأله بنفسك",
+     "text": "منو أحسن مطعم بمنطقتي؟"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "صفحتك بخرائط جوجل (Google Business Profile)",
+     "url": "https://www.google.com/business/"
+    }
+   ],
+   "note_ar": "ما أحد يضمن الترتيب، بس هاي تكبّر فرصتك. لا تشتري جوائز أو تقييمات وهمية: تخسر ثقة الناس.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": "DgxllGEPqhl",
+   "href": "https://www.instagram.com/reel/DgxllGEPqhl/",
+   "pending": false,
+   "posted_at": "2026-12-10T16:30Z",
+   "slug": "claude-keeps-shop-books",
+   "title_ar": "Claude يقلّك وين تروح فلوس محلك، بـ٣ خطوات",
+   "intro_ar": "لكل محل، مطعم أو مكتب:",
+   "steps_ar": [
+    "صوّر كل وصل وفاتورة بتلفونك، عدل مو مايل ولا معتم، وخلّيهم بفولدر واحد للشهر",
+    "انطيها لكلود، ٢٠ صورة بالمرة (هذا الحد بالمحادثة)، واطلب جدول الدخل والمصاريف، وقارنه بالشهر اللي فات",
+    "بكوورك (Claude Cowork) سوّيها مهمة مجدولة كل يوم الصبح: يقرا الفولدر ويطلّعلك صفحة بمبيعات البارحة، المصاريف، وشنو لازم تدفع اليوم"
+   ],
+   "prompts": [
+    {
+     "label_ar": "اطلب من كلود",
+     "text": "سوّيلي جدول: الدخل الوارد والمصاريف، وين راحت المصاريف وعلى شنو، وقارنها بالشهر اللي فات"
+    },
+    {
+     "label_ar": "المهمة اليومية بكوورك",
+     "text": "كل يوم الصبح اقرا فولدر الوصولات، وطلّعلي صفحة وحدة: مبيعات البارحة، المصاريف، وشنو لازم أدفع اليوم"
+    }
+   ],
+   "links": [
+    {
+     "label": "Claude",
+     "url": "https://claude.ai"
+    },
+    {
+     "label": "رفع الصور لكلود (٢٠ ملف بالمرة)",
+     "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+    },
+    {
+     "label": "المهام المجدولة بكوورك",
+     "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
+    }
+   ],
+   "note_ar": "كوورك يحتاج اشتراك مدفوع، والمهمة تشتغل بس والحاسبة شغّالة وتطبيق كلود مفتوح. راجع الأرقام بإيدك قبل ما تدفع أي شي: هو يرتّب، وانت تقرر.",
    "kind": "reel",
    "skills": []
   },
@@ -778,26 +1074,27 @@
    "href": null,
    "pending": true,
    "posted_at": null,
-   "slug": "mall-knows-where-you-stopped",
-   "title_ar": "المول والسوبرماركت يعرفون وين وقفت: AI Heat Map",
-   "intro_ar": "بعضهم، ومن مشيتك: كاميرا السقف تشوفك نقطة إلها رقم، مو اسم. تعدّ ثوانيك، وتسوي خريطة حرارية. عندك محل؟ سوّيها بورقة وقلم:",
+   "slug": "chatgpt-kittl-ads",
+   "title_ar": "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
+   "intro_ar": "عندك محل وكل إعلان تسوّيه يشبه إعلانات غيرك؟",
    "steps_ar": [
-    "خطط المحل",
-    "راقبه ساعة، وحط نقطة وين ما وقف واحد",
-    "أكثر مكان بي نقاط، خلّي بي البضاعة اللي تريد تبيعها أكثر شي"
+    "من إضافات شات جي بي تي، دوّر على Kittl واربطه.",
+    "انطيه رابط موقعك وخلّيه يطلّع الشعار والألوان والخطوط.",
+    "ارفع صورة وحدة للمنتج واطلب ستوري ومنشور وإعلان بنفس الهوية."
    ],
-   "prompts": [],
-   "links": [
+   "prompts": [
     {
-     "label": "الخبر: ويستفيلد تتابع رحلة الزائر بالمول",
-     "url": "https://srnnews.com/mall-operator-westfield-to-use-cctv-data-on-shoppers-to-drive-growth/"
-    },
-    {
-     "label": "شلون كاميرا السقف تسوي خريطة حرارية (Seeed Studio)",
-     "url": "https://wiki.seeedstudio.com/solutions/retail-heatmap-grafana/"
+     "label_ar": "جرّب هالطلب بعد ما تربط كيتل 👇",
+     "text": "هذا رابط موقعي [الرابط]. طلّع الشعار والألوان والخطوط وورّيني الهوية حتى أراجعها. من أوافق عليها، استخدم صورة المنتج المرفقة وسوّيلي ستوري ومنشور وإعلان بنفس الهوية. حافظ على شكل المنتج ولونه، واكتب النص بالعربي."
     }
    ],
-   "note_ar": "ويستفيلد، ٦٥ مول بأوروبا وأمريكا: البداية بأوروبا، ومديرهم يقول: بدون بصمة وجه.",
+   "links": [
+    {
+     "label": "اربط كيتل من هنا",
+     "url": "https://www.kittl.com/mcp"
+    }
+   ],
+   "note_ar": "راجع الحروف بالعربي قبل ما تنشر.",
    "kind": "reel",
    "skills": []
   },
@@ -806,70 +1103,22 @@
    "href": null,
    "pending": true,
    "posted_at": null,
-   "slug": "cartoon-with-claude",
-   "title_ar": "شلون تسوي كارتون بـ Claude بثلاث خطوات",
-   "intro_ar": "للمعلم، للأهل، ولكل واحد عنده قصة يريد يشوفها كارتون:",
+   "slug": "claude-company-files",
+   "title_ar": "شلون تخلي Claude يجاوبك من ملفات شركتك؟",
+   "intro_ar": "شوكت يخلص عقد الإيجار مالتي؟ كلود ما يعرف الجواب من عنده. بالـ RAG يدوّر بالملفات اللي تختارها قبل ما يجاوبك.",
    "steps_ar": [
-    "انسخ رابط سكل Papercraft، واطلب من كلود ينصّبها كسكل",
-    "احكيله القصة: كتاب يفتح على مدينة ورق، أو سمكة موظفة بأول يوم دوام",
-    "خلّيها تصير فيلم: الكاميرا تمشي جوّا الكتاب"
+    "جرّب بملف تجريبي ما بيه معلومات حساسة. نزّل AnythingLLM واربطه بكلود بمفتاح API.",
+    "من الإعدادات اختار Multilingual للبحث بالعربي.",
+    "ضيف الملف واسأله عن التاريخ. اطلب منه يطلعلك الفقرة وراجعها بنفسك."
    ],
    "prompts": [
     {
-     "label_ar": "تنصيب السكل",
-     "text": "نصّبلي هذا السكل https://github.com/xikhar/papercraft"
-    },
-    {
-     "label_ar": "القصة",
-     "text": "سوّيلي كارتون ورق، كتاب يفتح على مدينة، وبيها سمكة موظفة بأول يوم دوام"
-    },
-    {
-     "label_ar": "الفيلم",
-     "text": "خلّيها فيلم، والكاميرا تمشي جوّا الكتاب"
+     "label_ar": "جرّب هالسؤال على عقد تجريبي 👇",
+     "text": "حسب العقد المرفق، شوكت ينتهي الإيجار؟ انقل لي الفقرة اللي تذكر التاريخ واذكر رقم الصفحة. إذا التاريخ مو مذكور، قلّي ما لقيته ولا تخمّن."
     }
    ],
-   "links": [
-    {
-     "label": "Claude Code",
-     "url": "https://claude.com/product/claude-code"
-    }
-   ],
-   "note_ar": "أول نسخة مو النهائية، عدّل عليها لحد ما تقتنع. وتحتاج كلود كود، يعني اشتراك. وحتى يطلع ملف فيديو يحتاج Chrome و Python و ffmpeg، اطلب من كلود ينصّبها.",
-   "kind": "reel",
-   "skills": [
-    "Papercraft"
-   ]
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "world-in-2500-dots",
-   "title_ar": "تحس إنك متأخر بالذكاء الاصطناعي؟ العالم بـ٢٥٠٠ نقطة",
-   "intro_ar": "لو العالم ٢٥٠٠ نقطة، كل نقطة ٣٫٣ مليون إنسان: تقريباً ١٠٠٠ نقطة تستخدم أدوات الذكاء الاصطناعي كل شهر، بس ١٥ نقطة تدفع اشتراك ChatGPT. يعني عندك مجال تبدي اليوم:",
-   "steps_ar": [
-    "اختار شغلة وحدة تسويها كل يوم، مثل كتابة إيميل أو مراجعة درس",
-    "جرّب أداة وحدة: شات جي بي تي أو Claude، وابدي بيها",
-    "أول خطوة ممكن تكون سؤال واحد",
-    "بعدين شوف فيديوهات وتعلّم، وجرّب الخطوة الوراها، والوراها"
-   ],
-   "prompts": [],
-   "links": [
-    {
-     "label": "ChatGPT",
-     "url": "https://chatgpt.com"
-    },
-    {
-     "label": "Claude",
-     "url": "https://claude.ai"
-    },
-    {
-     "label": "أرقام الاستخدام: DataReportal",
-     "url": "https://datareportal.com"
-    }
-   ],
-   "note_ar": "الأرقام تقريبية: ٢٥٠٠ × ٣٫٣ مليون ≈ سكان العالم. الألف نقطة حسب تقديرات DataReportal (أكتوبر ٢٠٢٦)، والـ١٥ من إعلان OpenAI بفبراير ٢٠٢٦ عن ٥٠ مليون مشترك مدفوع.",
+   "links": [],
+   "note_ar": "",
    "kind": "reel",
    "skills": []
   },
@@ -878,73 +1127,23 @@
    "href": null,
    "pending": true,
    "posted_at": null,
-   "slug": "chatgpt-knows-your-shop",
-   "title_ar": "٤ خطوات تكبّر فرصة ChatGPT يدلّ الزبون على محلك",
-   "intro_ar": "لكل مطعم، عيادة، مكتب أو محل:",
+   "slug": "make-a-claude-skill",
+   "title_ar": "شلون تسوي Skill بـ Claude لشغلة تكررها كل يوم؟",
+   "intro_ar": "كل مرة تشرح لكلود شلون يكتبلك السكريبت، وبالأخير ترجع تعدّل نفس الغلط؟",
    "steps_ar": [
-    "افتح ChatGPT واسأله ثلاث مرات: «منو أحسن مطعم بمنطقتي؟» وبدّل المطعم بشغلتك",
-    "صفحتك بخرائط جوجل (Google Business Profile): الاسم، الرقم، الدوام، الصور، وشنو تسوي بالضبط",
-    "اطلب تقييم من كل زبون، مو بس المرتاح، ورد على كل وحدة، حتى الزعلانة",
-    "بموقعك: صفحة أسئلة وأجوبة، بكم؟ وين؟ شوكت تفتحون؟"
+    "اختار شغلة تعيدها كل يوم أو كل أسبوع.",
+    "قلّه «ساعدني أحوّل هالشغلة إلى سكيل»، وجاوب على أسئلته.",
+    "حدّد شنو يعني «تم». مثلاً، السكريبت صفحة وحدة وبأسلوبك.",
+    "إذا غلط، خلّيه يعدّل السكيل نفسها حتى يتغيّر الشغل الجاي."
    ],
    "prompts": [
     {
-     "label_ar": "اسأله بنفسك",
-     "text": "منو أحسن مطعم بمنطقتي؟"
+     "label_ar": "انسخ هالجملة وبدّل المثال بشغلك 👇",
+     "text": "ساعدني أحوّل كتابة السكريبت إلى سكيل. اسألني عن أسلوبي وعن مثال يعجبني. أريد السكريبت صفحة وحدة وبأسلوبي. قبل ما تسلّمه، راجعه على هالشرطين."
     }
    ],
-   "links": [
-    {
-     "label": "ChatGPT",
-     "url": "https://chatgpt.com"
-    },
-    {
-     "label": "صفحتك بخرائط جوجل (Google Business Profile)",
-     "url": "https://www.google.com/business/"
-    }
-   ],
-   "note_ar": "ما أحد يضمن الترتيب، بس هاي تكبّر فرصتك. لا تشتري جوائز أو تقييمات وهمية: تخسر ثقة الناس.",
-   "kind": "reel",
-   "skills": []
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "claude-keeps-shop-books",
-   "title_ar": "Claude يقلّك وين تروح فلوس محلك، بـ٣ خطوات",
-   "intro_ar": "لكل محل، مطعم أو مكتب:",
-   "steps_ar": [
-    "صوّر كل وصل وفاتورة بتلفونك، عدل مو مايل ولا معتم، وخلّيهم بفولدر واحد للشهر",
-    "انطيها لكلود، ٢٠ صورة بالمرة (هذا الحد بالمحادثة)، واطلب جدول الدخل والمصاريف، وقارنه بالشهر اللي فات",
-    "بكوورك (Claude Cowork) سوّيها مهمة مجدولة كل يوم الصبح: يقرا الفولدر ويطلّعلك صفحة بمبيعات البارحة، المصاريف، وشنو لازم تدفع اليوم"
-   ],
-   "prompts": [
-    {
-     "label_ar": "اطلب من كلود",
-     "text": "سوّيلي جدول: الدخل الوارد والمصاريف، وين راحت المصاريف وعلى شنو، وقارنها بالشهر اللي فات"
-    },
-    {
-     "label_ar": "المهمة اليومية بكوورك",
-     "text": "كل يوم الصبح اقرا فولدر الوصولات، وطلّعلي صفحة وحدة: مبيعات البارحة، المصاريف، وشنو لازم أدفع اليوم"
-    }
-   ],
-   "links": [
-    {
-     "label": "Claude",
-     "url": "https://claude.ai"
-    },
-    {
-     "label": "رفع الصور لكلود (٢٠ ملف بالمرة)",
-     "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
-    },
-    {
-     "label": "المهام المجدولة بكوورك",
-     "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
-    }
-   ],
-   "note_ar": "كوورك يحتاج اشتراك مدفوع، والمهمة تشتغل بس والحاسبة شغّالة وتطبيق كلود مفتوح. راجع الأرقام بإيدك قبل ما تدفع أي شي: هو يرتّب، وانت تقرر.",
+   "links": [],
+   "note_ar": "",
    "kind": "reel",
    "skills": []
   },
@@ -988,36 +1187,6 @@
    "note_ar": "تأكد من كل رقم وكل اسم قبل ما ترسل: أحياناً يألّف. بالاشتراكات الأقل، Work محدود وبس على تطبيق الكمبيوتر.",
    "kind": "reel",
    "skills": []
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "claude-does-your-marketing",
-   "title_ar": "Claude يسوّي تسويقك بـ٣ سكلز، بدل شركة تسويق",
-   "intro_ar": "لكل صاحب محل، مطعم أو مشروع: ثلاث سكلز من مجموعة Marketing Skills (٥٣ سكل تسويق).",
-   "steps_ar": [
-    "product-marketing: سكل يتعلّم شغلك: منتجك، زبونك، وشنو يميزك، ويحفظه بملف، وكل السكلز الباقية تقرا منه",
-    "cro: سكل يفحص صفحتك: يقلك ليش الزائر يطلع بدون ما يشتري، وشنو تغيّر",
-    "ads: سكل يخطط إعلاناتك، ويقلك أي إعلان توقفه قبل ما ياكل فلوسك"
-   ],
-   "prompts": [],
-   "links": [
-    {
-     "label": "Claude Code",
-     "url": "https://claude.com/product/claude-code"
-    },
-    {
-     "label": "أسعار كلود (كلود كود ضمن برو)",
-     "url": "https://claude.com/pricing"
-    }
-   ],
-   "note_ar": "ما ينشر شي بدون موافقتك، وما يوصل لحساباتك إلا إذا ربطتها. ويحتاج كلود كود، يعني اشتراك كلود برو.",
-   "kind": "reel",
-   "skills": [
-    "Marketing Skills"
-   ]
   }
  ],
  "pages": [
@@ -1068,6 +1237,56 @@
       "note": "Check every number and term against the original lecture before you share the video with students.",
       "steps": null,
       "licence": "MIT; drawings CC BY 4.0 from Servier Medical Art",
+      "stars": null
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lesson-into-a-game",
+   "title_ar": "حوّل درسك إلى لعبة (Game-Anything)",
+   "title_en": "Turn a lesson into a game (Game-Anything)",
+   "skills": [
+    {
+     "name": "Game-Anything",
+     "by": "HKUDS",
+     "stars": null,
+     "cc": null,
+     "term": [
+      "npx --yes game-anything@latest init"
+     ],
+     "reel": "Dg7BkstMg-o",
+     "tiles": [
+      "study",
+      "build"
+     ],
+     "pending": false,
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "short": "github.com/HKUDS/Game-Anything",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "يحوّل أي درس أو موضوع تريد أن تتعلمه إلى لعبة تلعبها في المتصفح.",
+      "where": "Claude Code",
+      "cc_after": "اكتب الأمر داخل مجلد جديد، ثم افتح المجلد نفسه في Claude Code.",
+      "app": null,
+      "needs": "Node 20.10 أو أحدث. وينزّل التنصيب معه كروميوم و Python و ffmpeg إذا لم تكن عندك.",
+      "try": "«استعمل ga-start وحوّل هذا الدرس إلى لعبة»، مع نص الدرس",
+      "note": "راجع المعلومات التي في اللعبة مع كتابك.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": null
+     },
+     "en": {
+      "what": "Turns any lesson or topic you want to learn into a game you play in the browser.",
+      "where": "Claude Code",
+      "cc_after": "Run it inside a new folder, then open that folder in Claude Code.",
+      "app": null,
+      "needs": "Node 20.10 or newer. Setup also downloads Chromium, Python if you need it, and ffmpeg.",
+      "try": "\"Use ga-start to turn this lesson into a game\", with the lesson text",
+      "note": "Check the facts in the game against your textbook.",
+      "steps": null,
+      "licence": "MIT",
       "stars": null
      }
     }
@@ -1826,11 +2045,11 @@
       "/plugin install marketing-skills@marketingskills"
      ],
      "term": null,
-     "reel": "claude-does-your-marketing",
+     "reel": "DgzU8evuv-I",
      "tiles": [
       "market"
      ],
-     "pending": true,
+     "pending": false,
      "url": "https://github.com/coreyhaines31/marketingskills",
      "short": "github.com/coreyhaines31/marketingskills",
      "app": false,
@@ -1911,12 +2130,12 @@
      "term": [
       "npx skills add xikhar/papercraft"
      ],
-     "reel": "cartoon-with-claude",
+     "reel": "Dg23EysBq-3",
      "tiles": [
       "video",
       "design"
      ],
-     "pending": true,
+     "pending": false,
      "url": "https://github.com/xikhar/papercraft",
      "short": "github.com/xikhar/papercraft",
      "app": false,
