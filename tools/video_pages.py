@@ -429,6 +429,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "chatgpt-coach-from-your-video": reel(
+        "chatgpt-coach-from-your-video", "تتمرن غلط؟ ChatGPT يشوف فيديو تمرينك ويصحّحلك",
+        piece="2026-12-15-chatgpt-coach-from-your-video",
+        intro_ar="تشات جي بي تي صار المدرب الشخصي مالتك: يشوف الغلط، ويعلمك شنو الصح، وشلون تطوّر نفسك.",
+        steps_ar=["صوّر تمرينك: رياضة، بيانو، أو إنجليزي",
+                  "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+                  "ارفع الفيديو وقلّه: شوف الغلط مالتي، وعلّمني شلون أتطوّر"],
+        prompts=[("التمرين", "شوف الغلط مالتي، وعلّمني شلون أتطوّر"),
+                 ("البيانو", "شنو الصح؟ وارسملي خريطة لأصابعي، وشلون أحرّكها بالوقت الصحيح")],
+        links=[("ChatGPT", "https://chatgpt.com"),
+               ("شرح OpenAI: شلون يحلل الفيديو", "https://help.openai.com/en/articles/20001708")],
+        note_ar="باشتراك Plus وفوق. الفيديو MP4 لو WebM، لحد 512 ميغا. وصوّر على مهلك، الحركة السريعة تفوته."),
     "chatgpt-kittl-ads": reel(
         "chatgpt-kittl-ads", "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
         piece="2026-12-13-your-ad-looks-like-others",

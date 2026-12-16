@@ -1074,6 +1074,43 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "chatgpt-coach-from-your-video",
+   "title_ar": "تتمرن غلط؟ ChatGPT يشوف فيديو تمرينك ويصحّحلك",
+   "intro_ar": "تشات جي بي تي صار المدرب الشخصي مالتك: يشوف الغلط، ويعلمك شنو الصح، وشلون تطوّر نفسك.",
+   "steps_ar": [
+    "صوّر تمرينك: رياضة، بيانو، أو إنجليزي",
+    "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+    "ارفع الفيديو وقلّه: شوف الغلط مالتي، وعلّمني شلون أتطوّر"
+   ],
+   "prompts": [
+    {
+     "label_ar": "التمرين",
+     "text": "شوف الغلط مالتي، وعلّمني شلون أتطوّر"
+    },
+    {
+     "label_ar": "البيانو",
+     "text": "شنو الصح؟ وارسملي خريطة لأصابعي، وشلون أحرّكها بالوقت الصحيح"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "شرح OpenAI: شلون يحلل الفيديو",
+     "url": "https://help.openai.com/en/articles/20001708"
+    }
+   ],
+   "note_ar": "باشتراك Plus وفوق. الفيديو MP4 لو WebM، لحد 512 ميغا. وصوّر على مهلك، الحركة السريعة تفوته.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "chatgpt-kittl-ads",
    "title_ar": "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
    "intro_ar": "عندك محل وكل إعلان تسوّيه يشبه إعلانات غيرك؟",
