@@ -97,6 +97,18 @@ def reel(slug, title_ar, intro_ar="", steps_ar=(), prompts=(), links=(), note_ar
 
 
 REELS = {
+    "DhB6QfPBtaF": reel(
+        "astra-reads-phone-typing", "ChatGPT يعرف شنو تكتب من حركة أصابعك؟",
+        piece="2026-12-16-astra-reads-phone-typing",
+        intro_ar="كتبت جملة بالموبايل والشاشة ما تبيّن، ونطيت الفيديو لـ GPT-6.3 Astra. تتبّع إبهاماتي وخمّن جملة قريبة… بس اعترف إنه ما شاف الحروف، خمّنها من السياق، حتى من اسم الملف.",
+        steps_ar=["صوّر إيدك وإنت تكتب، والشاشة ما تبين",
+                  "شيل الصوت، وسمّي الملف اسم عادي (أسترا خمّن من اسم الملف!)",
+                  "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+                  "ارفع الفيديو وقلّه: Can you guess what I was typing in Arabic?"],
+        prompts=[("السؤال اللي سألته لأسترا", "Can you guess what I was typing in Arabic?")],
+        links=[("ChatGPT", "https://chatgpt.com"),
+               ("شرح OpenAI: شلون يحلل الفيديو", "https://help.openai.com/en/articles/20001708")],
+        note_ar="باشتراك Plus وفوق."),
     "DhA9jiUB8GT": reel(
         "chatgpt-coach-from-your-video", "تتمرن غلط؟ ChatGPT يشوف فيديو تمرينك ويصحّحلك",
         piece="2026-12-15-chatgpt-coach-from-your-video",
@@ -441,18 +453,6 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
-    "astra-reads-phone-typing": reel(
-        "astra-reads-phone-typing", "ChatGPT يعرف شنو تكتب من حركة أصابعك؟",
-        piece="2026-12-16-astra-reads-phone-typing",
-        intro_ar="كتبت جملة بالموبايل والشاشة ما تبيّن، ونطيت الفيديو لـ GPT-6.3 Astra. تتبّع إبهاماتي وخمّن جملة قريبة… بس اعترف إنه ما شاف الحروف، خمّنها من السياق، حتى من اسم الملف.",
-        steps_ar=["صوّر إيدك وإنت تكتب، والشاشة ما تبين",
-                  "شيل الصوت، وسمّي الملف اسم عادي (أسترا خمّن من اسم الملف!)",
-                  "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
-                  "ارفع الفيديو وقلّه: Can you guess what I was typing in Arabic?"],
-        prompts=[("السؤال اللي سألته لأسترا", "Can you guess what I was typing in Arabic?")],
-        links=[("ChatGPT", "https://chatgpt.com"),
-               ("شرح OpenAI: شلون يحلل الفيديو", "https://help.openai.com/en/articles/20001708")],
-        note_ar="باشتراك Plus وفوق."),
     "chatgpt-kittl-ads": reel(
         "chatgpt-kittl-ads", "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
         piece="2026-12-13-your-ad-looks-like-others",

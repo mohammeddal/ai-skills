@@ -76,6 +76,40 @@
  ],
  "reels": [
   {
+   "code": "DhB6QfPBtaF",
+   "href": "https://www.instagram.com/reel/DhB6QfPBtaF/",
+   "pending": false,
+   "posted_at": "2026-12-17T00:39Z",
+   "slug": "astra-reads-phone-typing",
+   "title_ar": "ChatGPT يعرف شنو تكتب من حركة أصابعك؟",
+   "intro_ar": "كتبت جملة بالموبايل والشاشة ما تبيّن، ونطيت الفيديو لـ GPT-6.3 Astra. تتبّع إبهاماتي وخمّن جملة قريبة… بس اعترف إنه ما شاف الحروف، خمّنها من السياق، حتى من اسم الملف.",
+   "steps_ar": [
+    "صوّر إيدك وإنت تكتب، والشاشة ما تبين",
+    "شيل الصوت، وسمّي الملف اسم عادي (أسترا خمّن من اسم الملف!)",
+    "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+    "ارفع الفيديو وقلّه: Can you guess what I was typing in Arabic?"
+   ],
+   "prompts": [
+    {
+     "label_ar": "السؤال اللي سألته لأسترا",
+     "text": "Can you guess what I was typing in Arabic?"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "شرح OpenAI: شلون يحلل الفيديو",
+     "url": "https://help.openai.com/en/articles/20001708"
+    }
+   ],
+   "note_ar": "باشتراك Plus وفوق.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "DhA9jiUB8GT",
    "href": "https://www.instagram.com/reel/DhA9jiUB8GT/",
    "pending": false,
@@ -1105,40 +1139,6 @@
    "skills": [
     "Hairline"
    ]
-  },
-  {
-   "code": null,
-   "href": null,
-   "pending": true,
-   "posted_at": null,
-   "slug": "astra-reads-phone-typing",
-   "title_ar": "ChatGPT يعرف شنو تكتب من حركة أصابعك؟",
-   "intro_ar": "كتبت جملة بالموبايل والشاشة ما تبيّن، ونطيت الفيديو لـ GPT-6.3 Astra. تتبّع إبهاماتي وخمّن جملة قريبة… بس اعترف إنه ما شاف الحروف، خمّنها من السياق، حتى من اسم الملف.",
-   "steps_ar": [
-    "صوّر إيدك وإنت تكتب، والشاشة ما تبين",
-    "شيل الصوت، وسمّي الملف اسم عادي (أسترا خمّن من اسم الملف!)",
-    "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
-    "ارفع الفيديو وقلّه: Can you guess what I was typing in Arabic?"
-   ],
-   "prompts": [
-    {
-     "label_ar": "السؤال اللي سألته لأسترا",
-     "text": "Can you guess what I was typing in Arabic?"
-    }
-   ],
-   "links": [
-    {
-     "label": "ChatGPT",
-     "url": "https://chatgpt.com"
-    },
-    {
-     "label": "شرح OpenAI: شلون يحلل الفيديو",
-     "url": "https://help.openai.com/en/articles/20001708"
-    }
-   ],
-   "note_ar": "باشتراك Plus وفوق.",
-   "kind": "reel",
-   "skills": []
   },
   {
    "code": null,
