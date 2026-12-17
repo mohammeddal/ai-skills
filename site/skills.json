@@ -76,6 +76,43 @@
  ],
  "reels": [
   {
+   "code": "DhA9jiUB8GT",
+   "href": "https://www.instagram.com/reel/DhA9jiUB8GT/",
+   "pending": false,
+   "posted_at": "2026-12-16T15:48Z",
+   "slug": "chatgpt-coach-from-your-video",
+   "title_ar": "تتمرن غلط؟ ChatGPT يشوف فيديو تمرينك ويصحّحلك",
+   "intro_ar": "تشات جي بي تي صار المدرب الشخصي مالتك: يشوف الغلط، ويعلمك شنو الصح، وشلون تطوّر نفسك.",
+   "steps_ar": [
+    "صوّر تمرينك: رياضة، بيانو، أو إنجليزي",
+    "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+    "ارفع الفيديو وقلّه: شوف الغلط مالتي، وعلّمني شلون أتطوّر"
+   ],
+   "prompts": [
+    {
+     "label_ar": "التمرين",
+     "text": "شوف الغلط مالتي، وعلّمني شلون أتطوّر"
+    },
+    {
+     "label_ar": "البيانو",
+     "text": "شنو الصح؟ وارسملي خريطة لأصابعي، وشلون أحرّكها بالوقت الصحيح"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "شرح OpenAI: شلون يحلل الفيديو",
+     "url": "https://help.openai.com/en/articles/20001708"
+    }
+   ],
+   "note_ar": "باشتراك Plus وفوق. الفيديو MP4 لو WebM، لحد 512 ميغا. وصوّر على مهلك، الحركة السريعة تفوته.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
    "code": "Dg74WoVCUi6",
    "href": "https://www.instagram.com/reel/Dg74WoVCUi6/",
    "pending": false,
@@ -1074,22 +1111,19 @@
    "href": null,
    "pending": true,
    "posted_at": null,
-   "slug": "chatgpt-coach-from-your-video",
-   "title_ar": "تتمرن غلط؟ ChatGPT يشوف فيديو تمرينك ويصحّحلك",
-   "intro_ar": "تشات جي بي تي صار المدرب الشخصي مالتك: يشوف الغلط، ويعلمك شنو الصح، وشلون تطوّر نفسك.",
+   "slug": "astra-reads-phone-typing",
+   "title_ar": "ChatGPT يعرف شنو تكتب من حركة أصابعك؟",
+   "intro_ar": "كتبت جملة بالموبايل والشاشة ما تبيّن، ونطيت الفيديو لـ GPT-6.3 Astra. تتبّع إبهاماتي وخمّن جملة قريبة… بس اعترف إنه ما شاف الحروف، خمّنها من السياق، حتى من اسم الملف.",
    "steps_ar": [
-    "صوّر تمرينك: رياضة، بيانو، أو إنجليزي",
+    "صوّر إيدك وإنت تكتب، والشاشة ما تبين",
+    "شيل الصوت، وسمّي الملف اسم عادي (أسترا خمّن من اسم الملف!)",
     "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
-    "ارفع الفيديو وقلّه: شوف الغلط مالتي، وعلّمني شلون أتطوّر"
+    "ارفع الفيديو وقلّه: Can you guess what I was typing in Arabic?"
    ],
    "prompts": [
     {
-     "label_ar": "التمرين",
-     "text": "شوف الغلط مالتي، وعلّمني شلون أتطوّر"
-    },
-    {
-     "label_ar": "البيانو",
-     "text": "شنو الصح؟ وارسملي خريطة لأصابعي، وشلون أحرّكها بالوقت الصحيح"
+     "label_ar": "السؤال اللي سألته لأسترا",
+     "text": "Can you guess what I was typing in Arabic?"
     }
    ],
    "links": [
@@ -1102,7 +1136,7 @@
      "url": "https://help.openai.com/en/articles/20001708"
     }
    ],
-   "note_ar": "باشتراك Plus وفوق. الفيديو MP4 لو WebM، لحد 512 ميغا. وصوّر على مهلك، الحركة السريعة تفوته.",
+   "note_ar": "باشتراك Plus وفوق.",
    "kind": "reel",
    "skills": []
   },
