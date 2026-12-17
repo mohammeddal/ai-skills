@@ -453,6 +453,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "astra-reads-arabic-lips": reel(
+        "astra-reads-arabic-lips", "ChatGPT يقرأ شفايفك بالعربي… بدون صوت؟",
+        piece="2026-12-16-astra-reads-arabic-lips",
+        intro_ar="صوّرت نفسي بالسيارة أحكي بدون صوت، ونطيت الفيديو لـ GPT-6.3 Astra. رجّعلي فيديو يرسم شفايفي كلمة بكلمة، وعرف ١٩ كلمة من ٢١.",
+        steps_ar=["صوّر وجهك وإنت تحكي جملة بدون صوت",
+                  "شيل الصوت، وسمّي الملف اسم عادي",
+                  "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+                  "ارفع الفيديو واطلب منه يقرأ شفايفك ويسويلك فيديو يوضّح كل كلمة"],
+        prompts=[("جرّب هالطلب 👇", "اقرأ شفايفي بهالفيديو: شنو دا أقول؟ وسوّيلي فيديو يوضّح كل كلمة ويا حركة الشفايف.")],
+        links=[("ChatGPT", "https://chatgpt.com"),
+               ("شرح OpenAI: شلون يحلل الفيديو", "https://help.openai.com/en/articles/20001708")],
+        note_ar="باشتراك Plus وفوق. شيل الصوت من الفيديو، حتى تتأكد إنه يقرأ الشفايف مو يسمع."),
     "chatgpt-kittl-ads": reel(
         "chatgpt-kittl-ads", "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
         piece="2026-12-13-your-ad-looks-like-others",

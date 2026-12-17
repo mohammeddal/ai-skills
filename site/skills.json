@@ -1145,6 +1145,40 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "astra-reads-arabic-lips",
+   "title_ar": "ChatGPT يقرأ شفايفك بالعربي… بدون صوت؟",
+   "intro_ar": "صوّرت نفسي بالسيارة أحكي بدون صوت، ونطيت الفيديو لـ GPT-6.3 Astra. رجّعلي فيديو يرسم شفايفي كلمة بكلمة، وعرف ١٩ كلمة من ٢١.",
+   "steps_ar": [
+    "صوّر وجهك وإنت تحكي جملة بدون صوت",
+    "شيل الصوت، وسمّي الملف اسم عادي",
+    "افتح ChatGPT، اختار Work، واختار GPT-6.3 Astra",
+    "ارفع الفيديو واطلب منه يقرأ شفايفك ويسويلك فيديو يوضّح كل كلمة"
+   ],
+   "prompts": [
+    {
+     "label_ar": "جرّب هالطلب 👇",
+     "text": "اقرأ شفايفي بهالفيديو: شنو دا أقول؟ وسوّيلي فيديو يوضّح كل كلمة ويا حركة الشفايف."
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    },
+    {
+     "label": "شرح OpenAI: شلون يحلل الفيديو",
+     "url": "https://help.openai.com/en/articles/20001708"
+    }
+   ],
+   "note_ar": "باشتراك Plus وفوق. شيل الصوت من الفيديو، حتى تتأكد إنه يقرأ الشفايف مو يسمع.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "chatgpt-kittl-ads",
    "title_ar": "شلون تسوّي إعلان بهوية مشروعك بـ ChatGPT؟",
    "intro_ar": "عندك محل وكل إعلان تسوّيه يشبه إعلانات غيرك؟",
