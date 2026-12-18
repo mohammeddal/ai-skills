@@ -453,6 +453,17 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "astra-uncrumples-picture": reel(
+        "astra-uncrumples-picture", "عقشت صورة وسوّيتها طوبة… ChatGPT يقدر يرجّعها؟",
+        piece="2026-12-18-ai-uncrumples-the-picture",
+        intro_ar="أخذت صفحة من قصة أطفال، عقشتها وطويتها، وصوّرتها من كل الجهات. ونطيت الفيديو لـ شات جي بي تي أسترا وقلتله يرجّع الصورة الرئيسية.",
+        steps_ar=["خلّي صورة أو صفحة، واعقشها واطويها",
+                  "صوّر فيديو للطوبة، ولفّها بكل الجهات",
+                  "افتح ChatGPT واختار Astra",
+                  "ارفع الفيديو وقلّه يرجّع الصورة الرئيسية، وبعدين افتح الورقة وقارن"],
+        prompts=[("اكتبله 👇", "حاول ترجّع الصورة الرئيسية")],
+        links=[("ChatGPT", "https://chatgpt.com")],
+        note_ar="النص اللي ينطوي للداخل ما يبيّن منه شي، فلا تتوقع يرجّع الصورة كلها."),
     "anatomy-mirror": reel(
         "anatomy-mirror", "درس التشريح بكاميرا اللابتوب | Anatomy Mirror",
         piece="2026-12-18-anatomy-mirror-reel",
