@@ -1145,6 +1145,36 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "astra-guesses-box-by-sound",
+   "title_ar": "تقدر تعرف شنو بالصندوق من الصوت قبل ChatGPT؟",
+   "intro_ar": "خلّيت شغلة وحدة بصندوق مسكّر، هزّيته وصوّرته، ونطيت الفيديو لـ شات جي بي تي أسترا. من الصوت بس عرف المفاتيح والكرة والعملات والتمن.",
+   "steps_ar": [
+    "خلّي شغلة وحدة بصندوق وسكّره",
+    "هزّ الصندوق وصوّر فيديو، وخلّي الصوت واضح",
+    "افتح ChatGPT واختار Astra",
+    "ارفع الفيديو واسأله يخمّن شنو بداخل الصندوق من الصوت"
+   ],
+   "prompts": [
+    {
+     "label_ar": "اكتبله 👇",
+     "text": "Can you predict what is in the box relying on the sound?"
+    }
+   ],
+   "links": [
+    {
+     "label": "ChatGPT",
+     "url": "https://chatgpt.com"
+    }
+   ],
+   "note_ar": "نفس الفكرة لصوت غريب بالسيارة أو الغسالة: صوّر الصوت ووقت ما يطلع، والتشخيص الأخير عند المختص.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "astra-rebuilds-cut-page",
    "title_ar": "قصّيت صفحة ٤٨ قطعة… ChatGPT رجّعها؟",
    "intro_ar": "قصّيت صفحة من كتيّب ليغو، وصوّرت القطع ونطيتها لـ شات جي بي تي أسترا. عرف إنها ليغو، ولقى الصفحة الأصلية، ورتّب القطع حسب الحافات.",

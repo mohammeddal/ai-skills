@@ -453,6 +453,17 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "astra-guesses-box-by-sound": reel(
+        "astra-guesses-box-by-sound", "تقدر تعرف شنو بالصندوق من الصوت قبل ChatGPT؟",
+        piece="2026-12-17-ai-guesses-box-by-sound",
+        intro_ar="خلّيت شغلة وحدة بصندوق مسكّر، هزّيته وصوّرته، ونطيت الفيديو لـ شات جي بي تي أسترا. من الصوت بس عرف المفاتيح والكرة والعملات والتمن.",
+        steps_ar=["خلّي شغلة وحدة بصندوق وسكّره",
+                  "هزّ الصندوق وصوّر فيديو، وخلّي الصوت واضح",
+                  "افتح ChatGPT واختار Astra",
+                  "ارفع الفيديو واسأله يخمّن شنو بداخل الصندوق من الصوت"],
+        prompts=[("اكتبله 👇", "Can you predict what is in the box relying on the sound?")],
+        links=[("ChatGPT", "https://chatgpt.com")],
+        note_ar="نفس الفكرة لصوت غريب بالسيارة أو الغسالة: صوّر الصوت ووقت ما يطلع، والتشخيص الأخير عند المختص."),
     "astra-rebuilds-cut-page": reel(
         "astra-rebuilds-cut-page", "قصّيت صفحة ٤٨ قطعة… ChatGPT رجّعها؟",
         piece="2026-12-16-ai-rebuilds-cut-up-lego-page",
