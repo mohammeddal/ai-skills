@@ -453,6 +453,17 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "astra-photo-to-game": reel(
+        "astra-photo-to-game", "حوّلت صورة باندا إلى لعبة لبنتي مع ChatGPT",
+        piece="2026-12-18-panda-bloom",
+        intro_ar="صوّرت لعبة بنتي بالموبايل وطلبت من أسترا يسوي لها لعبة تتحكم بيها بأسهم الكيبورد. طلعت Panda Bloom: تجمع الورد وتفتح البوابة.",
+        steps_ar=["صوّر لعبة أو أي شي بالموبايل",
+                  "افتح Codex من ChatGPT واختار Astra",
+                  "ارفع الصورة واكتبله الطلب اللي جوّه",
+                  "افتح اللعبة بالمتصفح وجرّبها، وقلّه شنو تريد يتغيّر"],
+        prompts=[("اكتبله 👇", "حسب الصورة المرفقة، سوّيلي لعبة تفاعلية لبنتي ألعبها بأسهم الكيبورد. أريدها حلوة ومرتبة وتناسب أي عمر فوق ١٠ سنوات. فكّر بيها زين وسوّيها.")],
+        links=[("ChatGPT", "https://chatgpt.com"), ("Codex", "https://chatgpt.com/codex")],
+        note_ar="بنتي حسّتها مملة شوي وتريد بيها قفز. قلّه من البداية شنو نوع اللعب اللي يحبه ابنك أو بنتك."),
     "astra-uncrumples-picture": reel(
         "astra-uncrumples-picture", "عقشت صورة وسوّيتها طوبة… ChatGPT يقدر يرجّعها؟",
         piece="2026-12-18-ai-uncrumples-the-picture",
