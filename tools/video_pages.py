@@ -453,6 +453,20 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "anatomy-mirror": reel(
+        "anatomy-mirror", "درس التشريح بكاميرا اللابتوب | Anatomy Mirror",
+        piece="2026-12-18-anatomy-mirror-reel",
+        intro_ar="واحد سألني إذا أگدر أسوّيها، فبنيت مرآة التشريح للمدرّسين والطلّاب. حرّك إيدك وشوف شلون تتحرّك العظام وياك.",
+        steps_ar=["نصّب Python 3 على جهازك، وعلى ويندوز فعّل خيار Add python.exe to PATH",
+                  "نزّل ملف ZIP من GitHub وفكّ الضغط",
+                  "ويندوز: اضغط مرتين على Open on Windows. ماك: افتح Terminal داخل المجلد واكتب الأمر اللي جوّه",
+                  "خلّي النافذة السوداء مفتوحة، ومن تشتغل الكاميرا اختار «نصف الصورة»",
+                  "اختار المفاصل واضغط «اشرح»"],
+        prompts=[("أمر التشغيل على الماك 👇", "python3 serve.py --open")],
+        links=[("المشروع على GitHub", "https://github.com/mohammeddal/anatomy-mirror"),
+               ("نزّل ملف ZIP", "https://github.com/mohammeddal/anatomy-mirror/archive/refs/heads/main.zip"),
+               ("مصادر النماذج والرخص", "https://mohammeddal.github.io/anatomy-mirror/credits/")],
+        note_ar="هاي محاكاة تعليمية تقريبية، مو أشعّة حقيقية."),
     "astra-guesses-box-by-sound": reel(
         "astra-guesses-box-by-sound", "تقدر تعرف شنو بالصندوق من الصوت قبل ChatGPT؟",
         piece="2026-12-17-ai-guesses-box-by-sound",

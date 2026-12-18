@@ -1145,6 +1145,45 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "anatomy-mirror",
+   "title_ar": "درس التشريح بكاميرا اللابتوب | Anatomy Mirror",
+   "intro_ar": "واحد سألني إذا أگدر أسوّيها، فبنيت مرآة التشريح للمدرّسين والطلّاب. حرّك إيدك وشوف شلون تتحرّك العظام وياك.",
+   "steps_ar": [
+    "نصّب Python 3 على جهازك، وعلى ويندوز فعّل خيار Add python.exe to PATH",
+    "نزّل ملف ZIP من GitHub وفكّ الضغط",
+    "ويندوز: اضغط مرتين على Open on Windows. ماك: افتح Terminal داخل المجلد واكتب الأمر اللي جوّه",
+    "خلّي النافذة السوداء مفتوحة، ومن تشتغل الكاميرا اختار «نصف الصورة»",
+    "اختار المفاصل واضغط «اشرح»"
+   ],
+   "prompts": [
+    {
+     "label_ar": "أمر التشغيل على الماك 👇",
+     "text": "python3 serve.py --open"
+    }
+   ],
+   "links": [
+    {
+     "label": "المشروع على GitHub",
+     "url": "https://github.com/mohammeddal/anatomy-mirror"
+    },
+    {
+     "label": "نزّل ملف ZIP",
+     "url": "https://github.com/mohammeddal/anatomy-mirror/archive/refs/heads/main.zip"
+    },
+    {
+     "label": "مصادر النماذج والرخص",
+     "url": "https://mohammeddal.github.io/anatomy-mirror/credits/"
+    }
+   ],
+   "note_ar": "هاي محاكاة تعليمية تقريبية، مو أشعّة حقيقية.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "astra-guesses-box-by-sound",
    "title_ar": "تقدر تعرف شنو بالصندوق من الصوت قبل ChatGPT؟",
    "intro_ar": "خلّيت شغلة وحدة بصندوق مسكّر، هزّيته وصوّرته، ونطيت الفيديو لـ شات جي بي تي أسترا. من الصوت بس عرف المفاتيح والكرة والعملات والتمن.",
