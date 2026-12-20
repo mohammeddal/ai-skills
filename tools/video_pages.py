@@ -558,6 +558,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "claude-home-widgets": reel(
+        "claude-home-widgets", "تنسى؟ خلّي Claude يذكّرك من شاشة موبايلك",
+        piece="2026-12-19-claude-home-screen-widgets",
+        intro_ar="طالب، صاحب محل، موظف، مدرّس، أو عندك صديق ناسي السلفة: كل واحد إله شاشة غير. اكتب لكلود شنو تريده يذكّرك بيه، وبعدها حطّه على شاشتك:",
+        steps_ar=["افتح تطبيق Claude بالموبايل واكتبله الطلب اللي جوّه",
+                  "ضغطة طويلة على الشاشة، وبعدها «تعديل» (Edit)",
+                  "«إضافة أداة» (Add Widget)، واختار Claude",
+                  "اسحب إلى Widgets واضغط «إضافة أداة» (Add Widget)",
+                  "اضغط Choose واختار الويدجت مالتك"],
+        prompts=[("اكتبله 👇", "سوّيلي ويدجت لشاشتي يعدّ الأيام من يوم السلفة، ٨ تشرين الثاني ٢٠٢٦، وبعد سنة يكتب «كل عام والسلفة بألف خير»")],
+        links=[("الويدجت من Claude", "https://claude.com/resources/articles/make-widgets"),
+               ("الخطوات من Claude", "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios")],
+        note_ar="بدّل التاريخ بتاريخ السلفة مالتك. بعده تجريبي وبالاشتراك المدفوع (Pro أو Max أو Ultra)، ويحتاج iOS 26.4 أو أحدث وآخر تحديث لتطبيق Claude. كلود ما يحزر: إنت تزوده بالكلمات والأرقام."),
     "chatgpt-brings-company-orders": reel(
         "chatgpt-brings-company-orders", "٣ جمل بـChatGPT تجيب لمطعمك طلبات شركات",
         piece="2026-12-09-chatgpt-brings-company-orders",

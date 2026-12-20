@@ -1448,6 +1448,41 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "claude-home-widgets",
+   "title_ar": "تنسى؟ خلّي Claude يذكّرك من شاشة موبايلك",
+   "intro_ar": "طالب، صاحب محل، موظف، مدرّس، أو عندك صديق ناسي السلفة: كل واحد إله شاشة غير. اكتب لكلود شنو تريده يذكّرك بيه، وبعدها حطّه على شاشتك:",
+   "steps_ar": [
+    "افتح تطبيق Claude بالموبايل واكتبله الطلب اللي جوّه",
+    "ضغطة طويلة على الشاشة، وبعدها «تعديل» (Edit)",
+    "«إضافة أداة» (Add Widget)، واختار Claude",
+    "اسحب إلى Widgets واضغط «إضافة أداة» (Add Widget)",
+    "اضغط Choose واختار الويدجت مالتك"
+   ],
+   "prompts": [
+    {
+     "label_ar": "اكتبله 👇",
+     "text": "سوّيلي ويدجت لشاشتي يعدّ الأيام من يوم السلفة، ٨ تشرين الثاني ٢٠٢٦، وبعد سنة يكتب «كل عام والسلفة بألف خير»"
+    }
+   ],
+   "links": [
+    {
+     "label": "الويدجت من Claude",
+     "url": "https://claude.com/resources/articles/make-widgets"
+    },
+    {
+     "label": "الخطوات من Claude",
+     "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+    }
+   ],
+   "note_ar": "بدّل التاريخ بتاريخ السلفة مالتك. بعده تجريبي وبالاشتراك المدفوع (Pro أو Max أو Ultra)، ويحتاج iOS 26.4 أو أحدث وآخر تحديث لتطبيق Claude. كلود ما يحزر: إنت تزوده بالكلمات والأرقام.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "chatgpt-brings-company-orders",
    "title_ar": "٣ جمل بـChatGPT تجيب لمطعمك طلبات شركات",
    "intro_ar": "بتشات جي بي تي اختار Work من فوق (من اشتراك بلس وفوق)، وقلّه هاي الجمل الثلاث، وحدة ورا وحدة:",
