@@ -558,6 +558,16 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "astra-pixelated-face": reel(
+        "astra-pixelated-face", "يقدر ChatGPT يرجّع وجهك المبكسل؟",
+        piece="2026-12-19-ai-unblurs-your-face",
+        intro_ar="يقولون بالفيديوهات إي. جرّبتها بنفسي على شات جي بي تي أسترا: عرف السماعات من فيديو مبكسل، بس ما رجّع الوجه. وإذا تريد ترتاح، هيج تغطّي الوجه:",
+        steps_ar=["لا تسوّي الوجه بيكسلز",
+                  "غطّيه كله بإيموجي أو بمربع أسود",
+                  "إذا فيديو، خلّي الغطاء على الوجه بكل فريم",
+                  "راجع الصورة أو الفيديو بعد الحفظ، قبل ما تنشر"],
+        links=[("ChatGPT", "https://chatgpt.com")],
+        note_ar="إذا نفس الصورة أو الفيديو موجود بالإنترنت بدون بكسلة، البحث العكسي يلقاه. والـ١٠٪ تقديري للتشابه بعيني، مو قياس دقّة أسترا."),
     "claude-home-widgets": reel(
         "claude-home-widgets", "تنسى؟ خلّي Claude يذكّرك من شاشة موبايلك",
         piece="2026-12-19-claude-home-screen-widgets",
