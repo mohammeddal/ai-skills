@@ -558,6 +558,16 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "ai-engineer-five-questions": reel(
+        "ai-engineer-five-questions", "قبل ما تبني تطبيق بـClaude أو ChatGPT، اسأل هاي الخمسة",
+        piece="2026-12-14-ai-brain-and-body",
+        intro_ar="بهاي الطريقة يفكر مهندس الذكاء الاصطناعي بأي مشروع:",
+        steps_ar=["شنو قدرات الدماغ؟",
+                  "منين يحس بالعالم؟",
+                  "شنو لازم يتذكر؟",
+                  "شنو يسوي بإيده؟",
+                  "على أي مشكلة تركّبها؟"],
+        note_ar="كمثال، تكسي بدون سايق: عيونه الكاميرات والرادار، ذاكرته الخريطة، وإيده الستيرنگ والبريك. الصور: سيارة Waymo تصوير 9yz (CC BY 4.0)، ونموذج الدماغ من BodyParts3D © DBCLS (CC BY 4.0)."),
     "astra-pixelated-face": reel(
         "astra-pixelated-face", "يقدر ChatGPT يرجّع وجهك المبكسل؟",
         piece="2026-12-19-ai-unblurs-your-face",
