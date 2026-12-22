@@ -1448,6 +1448,65 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "claude-editing-tools",
+   "title_ar": "Claude يمنتج فيديوهاتك، وهاي كل الأدوات اللي تحتاجها",
+   "intro_ar": "أول شي المدير، كلود كود (Claude Code): إنت تحچي وياه، وهو يشغّل كل أداة.",
+   "steps_ar": [
+    "ما تنصّب الأدوات إنت: اكتب لكلود ينصّبها",
+    "الترجمة: الأوقات من ويسبر (Whisper)، والكلمات من نصك",
+    "بطاقة متحركة: كلود يرسمها بصفحة ويب، ويصوّرها ببلاي رايت (Playwright)",
+    "مشهد كامل، مو بطاقة؟ هنا تستخدم بلندر (Blender)، وبعدها تنحط فوق الفيديو",
+    "وبالأخير خلّيها كلها مهارة وحدة، تعيد هاي كل مرة"
+   ],
+   "prompts": [
+    {
+     "label_ar": "التنصيب",
+     "text": "نصّبلي إف إف إم بيك وويسبر"
+    },
+    {
+     "label_ar": "الترجمة",
+     "text": "الأوقات من ويسبر، والكلمات من النص مالتي"
+    },
+    {
+     "label_ar": "البطاقة",
+     "text": "سوّيلي بطاقة متحركة، ارسمها بصفحة ويب، وصوّرها ببلاي رايت، بعيدة عن وجهي"
+    },
+    {
+     "label_ar": "المشهد",
+     "text": "ابنيلي عربانة تسوق ببلندر، بضوء ناعم وظل، وبخلفية شفافة"
+    }
+   ],
+   "links": [
+    {
+     "label": "كلود كود (Claude Code): المدير، يشغّل كل الأدوات",
+     "url": "https://claude.ai/download"
+    },
+    {
+     "label": "إف إف إم بيك (FFmpeg): يقص ويلزق ويطلّع الفيديو النهائي",
+     "url": "https://github.com/FFmpeg/FFmpeg"
+    },
+    {
+     "label": "ويسبر (Whisper): يسمع الفيديو ويكتب كل كلمة بوقتها",
+     "url": "https://github.com/openai/whisper"
+    },
+    {
+     "label": "بلاي رايت (Playwright): يصوّر صفحة الويب صورة صورة",
+     "url": "https://github.com/microsoft/playwright-python"
+    },
+    {
+     "label": "بلندر (Blender): مشاهد ثلاثية الأبعاد بضوء وظل",
+     "url": "https://github.com/blender/blender"
+    }
+   ],
+   "note_ar": "كل خطوة من التنصيب تلقاها بفيديو قناتي على اليوتيوب.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "ai-engineer-five-questions",
    "title_ar": "قبل ما تبني تطبيق بـClaude أو ChatGPT، اسأل هاي الخمسة",
    "intro_ar": "بهاي الطريقة يفكر مهندس الذكاء الاصطناعي بأي مشروع:",

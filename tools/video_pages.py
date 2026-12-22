@@ -558,6 +558,25 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "claude-editing-tools": reel(
+        "claude-editing-tools", "Claude يمنتج فيديوهاتك، وهاي كل الأدوات اللي تحتاجها",
+        piece="2026-12-20-setup-series/01-how-i-edit/reel-3-cart",
+        intro_ar="أول شي المدير، كلود كود (Claude Code): إنت تحچي وياه، وهو يشغّل كل أداة.",
+        steps_ar=["ما تنصّب الأدوات إنت: اكتب لكلود ينصّبها",
+                  "الترجمة: الأوقات من ويسبر (Whisper)، والكلمات من نصك",
+                  "بطاقة متحركة: كلود يرسمها بصفحة ويب، ويصوّرها ببلاي رايت (Playwright)",
+                  "مشهد كامل، مو بطاقة؟ هنا تستخدم بلندر (Blender)، وبعدها تنحط فوق الفيديو",
+                  "وبالأخير خلّيها كلها مهارة وحدة، تعيد هاي كل مرة"],
+        prompts=[("التنصيب", "نصّبلي إف إف إم بيك وويسبر"),
+                 ("الترجمة", "الأوقات من ويسبر، والكلمات من النص مالتي"),
+                 ("البطاقة", "سوّيلي بطاقة متحركة، ارسمها بصفحة ويب، وصوّرها ببلاي رايت، بعيدة عن وجهي"),
+                 ("المشهد", "ابنيلي عربانة تسوق ببلندر، بضوء ناعم وظل، وبخلفية شفافة")],
+        links=[("كلود كود (Claude Code): المدير، يشغّل كل الأدوات", "https://claude.ai/download"),
+               ("إف إف إم بيك (FFmpeg): يقص ويلزق ويطلّع الفيديو النهائي", "https://github.com/FFmpeg/FFmpeg"),
+               ("ويسبر (Whisper): يسمع الفيديو ويكتب كل كلمة بوقتها", "https://github.com/openai/whisper"),
+               ("بلاي رايت (Playwright): يصوّر صفحة الويب صورة صورة", "https://github.com/microsoft/playwright-python"),
+               ("بلندر (Blender): مشاهد ثلاثية الأبعاد بضوء وظل", "https://github.com/blender/blender")],
+        note_ar="كل خطوة من التنصيب تلقاها بفيديو قناتي على اليوتيوب."),
     "ai-engineer-five-questions": reel(
         "ai-engineer-five-questions", "قبل ما تبني تطبيق بـClaude أو ChatGPT، اسأل هاي الخمسة",
         piece="2026-12-14-ai-brain-and-body",
