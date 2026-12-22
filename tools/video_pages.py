@@ -558,6 +558,17 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "share-your-skill": reel(
+        "share-your-skill", "شلون توصّل خبرتك بـClaude لزميلك، برابط واحد",
+        piece="2026-12-20-setup-series/20-share-your-skill/reel",
+        intro_ar="كلود يعرف شغلك، بس كلود زميلك أول يوم دوام. ثلاث خطوات، وتوصّل له خبرتك برابط:",
+        steps_ar=["قول لكلود كود: حوّل هاي المهارة لإضافة جاهزة لجيت هاب. والمهارة هي ورقة بيها طريقة شغلك",
+                  "ارفعها على جيت هاب. مثل خزانة، ومفتاحها هو رابط",
+                  "زميلك يفتح الإضافات بكلود، يحط الرابط، ويضغط إضافة"],
+        prompts=[("الخطوة الأولى", "حوّل هاي المهارة لإضافة جاهزة لجيت هاب")],
+        links=[("كلود", "https://claude.ai"), ("جيت هاب (GitHub)", "https://github.com"),
+               ("الإضافات بكلود، من صفحة المساعدة", "https://support.claude.com/en/articles/13837440-use-plugins-in-claude")],
+        note_ar="بس انتبه: الرابط العام يفتحه الكل، فلا باسورد ولا أسماء زبائن."),
     "claude-3d-car": reel(
         "claude-3d-car", "سيارة ثري دي ببرومت، سوّاها Claude Opus 5.6",
         piece="2026-12-21-claude-opus-5-6",
