@@ -203,7 +203,36 @@ npm run setup
 
 **جرّب:** «منتج لي هذا الفيديو كريل مع كابشن»
 
-## ٩. HyperFrames
+## ٩. Gemini Notebook (NotebookLM) skill
+
+يربط كلود بدفاتر Gemini Notebook (كان اسمه NotebookLM): يضيف روابط يوتيوب، ويقرأ نصوصها، ويسأل الدفتر.
+
+**الرابط:** <span dir="ltr">[github.com/jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli)</span>، من jacob-bd<br>
+**النجوم:** ٦٫٧ ألف<br>
+**الرخصة:** MIT<br>
+**يعمل في:** كلود على الكمبيوتر، و Claude Code.
+
+**التنصيب:** اكتب في الطرفية (Terminal):
+
+</div>
+
+```
+uv tool install notebooklm-mcp-cli
+nlm login
+nlm setup
+```
+
+<div dir="rtl">
+
+**في تطبيق كلود:** أغلق تطبيق كلود قبل <span dir="ltr">nlm setup</span>، ثم اختر ربط الأداة وإضافة السكل. يُحفظ ملف السكل في التنزيلات، فارفعه من <span dir="ltr">Customize › Skills › Add</span> (قد تجدها تحت Plugins في النسخ الأحدث).
+
+**تحتاج:** أداة uv على جهازك، وحساب Google.
+
+**جرّب:** «جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة»
+
+> أداة غير رسمية وليست من Google: تستخدم تسجيل دخولك من المتصفح، وقد لا تتوافق مع شروط Google، وقد تتوقف بأي وقت. استخدمها على مسؤوليتك.
+
+## ١٠. HyperFrames
 
 أداة من HeyGen: كلود يصنع فيديو موشن كرافك بالكود، أو يعدّل فيديوك.
 
@@ -225,7 +254,7 @@ npm run setup
 
 **جرّب:** «اصنع لي فيديو ١٥ ثانية يعرض أرقام هذا الشهر»
 
-## ١٠. Papercraft
+## ١١. Papercraft
 
 كلود يصنع مشاهد وأفلام كارتون من ورق مقصوص، تنفتح مثل كتاب مجسّم.
 
@@ -248,7 +277,7 @@ npx skills add xikhar/papercraft
 
 **جرّب:** «اصنع لي كارتون ورق: كتاب يفتح على مدينة»
 
-## ١١. Anatomy
+## ١٢. Anatomy
 
 يرسم أي جهاز أو آلة رسماً ثلاثي الأبعاد تفكّكه قطعة قطعة.
 
@@ -271,7 +300,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 **جرّب:** «ارسم لي محرك سيارة وفكّكه»
 
-## ١٢. MedSci Skills
+## ١٣. MedSci Skills
 
 سكلز للبحث الطبي: تبحث عن المراجع في PubMed وتتأكد منها.
 
@@ -295,7 +324,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 > للبحث فقط، وليس للتشخيص أو العلاج.
 
-## ١٣. Scientific Agent Skills
+## ١٤. Scientific Agent Skills
 
 مكتبة كبيرة من سكلز البحث العلمي.
 
@@ -318,7 +347,7 @@ npx skills add K-Dense-AI/scientific-agent-skills
 
 **جرّب:** «حلّل لي هذه البيانات واكتب النتائج»
 
-## ١٤. PM Claude Skills
+## ١٥. PM Claude Skills
 
 أكثر من ألف سكل مهني جاهز: خطط، تقارير، رسائل، وغيرها.
 
@@ -341,7 +370,7 @@ npx pm-claude-skills add --agent claude
 
 **جرّب:** «اكتب لي خطة مشروع لإطلاق متجر»
 
-## ١٥. Matt Pocock's skills (grill-me)
+## ١٦. Matt Pocock's skills (grill-me)
 
 سكلز للمبرمجين، منها grill-me الذي يسألك عن خطتك قبل أن تبدأ.
 
@@ -362,7 +391,7 @@ npx pm-claude-skills add --agent claude
 
 **جرّب:** «استعمل grill-me على خطتي»
 
-## ١٦. Launch Your Agent
+## ١٧. Launch Your Agent
 
 يأخذك من فكرة إلى وكيل ذكاء اصطناعي يعمل.
 

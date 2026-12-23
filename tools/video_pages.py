@@ -558,6 +558,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "expert-in-anything": reel(
+        "expert-in-anything", "شلون تصير خبير بأي مجال بـClaude",
+        piece="2026-12-22-expert-in-anything",
+        intro_ar="كلود يتعلم من خمس خبراء، ويسويلك من كلامهم مهارة.",
+        steps_ar=["اختار أقل شي خمس فيديوهات يوتيوب، لناس خبراء بموضوعك",
+                  "نصّب بكلود سكل Gemini NotebookLM، وانطيه اللينكات",
+                  "قوله: جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة",
+                  "اسأله، أو اطلب منه شغل"],
+        prompts=[("الخطوة الثالثة", "جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة")],
+        links=[("كلود", "https://claude.ai"), ("Gemini Notebook (نوتبوك إل إم)", "https://notebook.google.com"),
+               ("السكلز بكلود، من صفحة المساعدة", "https://support.claude.com/en/articles/12512180-use-skills-in-claude")],
+        note_ar="تريد لفل أعلى؟ نفس الطريقة ويا كورس إنت مشتريه."),
     "share-your-skill": reel(
         "share-your-skill", "شلون توصّل خبرتك بـClaude لزميلك، برابط واحد",
         piece="2026-12-20-setup-series/20-share-your-skill/reel",
@@ -1037,6 +1049,18 @@ PAGES = [
            needs_ar="Node 22 أو أحدث، و Git، و ffmpeg، وكروم. بعض الخدمات الإضافية تحتاج مفاتيح مدفوعة.",
            needs_en="Node 22 or newer, Git, ffmpeg and Chrome. Some optional services need paid keys.",
            try_ar="«منتج لي هذا الفيديو كريل مع كابشن»", try_en="\"Edit this video into a Reel with captions\""),
+      dict(name="Gemini Notebook (NotebookLM) skill", reel="expert-in-anything", tiles=["study"], by="jacob-bd", repo="jacob-bd/gemini-notebook-mcp-cli", stars=6767, licence="MIT",
+           what_ar="يربط كلود بدفاتر Gemini Notebook (كان اسمه NotebookLM): يضيف روابط يوتيوب، ويقرأ نصوصها، ويسأل الدفتر.",
+           what_en="Connects Claude to Gemini Notebook (formerly NotebookLM): adds YouTube links, reads their text and asks the notebook.",
+           where_ar="كلود على الكمبيوتر، و Claude Code.", where_en="Claude Desktop and Claude Code.",
+           term=["uv tool install notebooklm-mcp-cli", "nlm login", "nlm setup"],
+           app_ar="أغلق تطبيق كلود قبل <span dir=\"ltr\">nlm setup</span>، ثم اختر ربط الأداة وإضافة السكل. يُحفظ ملف السكل في التنزيلات، فارفعه من <span dir=\"ltr\">Customize › Skills › Add</span> (قد تجدها تحت Plugins في النسخ الأحدث).",
+           app_en="Quit Claude Desktop before nlm setup, then choose to add the MCP and the skill. The skill ZIP is saved in Downloads: upload it in Customize › Skills › Add (it may be under Plugins in newer versions).",
+           needs_ar="أداة uv على جهازك، وحساب Google.", needs_en="uv on your computer, and a Google account.",
+           try_ar="«جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة»",
+           try_en="\"Get the transcripts of these videos, learn from them, and make me a skill\"",
+           note_ar="أداة غير رسمية وليست من Google: تستخدم تسجيل دخولك من المتصفح، وقد لا تتوافق مع شروط Google، وقد تتوقف بأي وقت. استخدمها على مسؤوليتك.",
+           note_en="Unofficial, not made by Google: it uses your browser sign-in, may not be aligned with Google's Terms of Service, and may stop working at any time. Use at your own risk."),
       dict(name="HyperFrames", reel="Dgg0cGUulhA", tiles=["video"], by="HeyGen", repo="heygen-com/hyperframes", stars=97452, licence="Apache-2.0",
            what_ar="أداة من HeyGen: كلود يصنع فيديو موشن كرافك بالكود، أو يعدّل فيديوك.",
            what_en="HeyGen's tool: Claude makes motion-graphics video in code, or edits your footage.",

@@ -169,7 +169,32 @@ npm run setup
 
 **Try:** "Edit this video into a Reel with captions"
 
-## 9. HyperFrames
+## 9. Gemini Notebook (NotebookLM) skill
+
+Connects Claude to Gemini Notebook (formerly NotebookLM): adds YouTube links, reads their text and asks the notebook.
+
+**Link:** [github.com/jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli), by jacob-bd<br>
+**Stars:** 6.7k<br>
+**Licence:** MIT<br>
+**Works in:** Claude Desktop and Claude Code.
+
+**Install:** type in the Terminal:
+
+```
+uv tool install notebooklm-mcp-cli
+nlm login
+nlm setup
+```
+
+**In the Claude app:** Quit Claude Desktop before nlm setup, then choose to add the MCP and the skill. The skill ZIP is saved in Downloads: upload it in Customize › Skills › Add (it may be under Plugins in newer versions).
+
+**You need:** uv on your computer, and a Google account.
+
+**Try:** "Get the transcripts of these videos, learn from them, and make me a skill"
+
+> Unofficial, not made by Google: it uses your browser sign-in, may not be aligned with Google's Terms of Service, and may stop working at any time. Use at your own risk.
+
+## 10. HyperFrames
 
 HeyGen's tool: Claude makes motion-graphics video in code, or edits your footage.
 
@@ -187,7 +212,7 @@ HeyGen's tool: Claude makes motion-graphics video in code, or edits your footage
 
 **Try:** "Make a 15-second video showing this month's numbers"
 
-## 10. Papercraft
+## 11. Papercraft
 
 Claude builds pop-up papercraft scenes and films them.
 
@@ -206,7 +231,7 @@ npx skills add xikhar/papercraft
 
 **Try:** "Make a paper cartoon: a book that opens onto a city"
 
-## 11. Anatomy
+## 12. Anatomy
 
 Draws any machine or object in 3D that you can take apart piece by piece.
 
@@ -225,7 +250,7 @@ npx skills add wheresryan22/anatomy -g -a claude-code
 
 **Try:** "Draw a car engine and take it apart"
 
-## 12. MedSci Skills
+## 13. MedSci Skills
 
 Skills for medical research: look up references in PubMed and check them.
 
@@ -245,7 +270,7 @@ Skills for medical research: look up references in PubMed and check them.
 
 > For research only, not diagnosis or treatment.
 
-## 13. Scientific Agent Skills
+## 14. Scientific Agent Skills
 
 A large library of science research skills.
 
@@ -264,7 +289,7 @@ npx skills add K-Dense-AI/scientific-agent-skills
 
 **Try:** "Analyse this data and write up the results"
 
-## 14. PM Claude Skills
+## 15. PM Claude Skills
 
 Over a thousand ready professional skills: plans, reports, messages and more.
 
@@ -283,7 +308,7 @@ npx pm-claude-skills add --agent claude
 
 **Try:** "Write me a project plan to launch a shop"
 
-## 15. Matt Pocock's skills (grill-me)
+## 16. Matt Pocock's skills (grill-me)
 
 Skills for developers, including grill-me, which questions your plan before you start.
 
@@ -300,7 +325,7 @@ Skills for developers, including grill-me, which questions your plan before you 
 
 **Try:** "Use grill-me on my plan"
 
-## 16. Launch Your Agent
+## 17. Launch Your Agent
 
 Takes you from an idea to a working AI agent.
 

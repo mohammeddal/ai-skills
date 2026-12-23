@@ -1448,6 +1448,46 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "expert-in-anything",
+   "title_ar": "شلون تصير خبير بأي مجال بـClaude",
+   "intro_ar": "كلود يتعلم من خمس خبراء، ويسويلك من كلامهم مهارة.",
+   "steps_ar": [
+    "اختار أقل شي خمس فيديوهات يوتيوب، لناس خبراء بموضوعك",
+    "نصّب بكلود سكل Gemini NotebookLM، وانطيه اللينكات",
+    "قوله: جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة",
+    "اسأله، أو اطلب منه شغل"
+   ],
+   "prompts": [
+    {
+     "label_ar": "الخطوة الثالثة",
+     "text": "جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة"
+    }
+   ],
+   "links": [
+    {
+     "label": "كلود",
+     "url": "https://claude.ai"
+    },
+    {
+     "label": "Gemini Notebook (نوتبوك إل إم)",
+     "url": "https://notebook.google.com"
+    },
+    {
+     "label": "السكلز بكلود، من صفحة المساعدة",
+     "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+    }
+   ],
+   "note_ar": "تريد لفل أعلى؟ نفس الطريقة ويا كورس إنت مشتريه.",
+   "kind": "reel",
+   "skills": [
+    "Gemini Notebook (NotebookLM) skill"
+   ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "share-your-skill",
    "title_ar": "شلون توصّل خبرتك بـClaude لزميلك، برابط واحد",
    "intro_ar": "كلود يعرف شغلك، بس كلود زميلك أول يوم دوام. ثلاث خطوات، وتوصّل له خبرتك برابط:",
@@ -2714,6 +2754,50 @@
       "steps": null,
       "licence": "MIT",
       "stars": "65k"
+     }
+    },
+    {
+     "name": "Gemini Notebook (NotebookLM) skill",
+     "by": "jacob-bd",
+     "stars": 6767,
+     "cc": null,
+     "term": [
+      "uv tool install notebooklm-mcp-cli",
+      "nlm login",
+      "nlm setup"
+     ],
+     "reel": "expert-in-anything",
+     "tiles": [
+      "study"
+     ],
+     "pending": true,
+     "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+     "short": "github.com/jacob-bd/gemini-notebook-mcp-cli",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "يربط كلود بدفاتر Gemini Notebook (كان اسمه NotebookLM): يضيف روابط يوتيوب، ويقرأ نصوصها، ويسأل الدفتر.",
+      "where": "كلود على الكمبيوتر، و Claude Code.",
+      "cc_after": null,
+      "app": "أغلق تطبيق كلود قبل <span dir=\"ltr\">nlm setup</span>، ثم اختر ربط الأداة وإضافة السكل. يُحفظ ملف السكل في التنزيلات، فارفعه من <span dir=\"ltr\">Customize › Skills › Add</span> (قد تجدها تحت Plugins في النسخ الأحدث).",
+      "needs": "أداة uv على جهازك، وحساب Google.",
+      "try": "«جيب السكريبت مال هاي الفيديوهات، اتعلم من عندهم، وسويلي مهارة»",
+      "note": "أداة غير رسمية وليست من Google: تستخدم تسجيل دخولك من المتصفح، وقد لا تتوافق مع شروط Google، وقد تتوقف بأي وقت. استخدمها على مسؤوليتك.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "٦٫٧ ألف"
+     },
+     "en": {
+      "what": "Connects Claude to Gemini Notebook (formerly NotebookLM): adds YouTube links, reads their text and asks the notebook.",
+      "where": "Claude Desktop and Claude Code.",
+      "cc_after": null,
+      "app": "Quit Claude Desktop before nlm setup, then choose to add the MCP and the skill. The skill ZIP is saved in Downloads: upload it in Customize › Skills › Add (it may be under Plugins in newer versions).",
+      "needs": "uv on your computer, and a Google account.",
+      "try": "\"Get the transcripts of these videos, learn from them, and make me a skill\"",
+      "note": "Unofficial, not made by Google: it uses your browser sign-in, may not be aligned with Google's Terms of Service, and may stop working at any time. Use at your own risk.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "6.7k"
      }
     },
     {
