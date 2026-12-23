@@ -558,6 +558,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "files-become-a-map": reel(
+        "files-become-a-map", "شلون تحوّل ملفاتك المخربطة لخريطة بـClaude وChatGPT",
+        piece="2026-12-20-setup-series/08-files-become-a-map/reel",
+        intro_ar="ملفات حاسبتك مخربطة؟ كلود يرتبها ويحولها إلى خريطة. بس ثلاث خطوات:",
+        steps_ar=["نزّل أوبسيديان (Obsidian)، وافتح بيه فولدر ملفاتك: Open folder as vault",
+                  "افتح كلود كود (Claude Code) على نفس الفولدر، واكتبله الطلب الأول اللي جوّه",
+                  "افتح كودكس (Codex) من ChatGPT على نفس الفولدر، وقله: ابدي من الخريطة"],
+        prompts=[("لكلود", "سويلي لكل ملف ملاحظة، واربطلي اللي يشابهون مع بعض، وسوّي ملاحظة اسمها الخريطة، توصلني لكل شي"),
+                 ("لكودكس", "ابدي من الخريطة")],
+        links=[("أوبسيديان (Obsidian)", "https://obsidian.md/download"),
+               ("كلود كود (Claude Code)", "https://claude.ai/download"),
+               ("كودكس (Codex) من ChatGPT", "https://chatgpt.com/codex")],
+        note_ar="بس انتبه: كلود يحتاج اشتراك مدفوع. ولا تحط بهذا الفولدر شغلات حساسة ولا باسوردات."),
     "expert-in-anything": reel(
         "expert-in-anything", "شلون تصير خبير بأي مجال بـClaude",
         piece="2026-12-22-expert-in-anything",

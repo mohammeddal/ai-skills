@@ -1448,6 +1448,47 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "files-become-a-map",
+   "title_ar": "شلون تحوّل ملفاتك المخربطة لخريطة بـClaude وChatGPT",
+   "intro_ar": "ملفات حاسبتك مخربطة؟ كلود يرتبها ويحولها إلى خريطة. بس ثلاث خطوات:",
+   "steps_ar": [
+    "نزّل أوبسيديان (Obsidian)، وافتح بيه فولدر ملفاتك: Open folder as vault",
+    "افتح كلود كود (Claude Code) على نفس الفولدر، واكتبله الطلب الأول اللي جوّه",
+    "افتح كودكس (Codex) من ChatGPT على نفس الفولدر، وقله: ابدي من الخريطة"
+   ],
+   "prompts": [
+    {
+     "label_ar": "لكلود",
+     "text": "سويلي لكل ملف ملاحظة، واربطلي اللي يشابهون مع بعض، وسوّي ملاحظة اسمها الخريطة، توصلني لكل شي"
+    },
+    {
+     "label_ar": "لكودكس",
+     "text": "ابدي من الخريطة"
+    }
+   ],
+   "links": [
+    {
+     "label": "أوبسيديان (Obsidian)",
+     "url": "https://obsidian.md/download"
+    },
+    {
+     "label": "كلود كود (Claude Code)",
+     "url": "https://claude.ai/download"
+    },
+    {
+     "label": "كودكس (Codex) من ChatGPT",
+     "url": "https://chatgpt.com/codex"
+    }
+   ],
+   "note_ar": "بس انتبه: كلود يحتاج اشتراك مدفوع. ولا تحط بهذا الفولدر شغلات حساسة ولا باسوردات.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "expert-in-anything",
    "title_ar": "شلون تصير خبير بأي مجال بـClaude",
    "intro_ar": "كلود يتعلم من خمس خبراء، ويسويلك من كلامهم مهارة.",
