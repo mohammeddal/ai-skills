@@ -1448,6 +1448,43 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "one-man-company",
+   "title_ar": "شلون تسوي فريق موظفين من Claude وإنت المدير",
+   "intro_ar": "شايل شغلك وحدك؟ واحد يكتب الإعلان، واحد يحسب الكلفة، وواحد يراجع وراهم.",
+   "steps_ar": [
+    "نزّل تطبيق Agency Agents",
+    "اختار الوظيفة، أكثر من ٢٠٠",
+    "اضغط Install",
+    "اختار Claude Code",
+    "اكتب لكلود كود شغلتك، وقلّه منو يكتب، ومنو يحسب، ومنو يراجع وراهم"
+   ],
+   "prompts": [
+    {
+     "label_ar": "مثال: محل قهوة",
+     "text": "أريد أفتح محل قهوة صغير الشهر الجاي. الميزانية كلها ١٥٬٠٠٠ دولار. الإيجار ٩٠٠ دولار بالشهر، وأشتغل لوحدي ويا عامل واحد راتبه ٦٠٠ دولار. سعر الكوب ٣ دولار، وكلفة المواد بيه ٨٠ سنت. ماكينة القهوة ٤٬٥٠٠ دولار، والديكور والأثاث ٥٬٠٠٠ دولار. شغّل ثلاثة موظفين: ١) Ad Creative Strategist يكتب إعلان الافتتاح. ٢) Financial Analyst يحسب كم كوب لازم أبيع باليوم حتى ما أخسر، وهل الميزانية تكفي. ٣) Bookkeeper & Controller يراجع شغل الاثنين، ويدوّر على الغلط. وبعدين اجمعلي النتيجة بصفحة وحدة بالعربي."
+    }
+   ],
+   "links": [
+    {
+     "label": "تطبيق Agency Agents",
+     "url": "https://agencyagents.app"
+    },
+    {
+     "label": "كلود كود (Claude Code)",
+     "url": "https://claude.ai/download"
+    }
+   ],
+   "note_ar": "بس انتبه: هذولا مو ناس حقيقيين، هذا كلود يلبس قبعات مختلفة. ويحتاج اشتراك مدفوع، وللأسئلة البسيطة كلود وحده يكفي.",
+   "kind": "reel",
+   "skills": [
+    "Agency Agents"
+   ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "files-become-a-map",
    "title_ar": "شلون تحوّل ملفاتك المخربطة لخريطة بـClaude وChatGPT",
    "intro_ar": "ملفات حاسبتك مخربطة؟ كلود يرتبها ويحولها إلى خريطة. بس ثلاث خطوات:",
@@ -1972,6 +2009,56 @@
       "steps": null,
       "licence": "MIT; drawings CC BY 4.0 from Servier Medical Art",
       "stars": null
+     }
+    }
+   ]
+  },
+  {
+   "slug": "one-man-company",
+   "title_ar": "فريق موظفين من كلود، وأنت المدير (Agency Agents)",
+   "title_en": "A team made of Claude, with you as the manager (Agency Agents)",
+   "skills": [
+    {
+     "name": "Agency Agents",
+     "by": "msitarzewski",
+     "stars": 1237,
+     "cc": null,
+     "term": [
+      "brew install --cask msitarzewski/agency-agents/agency-agents"
+     ],
+     "reel": "one-man-company",
+     "tiles": [
+      "market",
+      "accountant"
+     ],
+     "pending": true,
+     "url": "https://github.com/msitarzewski/agency-agents-app",
+     "short": "github.com/msitarzewski/agency-agents-app",
+     "app": false,
+     "code": true,
+     "ar": {
+      "what": "تطبيق فيه أكثر من ٢٠٠ وظيفة جاهزة، يركّبها في Claude Code: واحد يكتب، وواحد يحسب، وواحد يراجع.",
+      "where": "Claude Code",
+      "cc_after": "أو نزّل التطبيق من agencyagents.app، بلا أوامر. يعمل على ماك وويندوز ولينكس.",
+      "app": null,
+      "needs": "Claude Code باشتراك مدفوع. على الماك: macOS 13 أو أحدث.",
+      "try": "«شغّل Bookkeeper & Controller يراجع هذه الحسابات ويبحث عن الغلط»",
+      "note": "هؤلاء ليسوا ناساً حقيقيين: كلود واحد بأدوار مختلفة، وقد يغلط المراجع أيضاً. الأسئلة البسيطة يكفيها كلود وحده. ولا تركّب وظيفة Carousel Growth Engine: مكتوبة لتنشر على حساباتك من دون أن تسألك.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "١٫٢ ألف"
+     },
+     "en": {
+      "what": "An app with more than 200 ready-made jobs that it installs into Claude Code: one writes, one does the numbers, one checks.",
+      "where": "Claude Code",
+      "cc_after": "Or download the app from agencyagents.app, no commands needed. It runs on Mac, Windows and Linux.",
+      "app": null,
+      "needs": "Claude Code on a paid plan. On a Mac: macOS 13 or newer.",
+      "try": "\"Run Bookkeeper & Controller to check these numbers and look for mistakes\"",
+      "note": "These are not real people: it is one Claude in different roles, and the checker can be wrong too. For simple questions, plain Claude is enough. Skip the Carousel Growth Engine job: it is written to post to your accounts without asking you.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": "1.2k"
      }
     }
    ]

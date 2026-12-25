@@ -558,6 +558,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "one-man-company": reel(
+        "one-man-company", "شلون تسوي فريق موظفين من Claude وإنت المدير",
+        piece="2026-12-24-one-man-company",
+        intro_ar="شايل شغلك وحدك؟ واحد يكتب الإعلان، واحد يحسب الكلفة، وواحد يراجع وراهم.",
+        steps_ar=["نزّل تطبيق Agency Agents",
+                  "اختار الوظيفة، أكثر من ٢٠٠",
+                  "اضغط Install",
+                  "اختار Claude Code",
+                  "اكتب لكلود كود شغلتك، وقلّه منو يكتب، ومنو يحسب، ومنو يراجع وراهم"],
+        prompts=[("مثال: محل قهوة", "أريد أفتح محل قهوة صغير الشهر الجاي. الميزانية كلها ١٥٬٠٠٠ دولار. الإيجار ٩٠٠ دولار بالشهر، وأشتغل لوحدي ويا عامل واحد راتبه ٦٠٠ دولار. سعر الكوب ٣ دولار، وكلفة المواد بيه ٨٠ سنت. ماكينة القهوة ٤٬٥٠٠ دولار، والديكور والأثاث ٥٬٠٠٠ دولار. شغّل ثلاثة موظفين: ١) Ad Creative Strategist يكتب إعلان الافتتاح. ٢) Financial Analyst يحسب كم كوب لازم أبيع باليوم حتى ما أخسر، وهل الميزانية تكفي. ٣) Bookkeeper & Controller يراجع شغل الاثنين، ويدوّر على الغلط. وبعدين اجمعلي النتيجة بصفحة وحدة بالعربي.")],
+        links=[("تطبيق Agency Agents", "https://agencyagents.app"),
+               ("كلود كود (Claude Code)", "https://claude.ai/download")],
+        note_ar="بس انتبه: هذولا مو ناس حقيقيين، هذا كلود يلبس قبعات مختلفة. ويحتاج اشتراك مدفوع، وللأسئلة البسيطة كلود وحده يكفي."),
     "files-become-a-map": reel(
         "files-become-a-map", "شلون تحوّل ملفاتك المخربطة لخريطة بـClaude وChatGPT",
         piece="2026-12-20-setup-series/08-files-become-a-map/reel",
@@ -738,6 +751,27 @@ TILES = [
 ]
 
 PAGES = [
+  {
+    "slug": "one-man-company",
+    "title_ar": "فريق موظفين من كلود، وأنت المدير (Agency Agents)",
+    "title_en": "A team made of Claude, with you as the manager (Agency Agents)",
+    "list_ar": "Agency Agents", "list_en": "Agency Agents",
+    "skills": [
+      dict(name="Agency Agents", reel="one-man-company", tiles=["market", "accountant"], by="msitarzewski", repo="msitarzewski/agency-agents-app", stars=1237, licence="MIT",
+           what_ar="تطبيق فيه أكثر من ٢٠٠ وظيفة جاهزة، يركّبها في Claude Code: واحد يكتب، وواحد يحسب، وواحد يراجع.",
+           what_en="An app with more than 200 ready-made jobs that it installs into Claude Code: one writes, one does the numbers, one checks.",
+           where_ar=CC_ONLY_AR, where_en=CC_ONLY_EN,
+           term=["brew install --cask msitarzewski/agency-agents/agency-agents"],
+           cc_after_ar="أو نزّل التطبيق من agencyagents.app، بلا أوامر. يعمل على ماك وويندوز ولينكس.",
+           cc_after_en="Or download the app from agencyagents.app, no commands needed. It runs on Mac, Windows and Linux.",
+           needs_ar="Claude Code باشتراك مدفوع. على الماك: macOS 13 أو أحدث.",
+           needs_en="Claude Code on a paid plan. On a Mac: macOS 13 or newer.",
+           try_ar="«شغّل Bookkeeper & Controller يراجع هذه الحسابات ويبحث عن الغلط»",
+           try_en="\"Run Bookkeeper & Controller to check these numbers and look for mistakes\"",
+           note_ar="هؤلاء ليسوا ناساً حقيقيين: كلود واحد بأدوار مختلفة، وقد يغلط المراجع أيضاً. الأسئلة البسيطة يكفيها كلود وحده. ولا تركّب وظيفة Carousel Growth Engine: مكتوبة لتنشر على حساباتك من دون أن تسألك.",
+           note_en="These are not real people: it is one Claude in different roles, and the checker can be wrong too. For simple questions, plain Claude is enough. Skip the Carousel Growth Engine job: it is written to post to your accounts without asking you."),
+    ],
+  },
   {
     "slug": "lesson-into-a-game",
     "title_ar": "حوّل درسك إلى لعبة (Game-Anything)",
