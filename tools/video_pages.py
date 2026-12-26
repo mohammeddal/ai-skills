@@ -558,6 +558,21 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "huda-kattan": reel(
+        "huda-kattan", "شلون تسوي فيديو سينمائي مثل هذا بـ Claude؟",
+        piece="2026-12-25-say-her-name",
+        intro_ar="قصة هدى قطان بصوتها هي، ومشاهد الأكشن بنيناها بـ Blender وHiggsfield. هاي الأدوات والخطوات 👇",
+        steps_ar=["اكتب القصة ويا Claude، وخلّيه يدوّر مصدر لكل معلومة.",
+                  "سوّي صورة لكل مشهد بـ ImageGen من ChatGPT، حتى تشوف الألوان والستايل قبل الحركة.",
+                  "خلّي Claude Code أو Codex يبني حركة الكاميرا بـ Blender، بمجسّمات رمادية بسيطة.",
+                  "ارفع الفيديو الرمادي والصور على Higgsfield، واختار Motion Control. هو يحوّلها لمشهد سينمائي.",
+                  "ركّب المشاهد ويا الصوت الحقيقي والترجمة والموسيقى. هذا الفيلم تركّب بـ Codex."],
+        prompts=[("لـ Higgsfield، ويا الفيديو الرمادي والصور", "Match the supplied VIDEO's camera motion, action, screen direction, cut points and speed ramps exactly. The IMAGES define the final photographic look in chronological order. Rebuild every surface from the images. Real live-action 35mm look, natural motion blur and shallow focus.")],
+        links=[("كلود كود (Claude Code)", "https://claude.ai/download"),
+               ("كودكس (Codex) من ChatGPT", "https://chatgpt.com/codex"),
+               ("بلندر (Blender)", "https://www.blender.org/download/"),
+               ("Higgsfield", "https://higgsfield.ai")],
+        note_ar="صوت هدى ومقابلتها وصور طفولتها حقيقية، من فيلم سيفورا عن قصتها. مشاهد الأكشن خيالية ومصنوعة بالذكاء الاصطناعي."),
     "one-man-company": reel(
         "one-man-company", "شلون تسوي فريق موظفين من Claude وإنت المدير",
         piece="2026-12-24-one-man-company",

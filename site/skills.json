@@ -1448,6 +1448,49 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "huda-kattan",
+   "title_ar": "شلون تسوي فيديو سينمائي مثل هذا بـ Claude؟",
+   "intro_ar": "قصة هدى قطان بصوتها هي، ومشاهد الأكشن بنيناها بـ Blender وHiggsfield. هاي الأدوات والخطوات 👇",
+   "steps_ar": [
+    "اكتب القصة ويا Claude، وخلّيه يدوّر مصدر لكل معلومة.",
+    "سوّي صورة لكل مشهد بـ ImageGen من ChatGPT، حتى تشوف الألوان والستايل قبل الحركة.",
+    "خلّي Claude Code أو Codex يبني حركة الكاميرا بـ Blender، بمجسّمات رمادية بسيطة.",
+    "ارفع الفيديو الرمادي والصور على Higgsfield، واختار Motion Control. هو يحوّلها لمشهد سينمائي.",
+    "ركّب المشاهد ويا الصوت الحقيقي والترجمة والموسيقى. هذا الفيلم تركّب بـ Codex."
+   ],
+   "prompts": [
+    {
+     "label_ar": "لـ Higgsfield، ويا الفيديو الرمادي والصور",
+     "text": "Match the supplied VIDEO's camera motion, action, screen direction, cut points and speed ramps exactly. The IMAGES define the final photographic look in chronological order. Rebuild every surface from the images. Real live-action 35mm look, natural motion blur and shallow focus."
+    }
+   ],
+   "links": [
+    {
+     "label": "كلود كود (Claude Code)",
+     "url": "https://claude.ai/download"
+    },
+    {
+     "label": "كودكس (Codex) من ChatGPT",
+     "url": "https://chatgpt.com/codex"
+    },
+    {
+     "label": "بلندر (Blender)",
+     "url": "https://www.blender.org/download/"
+    },
+    {
+     "label": "Higgsfield",
+     "url": "https://higgsfield.ai"
+    }
+   ],
+   "note_ar": "صوت هدى ومقابلتها وصور طفولتها حقيقية، من فيلم سيفورا عن قصتها. مشاهد الأكشن خيالية ومصنوعة بالذكاء الاصطناعي.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "one-man-company",
    "title_ar": "شلون تسوي فريق موظفين من Claude وإنت المدير",
    "intro_ar": "شايل شغلك وحدك؟ واحد يكتب الإعلان، واحد يحسب الكلفة، وواحد يراجع وراهم.",
