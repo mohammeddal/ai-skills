@@ -558,6 +558,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "ai-moves-your-camera": reel(
+        "ai-moves-your-camera", "شلون تخلّي Google Flow يحرّك كاميرتك",
+        piece="2026-12-26-ai-moves-your-camera",
+        intro_ar="صوّر فيديو عادي والكاميرا ثابتة، وخلّي فلو يحرّكها أو يبدّل المكان وراك.",
+        steps_ar=["صوّر فيديو قصير، والكاميرا ثابتة بمكانها",
+                  "افتح Google Flow، وارفع الفيديو",
+                  "انسخ وحدة من الجمل اللي جوّه، واكتبها ويا الفيديو",
+                  "اضغط السهم، وانتظر النتيجة"],
+        prompts=[("ارجع بالكاميرا، والملعب", "الباب اللي وراي ينفتح، ويطلع وراه ملعب كرة قدم ضخم بالليل مليان ناس وأضوية. ارجع بالكاميرا لورا"),
+                 ("لفّ بالكاميرا، وسطح البرج", "غيّر بس الخلفية: أنا واقف فوق سطح برج عالي وقت الغروب، والمدينة تحتي وأضويتها تشتغل. لفّ بالكاميرا حولي بهدوء"),
+                 ("من الشباك مثل الدرون", "اطلع بالكاميرا من الشباك، وارتفع مثل الدرون")],
+        links=[("Google Flow", "https://flow.google.com/")],
+        note_ar="بس انتبه: فلو يرسم الفيديو من جديد، حتى وجهك. آني رجّعت وجهي الحقيقي بالمونتاج. وتعديل فيديوهاتك مو متوفر بأوروبا وبريطانيا."),
     "huda-kattan": reel(
         "huda-kattan", "شلون تسوي فيديو سينمائي مثل هذا بـ Claude؟",
         piece="2026-12-25-say-her-name",
