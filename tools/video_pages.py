@@ -558,6 +558,22 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "five-names": reel(
+        "five-names", "خمس خطوات تاخذ بيها جواب أحسن من ChatGPT",
+        piece="2026-12-27-names-behind-ai",
+        intro_ar="خمس خطوات من فيلم «خمس أسماء»، كل وحدة وراها اسم وقصة. وهذا الكلام اللي تكتبه 👇",
+        steps_ar=["قسّم طلبك خطوات، لا تطلب كلشي مرة وحدة",
+                  "وضّح شتريد، ولمنو، وشگد",
+                  "اختبره، واسأله عن المصدر",
+                  "صحّحله، وگله وين غلط وليش",
+                  "انطيه أمثلة تعجبك"],
+        prompts=[("١ قسّم", "علّمني إنگليزي على ثلاث خطوات: كلمات، بعدها جمل، بعدها محادثة. ابدأ بالخطوة الأولى بس، وانتظرني."),
+                 ("٢ وضّح", "اكتبلي رسالة شكر للمدير، خمس أسطر."),
+                 ("٣ اختبر", "شنو مصدرك؟"),
+                 ("٤ صحّح", "الرسالة طويلة، خلّيها سطرين."),
+                 ("٥ انطي أمثلة", "هذني مثالين يعجبوني: [الصق المثالين هنا]. سوّيلي واحد مثلهم.")],
+        links=[("شات جي بي تي", "https://chatgpt.com")],
+        note_ar="حتى لو انطاك مصدر، افتحه وتأكد منه بنفسك."),
     "ai-moves-your-camera": reel(
         "ai-moves-your-camera", "شلون تخلّي Google Flow يحرّك كاميرتك",
         piece="2026-12-26-ai-moves-your-camera",
