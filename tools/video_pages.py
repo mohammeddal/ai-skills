@@ -551,14 +551,7 @@ REELS = {
                  ("يدلّك على الزر", "أريد أزيل خلفية الفيديو، وين أدوس؟")],
         links=[("Gemini", "https://gemini.google.com")],
         note_ar="جيميناي يشوف كل شي على شاشتك، حتى الإشعارات. شغّل عدم الإزعاج قبل ما تبدأ، ولا تفتح شي خاص. والترجمة يقولها بصوته، ما يغيّر الكتابة اللي على الصفحة."),
-}
-
-# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
-# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
-# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
-# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
-PENDING = {
-    "five-names": reel(
+    "DheBs7wMyhB": reel(
         "five-names", "خمس خطوات تاخذ بيها جواب أحسن من ChatGPT",
         piece="2026-12-27-names-behind-ai",
         intro_ar="خمس خطوات من فيلم «خمس أسماء»، كل وحدة وراها اسم وقصة. وهذا الكلام اللي تكتبه 👇",
@@ -574,6 +567,13 @@ PENDING = {
                  ("٥ انطي أمثلة", "هذني مثالين يعجبوني: [الصق المثالين هنا]. سوّيلي واحد مثلهم.")],
         links=[("شات جي بي تي", "https://chatgpt.com")],
         note_ar="حتى لو انطاك مصدر، افتحه وتأكد منه بنفسك."),
+}
+
+# PENDING: reels and posts that are in Buffer but not posted yet: slug -> reel(..., piece="<piece>").
+# Write the entry when the piece goes into Buffer (same time as the caption), and give its skills
+# reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
+# its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
+PENDING = {
     "ai-moves-your-camera": reel(
         "ai-moves-your-camera", "شلون تخلّي Google Flow يحرّك كاميرتك",
         piece="2026-12-26-ai-moves-your-camera",
