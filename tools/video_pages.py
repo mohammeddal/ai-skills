@@ -574,6 +574,19 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "living-book": reel(
+        "living-book", "صوّر الفصل، وClaude يسوي منه كتاب تفاعلي",
+        piece="2026-12-28-living-book",
+        intro_ar="للمدرسين: صوّر الفصل أو ارفع PDF، ويطلع لك كتاب بيه شرح ورسوم وأسئلة.",
+        steps_ar=["شوف Explore داخل كلود: أدوات وألعاب جاهزة سوّوها ناس. إذا تعجبك وحدة اضغط Make your own، وتصير نسخة إلك",
+                  "افتح أداة «الكتاب الحي» من الرابط هنا، واضغط Duplicate، وتصير نسخة إلك",
+                  "صوّر الفصل، أو ارفع PDF وهذا أفضل، واختار المرحلة، ويطلع لك كتاب",
+                  "راجع دائماً ورا كلود، لأنه يغلط",
+                  "طوّر نسختك بالستايل والألوان اللي تعجبك: افتح Chat وقول لكلود شنو تضيف"],
+        prompts=[("تضيف لعبة لنسختك", "ضيف لعبة مراجعة بنهاية كل كتاب")],
+        links=[("الكتاب الحي", "https://claude.ai/artifact/Qbjy35WRBYUdPzG7otbMKa"),
+               ("كلود (Claude)", "https://claude.ai")],
+        note_ar="راجع كل صفحة قبل ما تعطيها لطلابك."),
     "ai-moves-your-camera": reel(
         "ai-moves-your-camera", "شلون تخلّي Google Flow يحرّك كاميرتك",
         piece="2026-12-26-ai-moves-your-camera",
