@@ -1495,6 +1495,40 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "calorie-notebook",
+   "title_ar": "Claude يحسب سعرات أكلك من صورة، ويسجّلها",
+   "intro_ar": "صوّر وجبتك، وكلود يحسب سعراتها ويكتبها بدفتر خاص إلك.",
+   "steps_ar": [
+    "افتح «دفتر السعرات» من الرابط هنا بالمتصفح، واضغط Duplicate، وتصير نسخة إلك",
+    "افتح نسختك من Artifacts بكلود، وصوّر صحنك قبل ما تاكل",
+    "آخر اليوم اضغط «اسأل كلود»، ويقلّك شنو رفع الرقم",
+    "افتح Chat وقول لكلود شنو تضيف لنسختك، على ذوقك"
+   ],
+   "prompts": [
+    {
+     "label_ar": "تضيف لنسختك",
+     "text": "ضيف عدّاد لكلاصات الماي"
+    }
+   ],
+   "links": [
+    {
+     "label": "دفتر السعرات",
+     "url": "https://claude.ai/artifact/TNxRfTfH9LnUeQ7B75fovd"
+    },
+    {
+     "label": "كلود (Claude)",
+     "url": "https://claude.ai"
+    }
+   ],
+   "note_ar": "الرقم تقريبي، مو نصيحة طبية. عندك حالة صحية؟ اسأل طبيبك. الحفظ بحسابك يحتاج الاشتراك المدفوع.",
+   "kind": "reel",
+   "skills": []
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "living-book",
    "title_ar": "صوّر الفصل، وClaude يسوي منه كتاب تفاعلي",
    "intro_ar": "للمدرسين: صوّر الفصل أو ارفع PDF، ويطلع لك كتاب بيه شرح ورسوم وأسئلة.",

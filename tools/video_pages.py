@@ -574,6 +574,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "calorie-notebook": reel(
+        "calorie-notebook", "Claude يحسب سعرات أكلك من صورة، ويسجّلها",
+        piece="2026-12-28-calorie-sheet-artifact",
+        intro_ar="صوّر وجبتك، وكلود يحسب سعراتها ويكتبها بدفتر خاص إلك.",
+        steps_ar=["افتح «دفتر السعرات» من الرابط هنا بالمتصفح، واضغط Duplicate، وتصير نسخة إلك",
+                  "افتح نسختك من Artifacts بكلود، وصوّر صحنك قبل ما تاكل",
+                  "آخر اليوم اضغط «اسأل كلود»، ويقلّك شنو رفع الرقم",
+                  "افتح Chat وقول لكلود شنو تضيف لنسختك، على ذوقك"],
+        prompts=[("تضيف لنسختك", "ضيف عدّاد لكلاصات الماي")],
+        links=[("دفتر السعرات", "https://claude.ai/artifact/TNxRfTfH9LnUeQ7B75fovd"),
+               ("كلود (Claude)", "https://claude.ai")],
+        note_ar="الرقم تقريبي، مو نصيحة طبية. عندك حالة صحية؟ اسأل طبيبك. الحفظ بحسابك يحتاج الاشتراك المدفوع."),
     "living-book": reel(
         "living-book", "صوّر الفصل، وClaude يسوي منه كتاب تفاعلي",
         piece="2026-12-28-living-book",
