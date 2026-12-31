@@ -43,6 +43,7 @@ Skills other people made that I mentioned in my videos. Each page has the link t
 <!-- videos:start -->
 | Video | Skills |
 |---|---|
+| [Different names and ideas from Claude (antialgorithm)](from-videos/same-name.en.md) | antialgorithm |
 | [A team made of Claude, with you as the manager (Agency Agents)](from-videos/one-man-company.en.md) | Agency Agents |
 | [Turn a lesson into a game (Game-Anything)](from-videos/lesson-into-a-game.en.md) | Game-Anything |
 | [5 skills every beginner should start with](from-videos/five-beginner-skills.en.md) | Humanizer, Skill Creator, Excel, Caveman, PowerPoint |

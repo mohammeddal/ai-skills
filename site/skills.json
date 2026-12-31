@@ -1495,6 +1495,42 @@
    "href": null,
    "pending": true,
    "posted_at": null,
+   "slug": "same-name",
+   "title_ar": "Claude يعطيك نفس الاسم اللي عطاه لغيرك؟",
+   "intro_ar": "الحل: مهارة اسمها antialgorithm، تخلّي كلود يهرب من أول جواب يجي بباله.",
+   "steps_ar": [
+    "نزّل المهارة من GitHub: Code ثم Download ZIP. فكّ الضغط، سمّي الفولدر antialgorithm، واضغطه ZIP من جديد",
+    "بموقع كلود: Plugins ثم Add ثم Upload plugin، وارفع الملف. إذا القائمة عندك Customize: Skills ثم + ثم Upload a skill",
+    "كل سيشن تفتحه وتطلب بيه فكرة جديدة، اكتب بآخر طلبك «استخدم مهارة antialgorithm»",
+    "لا تكتب «اقترح لي أسماء» وبس. انطيه قصة، وزوّدها بمعلومات عن مشروعك"
+   ],
+   "prompts": [
+    {
+     "label_ar": "بدّل القصة بقصتك",
+     "text": "اقترح خمس أسماء لكوفي شوب صغير، فتحه أبوي بعد التقاعد، كان سائق قطار، والمحل ضيق وطويل. استخدم مهارة antialgorithm"
+    }
+   ],
+   "links": [
+    {
+     "label": "مهارة antialgorithm",
+     "url": "https://github.com/mankidev/antialgorithm"
+    },
+    {
+     "label": "كلود (Claude)",
+     "url": "https://claude.ai"
+    }
+   ],
+   "note_ar": "شغّل Code execution and file creation من إعدادات كلود حتى تشتغل المهارات. جرّبنا المهارة بـClaude Code، وخطوات الرفع من صفحة مساعدة كلود. ومو كل اسم يطلع حلو: اختار إنت، وتأكد محد مسجّله قبلك.",
+   "kind": "reel",
+   "skills": [
+    "antialgorithm"
+   ]
+  },
+  {
+   "code": null,
+   "href": null,
+   "pending": true,
+   "posted_at": null,
    "slug": "calorie-notebook",
    "title_ar": "Claude يحسب سعرات أكلك من صورة، ويسجّلها",
    "intro_ar": "صوّر وجبتك، وكلود يحسب سعراتها ويكتبها بدفتر خاص إلك.",
@@ -2205,6 +2241,56 @@
       "note": "Check every number and term against the original lecture before you share the video with students.",
       "steps": null,
       "licence": "MIT; drawings CC BY 4.0 from Servier Medical Art",
+      "stars": null
+     }
+    }
+   ]
+  },
+  {
+   "slug": "same-name",
+   "title_ar": "أفكار وأسماء مختلفة من كلود (antialgorithm)",
+   "title_en": "Different names and ideas from Claude (antialgorithm)",
+   "skills": [
+    {
+     "name": "antialgorithm",
+     "by": "mankidev",
+     "stars": null,
+     "cc": [
+      "/plugin install antialgorithm --marketplace mankidev/antialgorithm"
+     ],
+     "term": null,
+     "reel": "same-name",
+     "tiles": [
+      "market",
+      "design"
+     ],
+     "pending": true,
+     "url": "https://github.com/mankidev/antialgorithm",
+     "short": "github.com/mankidev/antialgorithm",
+     "app": true,
+     "code": true,
+     "ar": {
+      "what": "تجعل كلود يبتعد عن أول جواب يخطر بباله في الأسماء والأفكار والشعارات والبوسترات.",
+      "where": "Claude Code، وتطبيق كلود",
+      "cc_after": null,
+      "app": "من صفحة المستودع اضغط <span dir=\"ltr\">Code › Download ZIP</span>. فكّ الضغط، سمّ المجلد <span dir=\"ltr\">antialgorithm</span>، واضغطه من جديد، ثم ارفعه من <span dir=\"ltr\">Plugins › Add › Upload plugin</span>.",
+      "needs": "في تطبيق كلود: تفعيل <span dir=\"ltr\">Code execution and file creation</span> من <span dir=\"ltr\">Settings › Capabilities</span>.",
+      "try": "«اقترح خمس أسماء لكوفي شوب صغير، فتحه أبي بعد التقاعد، كان سائق قطار، والمحل ضيق وطويل. استخدم مهارة antialgorithm»",
+      "note": "اذكر اسم المهارة في كل طلب: في تجربتنا على Claude Code اشتغلت وحدها في مرتين فقط من ١٢ مرة. وتأكد أن الاسم غير مسجّل قبل أن تستخدمه.",
+      "steps": null,
+      "licence": "MIT",
+      "stars": null
+     },
+     "en": {
+      "what": "Steers Claude away from its first, most average pick for names, ideas, logos and posters.",
+      "where": "Claude Code and the Claude app",
+      "cc_after": null,
+      "app": "On the repo page press Code › Download ZIP. Unzip it, rename the folder to antialgorithm, zip it again, then upload it in Plugins › Add › Upload plugin.",
+      "needs": "In the Claude app: Code execution and file creation turned on in Settings › Capabilities.",
+      "try": "\"Suggest five names for a small coffee shop my father opened after he retired. He was a train driver, and the shop is long and narrow. Use the antialgorithm skill\"",
+      "note": "Name the skill in every request: in our Claude Code test it started by itself only 2 times out of 12. Check that a name isn't already registered before you use it.",
+      "steps": null,
+      "licence": "MIT",
       "stars": null
      }
     }

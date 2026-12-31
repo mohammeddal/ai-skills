@@ -45,6 +45,7 @@
 <!-- videos:start -->
 | الفيديو | السكلز |
 |---|---|
+| [أفكار وأسماء مختلفة من كلود (antialgorithm)](from-videos/same-name.md) | antialgorithm |
 | [فريق موظفين من كلود، وأنت المدير (Agency Agents)](from-videos/one-man-company.md) | Agency Agents |
 | [حوّل درسك إلى لعبة (Game-Anything)](from-videos/lesson-into-a-game.md) | Game-Anything |
 | [٥ سكلز يبدأ بها كل مبتدئ](from-videos/five-beginner-skills.md) | Humanizer، Skill Creator، Excel، Caveman، PowerPoint |

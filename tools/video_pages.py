@@ -574,6 +574,18 @@ REELS = {
 # reel="<slug>". Nothing here shows on the website. Once it is posted, move the entry into REELS under
 # its Instagram code (the skills keep reel="<slug>"; it still resolves). --check says when it is posted.
 PENDING = {
+    "same-name": reel(
+        "same-name", "Claude يعطيك نفس الاسم اللي عطاه لغيرك؟",
+        piece="2026-12-28-claude-same-name-for-everyone",
+        intro_ar="الحل: مهارة اسمها antialgorithm، تخلّي كلود يهرب من أول جواب يجي بباله.",
+        steps_ar=["نزّل المهارة من GitHub: Code ثم Download ZIP. فكّ الضغط، سمّي الفولدر antialgorithm، واضغطه ZIP من جديد",
+                  "بموقع كلود: Plugins ثم Add ثم Upload plugin، وارفع الملف. إذا القائمة عندك Customize: Skills ثم + ثم Upload a skill",
+                  "كل سيشن تفتحه وتطلب بيه فكرة جديدة، اكتب بآخر طلبك «استخدم مهارة antialgorithm»",
+                  "لا تكتب «اقترح لي أسماء» وبس. انطيه قصة، وزوّدها بمعلومات عن مشروعك"],
+        prompts=[("بدّل القصة بقصتك", "اقترح خمس أسماء لكوفي شوب صغير، فتحه أبوي بعد التقاعد، كان سائق قطار، والمحل ضيق وطويل. استخدم مهارة antialgorithm")],
+        links=[("مهارة antialgorithm", "https://github.com/mankidev/antialgorithm"),
+               ("كلود (Claude)", "https://claude.ai")],
+        note_ar="شغّل Code execution and file creation من إعدادات كلود حتى تشتغل المهارات. جرّبنا المهارة بـClaude Code، وخطوات الرفع من صفحة مساعدة كلود. ومو كل اسم يطلع حلو: اختار إنت، وتأكد محد مسجّله قبلك."),
     "calorie-notebook": reel(
         "calorie-notebook", "Claude يحسب سعرات أكلك من صورة، ويسجّلها",
         piece="2026-12-28-calorie-sheet-artifact",
@@ -820,6 +832,27 @@ TILES = [
 ]
 
 PAGES = [
+  {
+    "slug": "same-name",
+    "title_ar": "أفكار وأسماء مختلفة من كلود (antialgorithm)",
+    "title_en": "Different names and ideas from Claude (antialgorithm)",
+    "list_ar": "antialgorithm", "list_en": "antialgorithm",
+    "skills": [
+      dict(name="antialgorithm", reel="same-name", tiles=["market", "design"], by="mankidev", repo="mankidev/antialgorithm", stars=None, licence="MIT",
+           what_ar="تجعل كلود يبتعد عن أول جواب يخطر بباله في الأسماء والأفكار والشعارات والبوسترات.",
+           what_en="Steers Claude away from its first, most average pick for names, ideas, logos and posters.",
+           where_ar=CC_APP_AR, where_en=CC_APP_EN,
+           cc=["/plugin install antialgorithm --marketplace mankidev/antialgorithm"],
+           app_ar="من صفحة المستودع اضغط <span dir=\"ltr\">Code › Download ZIP</span>. فكّ الضغط، سمّ المجلد <span dir=\"ltr\">antialgorithm</span>، واضغطه من جديد، ثم ارفعه من <span dir=\"ltr\">Plugins › Add › Upload plugin</span>.",
+           app_en="On the repo page press Code › Download ZIP. Unzip it, rename the folder to antialgorithm, zip it again, then upload it in Plugins › Add › Upload plugin.",
+           needs_ar="في تطبيق كلود: تفعيل <span dir=\"ltr\">Code execution and file creation</span> من <span dir=\"ltr\">Settings › Capabilities</span>.",
+           needs_en="In the Claude app: Code execution and file creation turned on in Settings › Capabilities.",
+           try_ar="«اقترح خمس أسماء لكوفي شوب صغير، فتحه أبي بعد التقاعد، كان سائق قطار، والمحل ضيق وطويل. استخدم مهارة antialgorithm»",
+           try_en="\"Suggest five names for a small coffee shop my father opened after he retired. He was a train driver, and the shop is long and narrow. Use the antialgorithm skill\"",
+           note_ar="اذكر اسم المهارة في كل طلب: في تجربتنا على Claude Code اشتغلت وحدها في مرتين فقط من ١٢ مرة. وتأكد أن الاسم غير مسجّل قبل أن تستخدمه.",
+           note_en="Name the skill in every request: in our Claude Code test it started by itself only 2 times out of 12. Check that a name isn't already registered before you use it."),
+    ],
+  },
   {
     "slug": "one-man-company",
     "title_ar": "فريق موظفين من كلود، وأنت المدير (Agency Agents)",
